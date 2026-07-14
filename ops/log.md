@@ -3044,3 +3044,24 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-14 — Paper 1 literature-expectations memos
+**Operation:** build-paper-dossier
+**Branch:** dossier/paper1-attention-economy
+**By:** Codex (GPT-5)
+
+Created two machine-draft support memos for Paper 1 and linked them
+from the dossier and wiki index.
+
+- The holistic memo assesses the project's contribution and scope,
+  synthesizes the dominant Atlas findings, freezes twelve testable
+  hypotheses, and defines a results-classification rubric.
+- The language supplement records direct and indirect priors for
+  Indonesian, Spanish, Hindi, Arabic, Russian, Korean, Portuguese,
+  Turkish, Japanese, and Bengali YouTube content.
+- Project-internal coverage expectations are labeled as project
+  context, not literature evidence. External language studies that
+  are not yet Atlas sources remain clearly separated from the core
+  corpus and require human citation review before manuscript use.
+- Both memos remain `machine-draft`; no source card, claim marker, or
+  page status was promoted.

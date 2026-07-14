@@ -20,6 +20,11 @@ verification:
 > ingests complete. Requires the `descriptive_deficit`, `creator_economy`,
 > and `news_ecosystem` theme pages to be refreshed first.
 
+## [PROJECT] Supplemental Research Memos
+
+- [Holistic Project Review and Literature Expectations](holistic_project_and_literature_expectations_memo.md) — freezes the overarching literature expectations and testable hypotheses for the view-weighted census.
+- [Language Subcommunities Supplemental Memo](language_subcommunities_supplemental_memo.md) — records direct and indirect priors for ten major language communities.
+
 ## [PROJECT] Core Contribution Claim
 
 <one-sentence contribution claim — populated during dossier build>
