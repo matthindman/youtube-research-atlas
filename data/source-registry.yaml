@@ -2139,3 +2139,36 @@ sources:
   notes: Hybrid search/browse/crawl source useful for historical network interpretation and for anchoring later critique of non-systematic crawl frames; not a representative platform-wide sample.
   temporal_scope: Random Prefix Sampling collection conducted July 2013
   notes: RPS-based duplicate-level study; useful as a two-stage precedent because duplicate candidates are generated through title search and then validated by visual comparison and manual review.
+- id: imran_et_al_2024_baitbuster
+  type: journal_article
+  evidence_tier: primary_empirical
+  title: 'BaitBuster-Bangla: A Comprehensive Dataset for Clickbait Detection in Bangla with Multi-Feature and Multi-Modal Analysis'
+  authors:
+  - Imran, Abdullah Al
+  - Shovon, Md Sakib Hossain
+  - Mridha, M. F.
+  year: 2024
+  venue: Data in Brief 53, 110239
+  doi: 10.1016/j.dib.2024.110239
+  canonical_format: pdf
+  formats_available:
+  - pdf
+  status: ingested
+  date_ingested: 2026-07-15
+  wiki_pages_touched:
+  - wiki/sources/imran_et_al_2024_baitbuster.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/methods/channel_classification.md
+  - wiki/index.md
+  tags:
+  - cross-linguistic-variation
+  - descriptive-deficit
+  themes:
+  - cross-linguistic-variation
+  - descriptive-deficit
+  census_relevance: medium
+  census_papers:
+  - methods-companion
+  - study5-cross-language
+  temporal_scope: Included videos were uploaded January 1, 2012-August 25, 2023; API retrieval date is unreported; repository version 1 was published September 21, 2023
+  notes: Peer-reviewed Data in Brief data article, not only an arXiv preprint. The abstract reports 58 channels, but the specifications table, method, Mendeley description, and released dataset resolve to 54 unique channels (28 non-clickbait and 26 clickbait). Treat as a curated Bangla clickbait-classification corpus, not a Bengali YouTube prevalence or attention sample.

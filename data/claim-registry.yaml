@@ -1736,3 +1736,23 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_cross_linguistic_curated_corpora_do_not_identify_prevalence
+  text: Large language-specific YouTube corpora built from purposively curated channels can support within-corpus classification and content analysis without identifying platform-wide prevalence, channel shares, or attention shares for that language community.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Bangla-channel corpus released in September 2023, covering video uploads from January 2012 through August 2023.
+  primary_sources:
+  - imran_et_al_2024_baitbuster
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: Current direct support comes from a 54-channel Bangla clickbait dataset selected without a probability frame or reported candidate universe; the claim concerns estimand limits, not the accuracy of its within-corpus clickbait models.
+  themes:
+  - cross-linguistic-variation
+  - descriptive-deficit
+  census_papers:
+  - methods-companion
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/imran_et_al_2024_baitbuster.md
+  - wiki/themes/cross_linguistic_variation.md
+  verification: machine_extracted

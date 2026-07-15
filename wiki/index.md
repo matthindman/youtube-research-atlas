@@ -128,3 +128,4 @@ executive synthesis.
 - [[youtube_2024]] — YouTube's own impact report describing its claimed U.S. economic footprint, payout scale, and ten-route monetization stack
 - [[ribeiro_jhaver_et_al_2025]] — causal evidence that deplatforming high-profile norm-violating influencers reduces overall online attention toward them
 - [[simonet_2013]] — historical Google-authored system paper documenting YouTube's internal three-step channel-taxonomy pipeline
+- [[imran_et_al_2024_baitbuster]] — peer-reviewed Bangla clickbait dataset with 253,070 videos, a verified 54-channel release denominator, and explicit limits for language-community prevalence inference

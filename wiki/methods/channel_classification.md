@@ -7,14 +7,15 @@ method_family: classification
 themes_touched:
   - descriptive-deficit
   - governance-data-access
+  - cross-linguistic-variation
 project_modules:
   - classification-llm
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 27
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -27,18 +28,19 @@ verification:
 [LIT] Channel-classification methods try to discover and sort large
 sets of YouTube channels into meaningful categories without manually
 reviewing every channel one by one. In the current atlas, the method
-appears in four linked forms: Simonet's historical internal
+appears in five linked forms: Simonet's historical internal
 video-to-entity-to-taxonomy pipeline, Rieder's large-scale crawl of
 channel relations and metadata, Boesinger et al.'s embedding-based
-reconstruction of channel similarity from public traces, and Zaitsev
-and Clark's commenter-subscription discovery plus KNN classification
+reconstruction of channel similarity from public traces, Zaitsev and
+Clark's commenter-subscription discovery plus KNN classification
+pipeline, and Imran et al.'s curated Bangla channel-to-video labeling
 pipeline (Simonet 2013, pp. 1295-1296; Rieder et al. 2020, § 2.1;
 Boesinger et al. 2024, pp. 2084-2087; Zaitsev and Clark 2025, § III;
-Appendix B-C). [🤖]
+Appendix B-C; Imran, Shovon, and Mridha 2024, pp. 2-7). [🤖]
 
 ## Where It Has Been Used
 
-[LIT] The four sources in this branch cover distinct access regimes and
+[LIT] The five sources in this branch cover distinct access regimes and
 classification logics. Simonet shows how YouTube itself operationalized
 taxonomy-based channel discovery in 2013; Rieder shows what late-2019
 crawling could still do when public subscriptions, featured channels,
@@ -46,9 +48,12 @@ and high API quotas were available; Boesinger shows how to replace
 exhaustive manual channel discovery with embeddings from public
 relational traces; and Zaitsev and Clark show how co-subscription
 embeddings can support both channel discovery and supervised political
-classification when a labeled seed set is available (Simonet 2013, pp.
+classification when a labeled seed set is available; Imran et al. show
+how a curated language and channel class can seed video-level human and
+model labeling (Simonet 2013, pp.
 1295-1302; Rieder et al. 2020, § 2.1-§ 2.3; Boesinger et al. 2024, pp.
-2084-2087; Zaitsev and Clark 2025, § III-§ VI). [🤖]
+2084-2087; Zaitsev and Clark 2025, § III-§ VI; Imran, Shovon, and
+Mridha 2024, pp. 2-7). [🤖]
 
 | Source | Data | Sample | Key Design Choice | Verified |
 |--------|------|--------|-------------------|----------|
@@ -56,6 +61,7 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| imran_et_al_2024_baitbuster | Curated Bangla channels, API and web-automation metadata, titles/descriptions, engagement fields, thumbnail URLs, and three label columns | 253,070 videos from 54 released channels; 10,000 human-labeled videos | Propagates a channel-level clickbait class to videos, then trains title-only models to produce video pseudo-labels | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -109,18 +115,34 @@ universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
+[LIT] BaitBuster-Bangla demonstrates a sharper form of this level-of-
+analysis problem: its initial video labels are inherited from 54
+channel-level clickbait/non-clickbait decisions, while only 10,000 of
+253,070 videos receive a human label. High held-out accuracy can
+therefore coexist with untested channel-identity leakage and uncertain
+generalization to videos from channels outside the curated frame
+(Imran, Shovon, and Mridha 2024, pp. 4-7). [🤖]
+
+[LIT] Language classification and substantive classification also need
+separate validation. In the Bangla corpus, the paper documents channel
+curation and text/model labeling but no row-level language audit; a
+classifier can perform well on the selected corpus without establishing
+how completely or accurately that corpus covers the wider language
+community (Imran, Shovon, and Mridha 2024, pp. 2, 4-7). [🤖]
+
 ## Variants in the Literature
 
-[LIT] The current atlas now contains four direct variants. Simonet is a
+[LIT] The current atlas now contains five direct variants. Simonet is a
 historical internal product-classification design; Rieder is a public
 crawl-and-description design that treats discovery itself as a major
 methodological contribution; Boesinger is an embedding-construction
 design that asks which public trace best captures channel similarity;
-and Zaitsev and Clark is a discovery-plus-classification design that
+Zaitsev and Clark is a discovery-plus-classification design that
 turns embeddings into a supervised mapping pipeline for a specific
-political universe (Simonet 2013, pp. 1295-1302; Rieder et al. 2020, §
+political universe; and Imran et al. is a curated language-specific
+channel-to-video labeling design (Simonet 2013, pp. 1295-1302; Rieder et al. 2020, §
 2.1-§ 2.3; Boesinger et al. 2024, pp. 2085-2087; Zaitsev and Clark
-2025, § III-§ VI). [🤖]
+2025, § III-§ VI; Imran, Shovon, and Mridha 2024, pp. 2-7). [🤖]
 
 [LIT] Another key variant is the representation layer. Some approaches
 begin from platform metadata and network links; some from off-platform
@@ -168,9 +190,12 @@ than partisan placement alone. [🤖]
 - What is the right evaluation design when no platform-wide ground
   truth exists: label accuracy, coverage estimates, or downstream task
   performance? [🤖]
+- When a task label begins at channel level, what held-out-channel or
+  leave-one-channel-out design is needed to distinguish content learning
+  from channel-identity learning? [🤖]
 
 ## Cross-References
 
-- **Themes:** [[descriptive_deficit]], [[governance_data_access]]
+- **Themes:** [[descriptive_deficit]], [[governance_data_access]], [[cross_linguistic_variation]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[imran_et_al_2024_baitbuster]]
