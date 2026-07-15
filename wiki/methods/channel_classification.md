@@ -7,14 +7,15 @@ method_family: classification
 themes_touched:
   - descriptive-deficit
   - governance-data-access
+  - cross-linguistic-variation
 project_modules:
   - classification-llm
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 28
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -50,12 +51,20 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 1295-1302; Rieder et al. 2020, § 2.1-§ 2.3; Boesinger et al. 2024, pp.
 2084-2087; Zaitsev and Clark 2025, § III-§ VI). [🤖]
 
+[LIT] Tomasena adds a smaller, topic-bounded discovery variant: expand
+20 known Spanish-language BookTube seeds through their featured-channel
+links, then manually screen 482 candidates for language and topic to
+retain 464 channels. This supports rich niche description but supplies no
+recall estimate for channels outside the observed featured-channel
+network. (Tomasena 2021, pp. 45–46) [🤖]
+
 | Source | Data | Sample | Key Design Choice | Verified |
 |--------|------|--------|-------------------|----------|
 | simonet_2013 | Video/channel metadata, Freebase entities and properties, search logs, co-watch sessions, and uploader history | Whole YouTube corpus of the period, deployed in 8 languages | Starts from a platform-internal semantic-entity layer and uses a three-step pipeline tuned for discovery-product precision and coverage | [🤖] |
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| tomasena_2021_booktubers | Featured-channel links, API metadata, and manual inspection of channels and associated social accounts | 20 seeds; 482 candidates; 464 retained Spanish-language BookTube channels | Uses relational expansion for discovery, then manual language/topic inclusion and person/country coding | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -109,6 +118,13 @@ universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
+[LIT] Featured-channel expansion introduces a distinct recall problem:
+channels that are isolated, new, inactive, or simply not selected as
+featured links can be absent even if every retrieved candidate is coded
+accurately. Tomasena reports no undiscovered-channel or missing-view-mass
+estimate, so sample precision cannot establish discovery completeness.
+(Tomasena 2021, pp. 45–46) [🤖]
+
 ## Variants in the Literature
 
 [LIT] The current atlas now contains four direct variants. Simonet is a
@@ -128,6 +144,12 @@ sharing; some from recommendations; and some from co-subscription
 behavior. These are not interchangeable, because each privileges a
 different part of YouTube's public surface (Boesinger et al. 2024, pp.
 2085-2087; Zaitsev and Clark 2025, Appendix B-D). [🤖]
+
+[LIT] Manual screening after network discovery can make a niche boundary
+auditable at the candidate-classification stage, but it does not repair
+unknown candidate-retrieval recall. Tomasena's Spanish-language BookTube
+design is therefore best read as a discovered-network frame rather than
+a census. (Tomasena 2021, p. 46) [🤖]
 
 [LIT] Evaluation also varies. The current source set combines coverage
 estimation, classifier accuracy, human semantic judgments, partisan-rank
@@ -168,9 +190,12 @@ than partisan placement alone. [🤖]
 - What is the right evaluation design when no platform-wide ground
   truth exists: label accuracy, coverage estimates, or downstream task
   performance? [🤖]
+- How can featured-channel or seed-network discovery estimate the count
+  and attention mass of channels that never connect to the seed frame?
+  (Tomasena 2021, pp. 45–46) [🤖]
 
 ## Cross-References
 
 - **Themes:** [[descriptive_deficit]], [[governance_data_access]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[tomasena_2021_booktubers]]
