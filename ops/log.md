@@ -3044,3 +3044,42 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest albadi_et_al_2022
+**Operation:** ingest-source
+**Branch:** ingest/albadi_et_al_2022
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/albadi_et_al_2022.md` and updated the source and
+claim registries, recommendation-radicalization and cross-linguistic
+themes, recommendation-audit method page, rabbit-hole debate, and index.
+
+- Verified that the paper is the final peer-reviewed November 2022
+  PACMHCI 6(CSCW2), Article 505 publication with DOI
+  `10.1145/3555618`, although the author-version PDF also carries an
+  arXiv stamp.
+- Assigned `primary_empirical` and high census relevance because the
+  paper connects Arabic discovery, human annotation, classifier
+  validation, nonpersonalized recommendation graphs, and trained-profile
+  audits.
+- Kept four headline denominators separate: 29.53% of the balanced
+  3,000-video annotation sample; 20.80% of 8,069 unique first-level
+  recommendations; 12.15% of 351,262 unique cross-level videos; and
+  about 14.78% of 929,596 recommendation edges pointing to predicted-
+  hateful videos.
+- Flagged that the direct Arabic/non-Arabic relevance check applies to
+  the annotated seeds, while the binary classifier applied to the full
+  cascade has no unrelated/non-Arabic class.
+- Flagged a 180-video internal inconsistency between the reported
+  level-3 unique count in Table 2 (60,466) and the class counts in Table
+  5 (60,646 total).
+- Treated assigned profile attributes as researcher manipulations, not
+  demographic inference, and noted that gender profile is entangled
+  with operator identity and nonidentical watched videos.
+- Preserved the authors’ warning that the sample is not representative
+  of all Arabic religious YouTube and distinguished religious
+  intolerance from extremism or radicalization generally.
+- `tools/lint.sh` completed with no new missing-status or missing-registry
+  findings. `tools/validate_citations.py` remains blocked by malformed
+  source-registry YAML already present on `origin/main`; this branch does
+  not modify that unrelated damaged region.

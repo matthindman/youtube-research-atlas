@@ -749,13 +749,14 @@ claims:
 - id: claim_recommendation_radicalization_methodological_heterogeneity
   text: The recommendation-radicalization literature is methodologically heterogeneous, often weak on user personalization, and difficult to summarize with a single stable headline claim.
   claim_type: methodological
-  evidence_strength: single-source
-  temporal_scope: Systematic review of studies published 2013-2021.
+  evidence_strength: multi-source
+  temporal_scope: Systematic review of studies published 2013-2021 plus a September 2019 Arabic-language audit published in 2022.
   primary_sources:
   - yesilada_lewandowsky_2022
-  supporting_sources: []
+  supporting_sources:
+  - albadi_et_al_2022
   conflicting_sources: []
-  scope_conditions: This is a review-level diagnosis of the pre-2022 literature and should be revisited as newer causal and post-2022 studies accumulate.
+  scope_conditions: The review diagnoses the pre-2022 literature; Albadi et al. adds a personalized Arabic audit but also shows how query frame, classifier error, profile construction, and output denominator can change interpretation. Neither source supplies post-2022 realized user behavior.
   themes:
   - recommendation-radicalization
   census_papers:
@@ -763,6 +764,7 @@ claims:
   - study3-media-system
   appears_in:
   - wiki/sources/yesilada_lewandowsky_2022.md
+  - wiki/sources/albadi_et_al_2022.md
   - wiki/themes/recommendation_radicalization.md
   verification: machine_extracted
 - id: claim_recommendation_radicalization_short_term_limited_polarization_effects
@@ -1022,13 +1024,14 @@ claims:
 - id: claim_recommendation_radicalization_audits_need_user_preference_models
   text: Algorithmic audits that ignore how users choose among recommended items are limited for diagnosing rabbit holes, radicalization, or filter bubbles in systems like YouTube.
   claim_type: methodological
-  evidence_strength: single-source
-  temporal_scope: Methodological intervention published in 2023.
+  evidence_strength: multi-source
+  temporal_scope: September 2019 Arabic recommendation audit plus a methodological intervention published in 2023.
   primary_sources:
   - ribeiro_veselovsky_west_2023
-  supporting_sources: []
+  supporting_sources:
+  - albadi_et_al_2022
   conflicting_sources: []
-  scope_conditions: The claim is grounded in a stylized simulation and should be treated as a caution about inference from audits, not as a direct empirical estimate of platform effects.
+  scope_conditions: Ribeiro et al. ground the claim in a stylized simulation; Albadi et al. independently acknowledge that capturing all top recommendations does not model which option a user selects. This supports an inference caution, not a direct estimate of realized behavior.
   themes:
   - recommendation-radicalization
   census_papers:
@@ -1036,6 +1039,7 @@ claims:
   - study3-media-system
   appears_in:
   - wiki/sources/ribeiro_veselovsky_west_2023.md
+  - wiki/sources/albadi_et_al_2022.md
   - wiki/themes/recommendation_radicalization.md
   verification: machine_extracted
 - id: claim_news_ecosystem_recommendations_redirect_news_to_entertainment
