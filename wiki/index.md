@@ -128,3 +128,4 @@ executive synthesis.
 - [[youtube_2024]] — YouTube's own impact report describing its claimed U.S. economic footprint, payout scale, and ten-route monetization stack
 - [[ribeiro_jhaver_et_al_2025]] — causal evidence that deplatforming high-profile norm-violating influencers reduces overall online attention toward them
 - [[simonet_2013]] — historical Google-authored system paper documenting YouTube's internal three-step channel-taxonomy pipeline
+- [[geris_tunga_2017]] — undated 2017 SocialBlade Turkey top-100 view chart showing head-category composition while leaving language, country assignment, and below-rank-100 concentration unidentified
