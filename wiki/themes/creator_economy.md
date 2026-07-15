@@ -6,9 +6,10 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
+  - ota_et_al_2025
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
   - kumar_2019
@@ -89,6 +90,12 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- Engagement growth is not itself evidence of financial motivation.
+  In Ota et al.'s selected Japanese vaccine-conspiracy channels, a
+  28-channel cluster sharply increased conspiratorial content while
+  views, likes, and comments often rose, but the study observes neither
+  revenue nor a monetization shock (Ota et al. 2025, pp. 2637–2639).
+  [🤖]
 
 ## Main Disagreements
 
@@ -119,6 +126,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| A subset of Japanese vaccine-conspiracy channels increased both conspiratorial framing and engagement over its posting history, without identifying a financial incentive effect. | [[ota_et_al_2025]] | GPT-classified video trajectories for 143 selected channels; focal rising cluster of 28 | single-source, associational | Histories through September 2024 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +145,12 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- Monetization constructs vary in evidentiary quality. Ota's
+  "Monetized Conspiracist" label combines entertainment presentation,
+  apparent strategy, and typical monetization without reporting a
+  channel-level monetization-verification rule, so it cannot be treated
+  like observed YPP eligibility or revenue (Ota et al. 2025, p. 2636).
+  [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -169,9 +183,14 @@ BrandConnect, memberships, and shopping integrations. [🤖]
   commerce changes. [🤖]
 - We also need more comparable evidence on non-elite and non-
   Western creator labor markets. [🤖]
+- For harmful-content incentives, the key missing design is a direct
+  revenue or policy shock linked to within-channel content change;
+  engagement co-movement alone cannot establish monetization effects.
+  [🤖]
 
 ## Sources Consulted
 
+- [[ota_et_al_2025]]
 - [[abou_el_komboz_et_al_2023]]
 - [[mathur_et_al_2018]]
 - [[kumar_2019]]
