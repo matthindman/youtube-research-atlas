@@ -3044,3 +3044,44 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest rashid_et_al_2025
+
+**Operation:** ingest-source
+**Branch:** ingest/rashid_et_al_2025
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/rashid_et_al_2025.md` and updated the source registry,
+claim registry, atlas index, cross-linguistic variation theme, descriptive-
+deficit theme, and governance/data-access theme.
+
+- Archived the verified version-of-record PDF as
+  `Rashid-et-al-2025-live-mediated-user-engagements.pdf`. NCBI PMC Cloud
+  metadata for `PMC11719342.1` supplied MD5
+  `abe95e3fb4234e1193862c518cdd5547`, which matched the file; SHA-256 is
+  `c122dcda424ab5ed3409fcd17a85863b954dd8bafe32429b0c67b323f0958af8`.
+- Preserved the exact frame: Mirchi Bangla and Mir Afsar Ali; 168 and 62
+  videos; stated totals of 257,497 standard comments, 290,548 live messages,
+  170.24 million displayed views, and 4.19 million likes.
+- Preserved rather than silently repaired the article's inconsistencies:
+  July 2022-February 2024 versus January 2023-March 2024; 257,497 release
+  comments versus 265.2K in Fig. 1; 290,548 live messages versus 286,094
+  language-classified Fig. 2 rows; and millions versus thousands for likes.
+- Distinguished Bengali content/message labels from audience geography and
+  from Bengali-language platform/view shares. Authors are based in Bangladesh,
+  but the study does not locate viewers or commenters.
+- Distinguished live chat from standard comments as interface-specific visible
+  participation modes, not audience measures or an experiment. Standard
+  comments carry video IDs; the documented live-chat file does not.
+- Flagged unquantified `pytchat` misses, missing API/pagination details,
+  unvalidated Langid categories and Google translations, and an unspecified
+  username-encryption method.
+- Noted inherited malformed YAML on `origin/main`; this branch appends complete
+  records without attempting an unrelated registry repair.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; *Data in Brief* is peer reviewed and the paper
+  reports an original data collection and release.
+- Routed to `cross-linguistic-variation`, `descriptive-deficit`, and
+  `governance-data-access`; no new taxonomy entry or method page was needed.

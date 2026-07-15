@@ -3,18 +3,19 @@ type: theme-synthesis
 canonical_name: cross_linguistic_variation
 title: "Cross-Linguistic and Cross-National Variation on YouTube"
 status: machine-draft
-temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
+temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, 2023-2024 four-language random samples, and a two-channel Bengali audio-story corpus with a disputed 2022-2024/2023-2024 window"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
+  - rashid_et_al_2025
 split_candidates: []
 verification:
-  machine_extracted: 18
+  machine_extracted: 22
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -49,6 +50,10 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- Rashid et al. add a Bengali-specific resource with Bangla, Romanized
+  Bangla/Banglish, English, Emoji, and Unidentified message categories, but
+  the two-channel audio-story corpus cannot establish language-wide channel,
+  view, content, or audience shares. [🤖]
 
 ## Main Disagreements
 
@@ -68,6 +73,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| Bengali audio-story comments exhibit several machine-assigned language/script categories, but the sample has no Bengali-language platform denominator. | [[rashid_et_al_2025]] | 230 videos from two channels, with 257,497 standard comments and a stated 290,548 live messages | single-source | Internally inconsistent 2022-2024/2023-2024 window | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -77,6 +83,11 @@ above a subscriber threshold and partially corrected with rank
 weights, whereas the McGrady papers start from random public-video
 sampling. Both are useful, but they answer different questions about
 coverage, representativeness, and multilingual generalization. [🤖]
+
+Rashid et al. represent a third strategy: deep collection from two selected
+genre channels plus automated language classification. It can reveal
+within-corpus variation, but unvalidated language labels and an absent channel
+frame prevent language-community prevalence inference. [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -114,12 +125,16 @@ beyond the handful currently studied. [🤖]
 - The theme would especially benefit from sources that connect
   language, geography, and politics rather than relying on language
   alone as a proxy. [🤖]
+- Bengali-specific work needs validated code-mixing and Romanized-Bengali
+  classifiers as well as channel/video/view denominators; additional messages
+  from the same two channels would not solve either problem. [🤖]
 
 ## Sources Consulted
 
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
+- [[rashid_et_al_2025]]
 
 ## Cross-References
 

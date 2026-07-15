@@ -3,11 +3,11 @@ type: theme-synthesis
 canonical_name: governance_data_access
 title: "Platform Governance and Researcher Data Access"
 status: machine-draft
-temporal_scope: "Particularly attentive to the post-DSA, post-API-restriction era"
+temporal_scope: "Particularly attentive to late-2019 API access, 2022-2024 API/pytchat collection, 2024 Search API audits, and the post-DSA era"
 themes: [governance-data-access]
 census_papers: [methods-companion]
-last_refreshed: 2026-04-24
-source_count: 11
+last_refreshed: 2026-07-15
+source_count: 12
 key_sources:
   - norton_shapiro_2024
   - rieder_et_al_2025
@@ -20,9 +20,10 @@ key_sources:
   - european_commission_2025
   - rieder_2020
   - ribeiro_jhaver_et_al_2025
+  - rashid_et_al_2025
 split_candidates: []
 verification:
-  machine_extracted: 43
+  machine_extracted: 46
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -63,6 +64,10 @@ pathway. [🤖]
   publication window can drop sharply after 20-60 days and that
   identical queries can return different video sets over time (Rieder
   et al. 2025, pp. 11-21). [🤖]
+- API access does not by itself guarantee a complete or reusable release.
+  Rashid et al. acknowledge unquantified `pytchat` loss, omit endpoint and
+  pagination details, and report prose/figure denominators that do not fully
+  reconcile. [🤖]
 - When official channels feel weak, creators use public videos,
   callouts, audits, and signal boosting as informal accountability
   tactics. [🤖]
@@ -142,6 +147,7 @@ pathway. [🤖]
 | Governance and ownership changes can alter information quality, but the direct outcome evidence here is comparative rather than YouTube-specific. | [[ozturan_et_al_2025]] | Twitter panel plus global Decahose interrupted time-series analysis | Moderate | January 2022-April 2023 | [🤖] |
 | The DSA creates a post-October-2025 qualified-researcher route to request previously unavailable VLOP/VLOSE data, subject to DSC review. | [[european_commission_2025]] | Official policy announcement | Moderate | Post-October 2025 | [🤖] |
 | YouTube Search API results can decay and vary even with fixed query parameters. | [[rieder_et_al_2025]] | Six-month audit of eleven YouTube Data API search queries plus a European Parliament election case study | Moderate | 2024 search behavior, published 2025 | [🤖] |
+| Public YouTube data releases need row-count and recall audits even when collection uses the official API. | [[rashid_et_al_2025]] | YouTube API plus `pytchat`; conflicting article windows and record totals, with acknowledged live-message misses | single-source | Disputed 2022-2024/2023-2024 window | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -163,6 +169,11 @@ Temporal mismatch is part of the theme rather than a nuisance. The
 strongest current sources describe different governance regimes, so the
 atlas should not collapse them into a single present-tense claim about
 what YouTube governance "is." [🤖]
+
+Release documentation is part of researcher access: endpoint names, stopping
+rules, failure logs, de-identification transformations, stable identifiers,
+and reconciliation with deposited rows determine whether a nominally open
+dataset can support reproducible secondary analysis. [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -209,6 +220,9 @@ what YouTube governance "is." [🤖]
   information flows rather than just public policy text. [🤖]
 - More non-English and non-Western evidence on creator governance,
   moderation disputes, and public pressure. [🤖]
+- Audits of live-chat collection completeness, stable cross-mode user/video
+  identifiers, and whether pseudonymous releases can protect users while still
+  supporting reproducible mode comparisons. [🤖]
 - Stronger evidence on when public creator noise or media criticism
   actually changes platform policy rather than merely forcing a public
   response. [🤖]
@@ -226,6 +240,7 @@ what YouTube governance "is." [🤖]
 - [[rieder_2020]]
 - [[rieder_et_al_2025]]
 - [[ribeiro_jhaver_et_al_2025]]
+- [[rashid_et_al_2025]]
 
 ## Cross-References
 
