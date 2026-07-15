@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
@@ -19,6 +19,7 @@ key_sources:
   - newman_et_al_2025
   - youtube_2024
   - akgul_et_al_2022
+  - aji_2022
 split_candidates: []
 verification:
   machine_extracted: 30
@@ -89,6 +90,13 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- Elite creator culture also has recurring aesthetic conventions, but
+  formal features and audience effects must be kept separate. Aji's
+  close readings identify direct camera address, close framing,
+  location sound, rapid cutting, planned reaction structures, and
+  recognizable creator signatures in named Indonesian top-channel
+  vlogs; the study does not measure whether viewers experienced greater
+  intimacy or engagement (Aji 2022, pp. 140-146). [🤖]
 
 ## Main Disagreements
 
@@ -119,6 +127,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| Direct address, audiovisual realism, fast editing, engineered spontaneity, and creator signatures recur in named top Indonesian channel vlog examples. | Aji 2022 | Subjective film-form and style analysis | single-source, exploratory | Videos uploaded 2018-2020; channel ranking October 2020 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +146,11 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- Textual form, creator organization, and audience response are
+  different levels of evidence. Aji's single-author interpretive
+  analysis can describe stylistic devices, but it has no viewer sample,
+  behavioral outcome, or comparative performance design with which to
+  identify attention effects (Aji 2022, pp. 137-147). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -146,6 +160,11 @@ descriptions, monetization categories, channel topic and
 organizational type, creator sociostructural traits, creator
 typologies, follower counts, and platform programs such as YPP,
 BrandConnect, memberships, and shopping integrations. [🤖]
+
+Aji adds a formal audiovisual vocabulary: narrative form,
+mise-en-scène, cinematography, editing, sound, direct address, shot
+scale, cutting tempo, diegetic sound, location realism, and recurring
+visual or verbal signatures (Aji 2022, pp. 135-146). [🤖]
 
 ## What This Means for Our Project
 
@@ -158,6 +177,12 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - For `study3-media-system`, news creators need to be treated as
   part of the wider creator economy rather than as a separate
   institutional universe. [🤖]
+- For institutional-attention analysis, Aji's October 2020 top ten
+  shows why channel type must be explicitly coded: the same ranking
+  mixes six general-public-origin channels, two celebrity channels,
+  and two television corporations under one “YouTuber” label (p. 139).
+  Those categories are useful prompts, not a validated coding scheme.
+  [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -169,6 +194,9 @@ BrandConnect, memberships, and shopping integrations. [🤖]
   commerce changes. [🤖]
 - We also need more comparable evidence on non-elite and non-
   Western creator labor markets. [🤖]
+- Claims that particular creator styles generate intimacy or attention
+  still need audience-side tests rather than inference from audiovisual
+  form alone. [🤖]
 
 ## Sources Consulted
 
@@ -182,6 +210,7 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - [[newman_et_al_2025]]
 - [[youtube_2024]]
 - [[akgul_et_al_2022]]
+- [[aji_2022]]
 
 ## Cross-References
 

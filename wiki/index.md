@@ -1,7 +1,7 @@
 ---
 type: index
 status: machine-draft
-last_updated: 2026-04-17
+last_updated: 2026-07-15
 ---
 
 # Atlas Index
@@ -38,6 +38,7 @@ executive synthesis.
 
 ## Source cards
 
+- [[aji_2022]] — interpretive stylistic analysis of top Indonesian-listed vlog channels with an exact October 2020 head table but no reproducible video denominator
 - [[mcgrady_2023]] — random-video sampling, denominator problems, and YouTube's long tail
 - [[mcgrady_2025]] — cross-language random sampling showing English is not the platform
 - [[brown_et_al_2022]] — real-user recommendation experiment showing mild echo chambers, few rabbit holes, and a modest conservative nudge

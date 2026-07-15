@@ -3,15 +3,16 @@ type: theme-synthesis
 canonical_name: cross_linguistic_variation
 title: "Cross-Linguistic and Cross-National Variation on YouTube"
 status: machine-draft
-temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
+temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, an October 2020 Indonesian country-ranked case set, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
+  - aji_2022
 split_candidates: []
 verification:
   machine_extracted: 18
@@ -49,6 +50,10 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- Country-ranked channel cases are not language samples. Aji's source
+  frame is an October 2020 Social Blade top-ten list labeled Indonesian,
+  mixes creator and television channels, and performs no spoken- or
+  written-language coding (Aji 2022, p. 139). [🤖]
 
 ## Main Disagreements
 
@@ -68,6 +73,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| An Indonesian country-ranked top-ten case set provides cultural context but no Indonesian-language prevalence or view-share estimate. | [[aji_2022]] | Subjective formal analysis with an unspecified within-channel video corpus | Limited | Channel ranking October 2020; named videos 2018-2020 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -84,6 +90,11 @@ Current measures include spoken-language detection, upload dates,
 channel and video metadata, subscriber ranks, weighting schemes,
 duration, categories, Shorts prevalence, views, likes, comments, and
 cross-language distributional comparisons. [🤖]
+
+Aji adds formal audiovisual features and informal channel-origin/type
+labels, but no language variable. Its “Indonesian” frame therefore
+cannot be compared directly with language-detected English, Spanish,
+Hindi, or Russian samples (Aji 2022, pp. 137-139). [🤖]
 
 What remains weakly measured are audience-side exposure patterns, the
 full platform distribution of languages, and language communities
@@ -102,6 +113,9 @@ beyond the handful currently studied. [🤖]
   sets and observation windows each study actually covers, and cross-
   national language should be used sparingly unless geography is
   directly measured. [🤖]
+- National channel rankings should not be translated into language-
+  community baselines unless channel language, content sampling, and
+  audience geography are independently validated. [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -114,12 +128,16 @@ beyond the handful currently studied. [🤖]
 - The theme would especially benefit from sources that connect
   language, geography, and politics rather than relying on language
   alone as a proxy. [🤖]
+- Indonesian-language YouTube still lacks a representative channel or
+  view-share benchmark in this corpus; Aji provides top-channel close
+  readings rather than that denominator (Aji 2022, pp. 137-139). [🤖]
 
 ## Sources Consulted
 
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
+- [[aji_2022]]
 
 ## Cross-References
 

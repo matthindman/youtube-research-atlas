@@ -22,6 +22,45 @@ claims:
   - wiki/sources/zaitsev_clark_2025.md
   - wiki/themes/descriptive_deficit.md
   verification: machine_extracted
+- id: claim_creator_economy_formal_video_analysis_does_not_identify_audience_effects
+  text: Formal analysis of direct address, shot scale, editing, sound, and creator presentation can identify stylistic invitations to intimacy but cannot establish audience engagement or behavioral effects without audience-side evidence.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Named Indonesian-listed top-channel vlog examples uploaded January 2018-October 2020.
+  primary_sources:
+  - aji_2022
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The supporting source is a subjective single-author analysis with no audience measures. The claim distinguishes textual interpretation from effect identification; it does not deny that stylistic features may matter to audiences.
+  themes:
+  - creator-economy
+  census_papers:
+  - paper1-attention-economy
+  appears_in:
+  - wiki/sources/aji_2022.md
+  - wiki/themes/creator_economy.md
+  verification: machine_extracted
+- id: claim_descriptive_deficit_top_ranked_channel_cases_cannot_estimate_prevalence
+  text: Cases selected from a country's top subscriber-ranked channels cannot estimate platform or language-community prevalence without a population denominator and a reproducible within-channel content sample.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: October 2020 Social Blade top-ten Indonesian channel ranking and January 2018-October 2020 named video examples.
+  primary_sources:
+  - aji_2022
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The source provides useful elite-channel cases but does not enumerate its video corpus, sample channels below the head, or code language. The caution applies to prevalence and view-share inference, not to close reading of the named cases.
+  themes:
+  - descriptive-deficit
+  - cross-linguistic-variation
+  census_papers:
+  - paper1-attention-economy
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/aji_2022.md
+  - wiki/themes/descriptive_deficit.md
+  - wiki/themes/cross_linguistic_variation.md
+  verification: machine_extracted
 - id: claim_descriptive_deficit_multilingual_misrepresentation
   text: English-centric or user-experienced views of YouTube are not representative of the platform's broader linguistic composition.
   claim_type: methodological
