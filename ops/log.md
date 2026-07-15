@@ -3044,3 +3044,40 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest daoudi_awais_2026
+**Operation:** ingest-source
+**Branch:** ingest/daoudi_awais_2026
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/daoudi_awais_2026.md` and updated the source
+registry, denominator claim, cross-linguistic theme, and index.
+
+- Verified and append-only archived the corrected 23-page publisher
+  PDF and the separate two-page April 2026 erratum. The erratum changes
+  references rather than the empirical results.
+- Read the full paper and recorded its exact empirical denominator:
+  718,558 retained Arabic-containing comments across 665 videos from
+  three purposively selected science channels, not Arabic YouTube
+  channels, viewers, or views as a population.
+- Preserved the distinction between language and geography: comment
+  text is filtered for Arabic, but commenter country, residence,
+  demographics, and representativeness to viewers are not observed.
+- Flagged the one-channel-per-style confound and the absence of
+  comment clustering in the reported inference.
+- Recorded internal reporting tensions involving analytic video
+  counts, NRC versus reported emotion labels, LDA versus BERTopic, and
+  table-versus-prose contrasts. These require human adjudication before
+  manuscript use.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; this is a peer-reviewed journal article
+  reporting original comment collection and computational analysis.
+- Routed to `cross-linguistic-variation` and `descriptive-deficit`.
+  Its value is a bounded Arabic-language case and a scope warning, not
+  a platform-wide Arabic prevalence or attention benchmark.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/daoudi_awais_2026?quick_pull=1
