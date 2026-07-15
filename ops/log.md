@@ -3044,3 +3044,80 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+## 2026-07-15 — Ingest tok_2021
+
+**Operation:** ingest-source
+**Branch:** ingest/tok_2021
+**By:** Codex (GPT-5)
+
+Ingested İpek Tok's 2021 *Selçuk İletişim* article, `Ulusal
+Gazetelerin Bir Haber Mecrası Olarak Youtube’u Kullanma Biçimlerinin
+İncelenmesi`, using the direct DergiPark publisher PDF.
+
+Created `wiki/sources/tok_2021.md` and updated
+`data/source-registry.yaml`, `wiki/themes/news_ecosystem.md`,
+`wiki/themes/cross_linguistic_variation.md`, and `wiki/index.md`.
+
+### Source acquisition and verification
+
+- Confirmed the paper was absent from the canonical external archive before
+  acquisition.
+- Downloaded the direct DergiPark publisher file from
+  `https://dergipark.org.tr/tr/download/article-file/1371951`.
+- Verified a valid, unencrypted 30-page PDF with DOI
+  `10.18094/JOSC.818713` and SHA256
+  `66ede69f3875ec4010ddc262a4946f64c741cbcaab687a32ee996a89ba6bc3a5`.
+- Appended the exact file as
+  `sources/papers/Tok-2021-national-newspapers-youtube.pdf` in the canonical
+  external archive without modifying any existing raw source.
+- Cross-checked the DergiPark landing page: *Selçuk İletişim* 14(1), pp.
+  306-335, published January 15, 2021; primary article language Turkish.
+
+### Denominator and weighting decisions
+
+- Recorded the exact analytic denominator as all 554 reported uploads from
+  August 1-31, 2020 by Türkiye, Yeni Şafak, Akşam TV, Hürriyet.com.tr, and
+  Sözcü TV.
+- Preserved channel contributions of 250, 35, 203, 46, and 20 videos. Türkiye
+  and Akşam supplied 453/554 (81.8%), so pooled percentages are dominated by
+  their upload volume.
+- Distinguished channel-selection weight from outcome weight: publishers were
+  chosen using cumulative channel views observed September 3, but each August
+  upload is counted once. Findings are upload shares, not view shares.
+- Recorded the Akit substitution and the paper's internal rank inconsistency:
+  prose calls Akit the third-highest-view newspaper while table 1 displays Akit
+  TV fifth; Akit was excluded and sixth-ranked Sözcü substituted.
+
+### Evidence and inference decisions
+
+- Captured the bounded findings: 79.4% TV/agency news, 76.0% raw footage,
+  49.3% current-events topics, 49.1% source/ambient audio, and 45.0% videos
+  between 1:01 and four minutes.
+- Preserved publisher heterogeneity: all 250 Türkiye uploads and 171/203 Akşam
+  uploads were TV/agency items, compared with 1/35 for Yeni Şafak and 0/20 for
+  Sözcü.
+- Did not treat cumulative channel views as evidence that YouTube-native
+  content caused attention. The study reports no views for the 554 videos,
+  watch time, unique viewers, impressions, recommendations, or matched
+  institution-versus-creator comparison.
+- Did not convert a five-newspaper Turkey frame into a Turkish-language
+  platform estimate. The study reports no video-language classifier and no
+  known coverage share of Turkish news uploads or views.
+
+### Method and taxonomy decisions
+
+- Reused `news-ecosystem` and `cross-linguistic-variation`; no new taxonomy
+  page was warranted.
+- Did not create a cross-cutting claim-registry entry because the findings are
+  a one-month, five-channel institutional upload distribution.
+- Flagged unreported acquisition completeness, coder count, double-coding,
+  intercoder reliability, and data/code release.
+
+### Human attention requested
+
+- Review the organizational rule used to exclude Akit while retaining
+  newspaper channels associated with other television/agency-owning media
+  groups.
+- If reproducing the study, report both equal-publisher and pooled-upload
+  estimates, then add video-view and watch-time weights.
+- Treat August 2020 as a COVID-era, pre-mature-Shorts production snapshot.
