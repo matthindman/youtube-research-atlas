@@ -3,12 +3,13 @@ type: theme-synthesis
 canonical_name: cross_linguistic_variation
 title: "Cross-Linguistic and Cross-National Variation on YouTube"
 status: machine-draft
-temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
+temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, 2023-2024 four-language random samples, and a 2019-2023 Japanese VTuber case"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
+  - bredikhina_2025
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
@@ -49,6 +50,11 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- Japanese qualitative evidence adds organizational forms that broad
+  metadata comparisons do not recover: a `kojin` VTuber can be
+  unaffiliated with a company while still participating in a
+  coordinated, crowdfunded, commercially constrained circle
+  (Bredikhina 2025, pp. 1–9). [🤖]
 
 ## Main Disagreements
 
@@ -56,10 +62,10 @@ The present source set does not contain a sharp empirical contradiction
 so much as different observational strategies. Ribeiro and West map a
 large English-language channel universe; McGrady 2023 estimates public
 video language diversity from random sampling; McGrady 2025 compares
-four language communities directly. The main unresolved question is
-not whether cross-linguistic variation exists, but how much of
-YouTube's global variation remains invisible because the current
-corpus covers only a few languages and only public-video traces. [🤖]
+four language communities directly; and Bredikhina interprets one
+embedded Japanese VTuber collaboration. The unresolved issue is how to
+connect platform breadth with organizational and cultural depth without
+treating one case as representative of a language community. [🤖]
 
 ## Evidence Inventory
 
@@ -68,15 +74,18 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| Japanese individual VTubers can coordinate through circles that combine community creativity, crowdfunding, physical promotion, and commercial pressure. | [[bredikhina_2025]] | Embedded participant observation and four key-informant interviews in one MetaBirthday project | Limited, single case | Observation from 2019; focal project 2022-2023 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
-The corpus mixes two different strategies. Ribeiro and West provide a
+The corpus mixes three different strategies. Ribeiro and West provide a
 large infrastructure dataset built from English-language channels
 above a subscriber threshold and partially corrected with rank
 weights, whereas the McGrady papers start from random public-video
-sampling. Both are useful, but they answer different questions about
-coverage, representativeness, and multilingual generalization. [🤖]
+sampling. Bredikhina contributes an embedded, project-level qualitative
+case. All are useful, but they answer different questions about
+coverage, representativeness, organization, and multilingual
+generalization (Bredikhina 2025, pp. 1–3). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -88,6 +97,12 @@ cross-language distributional comparisons. [🤖]
 What remains weakly measured are audience-side exposure patterns, the
 full platform distribution of languages, and language communities
 beyond the handful currently studied. [🤖]
+
+Bredikhina adds company affiliation, circle membership, collaborative
+roles, crowdfunding, retail partnerships, virtual-world and physical
+promotion, and participant motive. The case contains no YouTube views,
+channel universe, or language-wide denominator (Bredikhina 2025, pp.
+1–9). [🤖]
 
 ## What This Means for Our Project
 
@@ -102,6 +117,10 @@ beyond the handful currently studied. [🤖]
   sets and observation windows each study actually covers, and cross-
   national language should be used sparingly unless geography is
   directly measured. [🤖]
+- Language-specific qualitative cases can identify locally meaningful
+  categories for scalable coding. Here, `kojin` should enter as a
+  company-affiliation variable rather than as a synonym for solo,
+  informal, or noncommercial production. [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -117,6 +136,7 @@ beyond the handful currently studied. [🤖]
 
 ## Sources Consulted
 
+- [[bredikhina_2025]]
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]

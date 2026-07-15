@@ -6,9 +6,10 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
+  - bredikhina_2025
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
   - kumar_2019
@@ -89,6 +90,11 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- The individual/institutional distinction is not one-dimensional.
+  Bredikhina defines Japanese `kojin` VTubers by non-affiliation with a
+  company, yet MetaBirthday's individual participants formed a circle,
+  specialized roles, crowdfunded production, negotiated screen rules,
+  and partnered with stores (Bredikhina 2025, pp. 1–9). [🤖]
 
 ## Main Disagreements
 
@@ -119,6 +125,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| Non-company-affiliated Japanese VTubers can organize collective production under simultaneous community and commercial pressures. | [[bredikhina_2025]] | Embedded case study of MetaBirthday with four named core interviews | single-case qualitative | Observation from 2019; project 2022-2023 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +144,12 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- Organizational categories vary by field. In the VTuber case,
+  "individual" means not company-affiliated; it does not establish solo
+  production, absence of contracts or partners, or noncommercial
+  motivation. That definition differs from schemes that infer
+  individual status from a named host or one-person content production
+  (Bredikhina 2025, pp. 1–2). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -169,9 +182,15 @@ BrandConnect, memberships, and shopping integrations. [🤖]
   commerce changes. [🤖]
 - We also need more comparable evidence on non-elite and non-
   Western creator labor markets. [🤖]
+- A scalable operator ontology should code company affiliation, team or
+  circle production, legal form, funding, commercial partnerships, and
+  on-screen creator identity separately. MetaBirthday establishes why
+  those distinctions matter but supplies no prevalence or attention
+  estimate. [🤖]
 
 ## Sources Consulted
 
+- [[bredikhina_2025]]
 - [[abou_el_komboz_et_al_2023]]
 - [[mathur_et_al_2018]]
 - [[kumar_2019]]

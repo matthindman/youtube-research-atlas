@@ -3044,3 +3044,51 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest bredikhina_2025
+**Operation:** ingest-source
+**Branch:** ingest/bredikhina_2025
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/bredikhina_2025.md` and updated the source and
+claim registries, index, cross-linguistic-variation and creator-economy
+themes, and channel-classification method page.
+
+- Read the complete 11-page article from a verified temporary PDF. No
+  archive write was attempted because the source archive was
+  policy-blocked.
+- Bounded the evidence to MetaBirthday, one Japanese VTuber
+  collaborative project, rather than Japanese VTubers or Japanese
+  YouTube generally.
+- Recorded the complete qualitative frame: participant observation
+  beginning in 2019, interviews with Virtual Girl Nem, Kapruit, Kusaha.
+  El, and Orange, project textual materials, the researcher's embedded
+  role as lyric translator/VTuber/metaverse resident, and May 8-22,
+  2023 Akihabara fieldwork.
+- Preserved the paper's operational definition of `kojin` or
+  "individual" VTuber as non-company-affiliated, while showing that
+  affiliation does not determine production headcount, circle
+  membership, funding, partnerships, or commercial pressure.
+- Recorded the project-specific economic traces: a 300,000-yen
+  crowdfunding target, 1,364,371 yen raised by July 30, 2022, a
+  four-month recurring Akihabara screen placement, and a reported 714
+  visitors to the later virtual party.
+- Kept participant reports of skill, recognition, collaborations, and
+  promotional success distinct from unmeasured YouTube views, revenue,
+  profit, causal mobility, and population prevalence.
+- Preserved the author's own refusal to validate participant claims of
+  broad historical impact without an audience and reception study.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the peer-reviewed article reports
+  original participant observation, interviews, fieldwork, and textual
+  analysis.
+- Routed the source to `cross-linguistic-variation` and `creator-
+  economy`, with `channel_classification` used for the operator-
+  definition implications rather than as evidence of a scalable
+  classifier.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/bredikhina_2025?quick_pull=1

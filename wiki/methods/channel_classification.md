@@ -7,14 +7,16 @@ method_family: classification
 themes_touched:
   - descriptive-deficit
   - governance-data-access
+  - cross-linguistic-variation
+  - creator-economy
 project_modules:
   - classification-llm
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 28
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -27,18 +29,20 @@ verification:
 [LIT] Channel-classification methods try to discover and sort large
 sets of YouTube channels into meaningful categories without manually
 reviewing every channel one by one. In the current atlas, the method
-appears in four linked forms: Simonet's historical internal
+appears in five linked forms: Simonet's historical internal
 video-to-entity-to-taxonomy pipeline, Rieder's large-scale crawl of
 channel relations and metadata, Boesinger et al.'s embedding-based
 reconstruction of channel similarity from public traces, and Zaitsev
 and Clark's commenter-subscription discovery plus KNN classification
-pipeline (Simonet 2013, pp. 1295-1296; Rieder et al. 2020, § 2.1;
+pipeline, and Bredikhina's ethnographic clarification of Japanese
+VTuber affiliation and circle organization (Simonet 2013, pp.
+1295-1296; Rieder et al. 2020, § 2.1;
 Boesinger et al. 2024, pp. 2084-2087; Zaitsev and Clark 2025, § III;
-Appendix B-C). [🤖]
+Appendix B-C; Bredikhina 2025, pp. 1–3). [🤖]
 
 ## Where It Has Been Used
 
-[LIT] The four sources in this branch cover distinct access regimes and
+[LIT] The five sources on this page cover distinct access regimes and
 classification logics. Simonet shows how YouTube itself operationalized
 taxonomy-based channel discovery in 2013; Rieder shows what late-2019
 crawling could still do when public subscriptions, featured channels,
@@ -46,9 +50,12 @@ and high API quotas were available; Boesinger shows how to replace
 exhaustive manual channel discovery with embeddings from public
 relational traces; and Zaitsev and Clark show how co-subscription
 embeddings can support both channel discovery and supervised political
-classification when a labeled seed set is available (Simonet 2013, pp.
+classification when a labeled seed set is available. Bredikhina shows
+how qualitative fieldwork can define a locally meaningful affiliation
+category before it is scaled (Simonet 2013, pp.
 1295-1302; Rieder et al. 2020, § 2.1-§ 2.3; Boesinger et al. 2024, pp.
-2084-2087; Zaitsev and Clark 2025, § III-§ VI). [🤖]
+2084-2087; Zaitsev and Clark 2025, § III-§ VI; Bredikhina 2025, pp.
+1–3). [🤖]
 
 | Source | Data | Sample | Key Design Choice | Verified |
 |--------|------|--------|-------------------|----------|
@@ -56,6 +63,7 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| bredikhina_2025 | Participant observation, four named key-informant interviews, and project texts | One Japanese VTuber collaborative project | Defines `kojin` as non-company affiliation and shows that circle production and commercial pressure can vary independently | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -109,18 +117,28 @@ universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
+[LIT] Creator labels can collapse affiliation and production structure.
+In Bredikhina's field site, `kojin` means not affiliated with a company,
+but the creators coordinate through a circle, pool specialized labor,
+crowdfund, and work with commercial partners. A scalable taxonomy
+should therefore separate affiliation, team structure, funding, and
+partnerships (Bredikhina 2025, pp. 1–9). [🤖]
+
 ## Variants in the Literature
 
-[LIT] The current atlas now contains four direct variants. Simonet is a
+[LIT] The current atlas now contains five direct variants. Simonet is a
 historical internal product-classification design; Rieder is a public
 crawl-and-description design that treats discovery itself as a major
 methodological contribution; Boesinger is an embedding-construction
 design that asks which public trace best captures channel similarity;
 and Zaitsev and Clark is a discovery-plus-classification design that
 turns embeddings into a supervised mapping pipeline for a specific
-political universe (Simonet 2013, pp. 1295-1302; Rieder et al. 2020, §
+political universe. Bredikhina supplies a qualitative category-
+formation variant that clarifies what a field-specific operator label
+does and does not mean before automation (Simonet 2013, pp. 1295-1302;
+Rieder et al. 2020, §
 2.1-§ 2.3; Boesinger et al. 2024, pp. 2085-2087; Zaitsev and Clark
-2025, § III-§ VI). [🤖]
+2025, § III-§ VI; Bredikhina 2025, pp. 1–3). [🤖]
 
 [LIT] Another key variant is the representation layer. Some approaches
 begin from platform metadata and network links; some from off-platform
@@ -165,12 +183,16 @@ than partisan placement alone. [🤖]
 - How should the project benchmark English-linked or Reddit-linked
   classification infrastructure against multilingual and channel-tail
   coverage needs? [🤖]
+- Should "individual creator" be reserved for affiliation, production
+  headcount, public persona, or legal ownership—and which separate
+  variables are required to avoid treating circles as solo creators?
+  [🤖]
 - What is the right evaluation design when no platform-wide ground
   truth exists: label accuracy, coverage estimates, or downstream task
   performance? [🤖]
 
 ## Cross-References
 
-- **Themes:** [[descriptive_deficit]], [[governance_data_access]]
+- **Themes:** [[descriptive_deficit]], [[governance_data_access]], [[cross_linguistic_variation]], [[creator_economy]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[bredikhina_2025]]

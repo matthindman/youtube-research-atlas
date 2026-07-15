@@ -1736,3 +1736,26 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_creator_economy_individual_vtuber_circles_blur_institutional_binary
+  text: In the Japanese VTuber field, non-company-affiliated creators can organize into collaborative circles that pool specialized labor and face crowdfunding, audience, venue, retail, and promotional pressures, so company affiliation and organizational production should be measured separately.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: One Japanese MetaBirthday collaborative project observed from its 2022-2023 production and promotion cycle within participant observation beginning in 2019.
+  primary_sources:
+  - bredikhina_2025
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The evidence comes from one embedded qualitative case with four named core interviewees and no company-affiliated comparison group. It establishes a possible organizational form and variable-definition problem, not its prevalence, attention share, economic payoff, or typicality across Japanese VTubers.
+  themes:
+  - creator-economy
+  - cross-linguistic-variation
+  census_papers:
+  - paper1-attention-economy
+  - study3-media-system
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/bredikhina_2025.md
+  - wiki/themes/creator_economy.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/methods/channel_classification.md
+  verification: machine_extracted
