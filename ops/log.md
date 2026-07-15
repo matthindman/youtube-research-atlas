@@ -3044,3 +3044,39 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest imran_et_al_2024_baitbuster
+**Operation:** ingest-source
+**Branch:** ingest/imran_et_al_2024_baitbuster
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/imran_et_al_2024_baitbuster.md` and updated the
+source and claim registries, cross-linguistic theme, channel-
+classification method page, and atlas index.
+
+- Verified that this is the peer-reviewed, open-access *Data in Brief*
+  article (volume 53, article 110239; DOI
+  `10.1016/j.dib.2024.110239`), not only the preceding arXiv version.
+- Audited Mendeley Data version 1 through its public Hugging Face
+  Parquet mirror. The release contains 253,070 unique video IDs and 54
+  unique channel IDs, contradicting the abstract's statement of 58
+  channels but agreeing with the paper's 28 non-clickbait plus 26
+  clickbait method denominator.
+- Recovered label distributions: auto labels contain 29,312 clickbait
+  and 223,758 non-clickbait records; human labels cover 10,000 records
+  (5,644/4,356) and are missing for 243,070; AI labels contain
+  45,055/208,015. The other 17 released fields have no nulls.
+- Recorded that videos span January 1, 2012-August 25, 2023, while the
+  paper does not state the API retrieval date. Repository version 1 was
+  published September 21, 2023.
+- Preserved the core estimand limit: this is a purposively selected
+  Bangla clickbait-classification corpus, not a probability frame for
+  Bengali-language channels, videos, views, or clickbait prevalence.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical` because *Data in Brief* published the
+  original data article after peer review.
+- Routed to existing `cross-linguistic-variation` and `descriptive-
+  deficit` themes and the existing `channel_classification` method; no
+  taxonomy term or new page was needed.
