@@ -18,6 +18,9 @@ description: Ingest a new paper, report, or internal memo into the
 
 - Path to raw source (typically under `sources/papers/`, which is a
   symlink to the external PDF archive).
+- If the source is not yet archived, a newly acquired and verified file
+  may be added to `sources/papers/`. The archive is append-only: never
+  modify, overwrite, replace, rename, move, or delete an existing file.
 - Basic citation metadata (author, year, title, venue, DOI if known).
 - Whether the source is external scholarship or internal project
   material.

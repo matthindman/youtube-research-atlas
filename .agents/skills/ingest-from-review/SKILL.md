@@ -75,9 +75,10 @@ Same as `ingest-source`.
 - All constraints from `ingest-source` apply.
 - If the literature review and the original disagree, trust the
   original and record the discrepancy.
-- If the literature review covers the source but you cannot locate
-  the original PDF in `sources/papers/`, abort and add the missing
-  source to `ops/log.md` for acquisition.
+- If the literature review covers the source but the original PDF is
+  absent from `sources/papers/`, acquire and verify it, then add it as a
+  new file. Never alter or remove an existing archive file. If the PDF
+  cannot be acquired, abort and add the missing source to `ops/log.md`.
 
 ## Expected output
 

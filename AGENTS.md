@@ -17,8 +17,11 @@ Read these files in order:
 
 ## Non-negotiable rules
 
-1. **Raw sources are immutable.** Never modify anything under
-   `sources/`. The symlinked PDFs in `sources/papers/` are read-only.
+1. **The raw-source archive is append-only.** You may add a newly
+   acquired, verified source file under `sources/papers/`. Once a file
+   exists anywhere under `sources/`, never modify, overwrite, replace,
+   rename, move, or delete it. If a filename or file is wrong, preserve
+   the existing file and escalate rather than changing it in place.
 2. **No direct quote without a page number.** Ever.
 3. **No synthesis that hides disagreement.** Record disagreements
    explicitly with both sides cited.
@@ -90,7 +93,7 @@ all repeatable operations:
 
 | Path | Contains |
 |------|----------|
-| `sources/papers/` | Gitignored symlink to external PDF archive (read-only) |
+| `sources/papers/` | Gitignored symlink to external PDF archive (append-only: additions allowed; existing files must never be changed or removed) |
 | `sources/internal/` | Committed project memos and literature review |
 | `wiki/sources/` | Literature source cards (other people's work) |
 | `wiki/themes/` | Cross-source theme syntheses |
