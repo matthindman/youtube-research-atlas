@@ -342,8 +342,9 @@ claims:
   primary_sources:
   - mcgrady_2025
   supporting_sources: []
-  conflicting_sources: []
-  scope_conditions: Current evidence comes from English, Spanish, Hindi, and Russian random samples rather than all languages on the platform.
+  conflicting_sources:
+  - hallinan_et_al_2026
+  scope_conditions: Random-sample support comes from English, Spanish, Hindi, and Russian rather than all languages. Hallinan et al. qualify the claim at a different level of analysis by finding substantial communicative convergence among successful makeup and technology reviewers in five languages; platform composition and genre practice need not vary in the same direction.
   themes:
   - descriptive-deficit
   - cross-linguistic-variation
@@ -352,7 +353,9 @@ claims:
   - study5-cross-language
   appears_in:
   - wiki/sources/mcgrady_2025.md
+  - wiki/sources/hallinan_et_al_2026.md
   - wiki/themes/descriptive_deficit.md
+  - wiki/themes/cross_linguistic_variation.md
   verification: machine_extracted
 - id: claim_creator_economy_extreme_inequality
   text: YouTube's creator economy is extremely unequal, with a tiny fraction of channels capturing a disproportionate share of views and revenue opportunity.
@@ -1735,4 +1738,43 @@ claims:
   - wiki/sources/liu_et_al_2015.md
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
+  verification: machine_extracted
+- id: claim_cross_linguistic_successful_review_genre_convergence
+  text: Among successful YouTube makeup and technology reviewers, shared platform and genre pressures can produce substantial cross-language convergence in evaluative values and qualification strategies while leaving narrower local differences in emphasis and unequal audience success.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: Popular long-form review videos published in 2021 across English, German, Italian, Japanese, and Korean.
+  primary_sources:
+  - hallinan_et_al_2026
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The evidence is a balanced purposive sample of 200 high-view review videos retrieved through relevance-ranked searches, restricted to makeup and technology and largely to channels above 100,000 subscribers. It does not establish convergence across all creators, genres, language communities, or Shorts.
+  themes:
+  - cross-linguistic-variation
+  - creator-economy
+  census_papers:
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/hallinan_et_al_2026.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/themes/creator_economy.md
+  verification: machine_extracted
+- id: claim_creator_economy_review_genres_are_gender_segregated
+  text: Successful YouTube makeup and technology reviewing remains strongly gender-segregated even where creators converge in their basic evaluative and audience-management strategies.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: Popular long-form makeup and technology review videos published in 2021 across five languages.
+  primary_sources:
+  - hallinan_et_al_2026
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: More than 90% of sampled makeup presenters were coded as women and more than 90% of technology presenters as men, but genre and inferred gender are therefore not independently identified; gender was sometimes visually inferred, and the sample covers successful reviewers rather than the full creator population.
+  themes:
+  - creator-economy
+  census_papers:
+  - paper1-attention-economy
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/hallinan_et_al_2026.md
+  - wiki/themes/creator_economy.md
   verification: machine_extracted

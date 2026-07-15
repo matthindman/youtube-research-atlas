@@ -3044,3 +3044,41 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest hallinan_et_al_2026
+**Operation:** ingest-source
+**Branch:** ingest/hallinan_et_al_2026
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/hallinan_et_al_2026.md` and updated the source
+registry, claim registry, index, cross-linguistic-variation theme, and
+creator-economy theme.
+
+- Confirmed the source as a full-length research article in *Journal of
+  Computer-Mediated Communication* 31(1), formally dated 2026, DOI
+  `10.1093/jcmc/zmaf024`; the PDF records acceptance on October 30,
+  2025.
+- Recorded the balanced selection denominator: 20 view-ranked eligible
+  videos in each of five languages and two genres, yielding 200 reviews
+  after relevance-ranked retrieval, 2021 restriction, Shorts exclusion,
+  language/review screening, and removal of repeat channels.
+- Preserved the main inferential limit: equal cells and successful-
+  channel selection support comparison of practices but do not estimate
+  language-community prevalence, channel shares, or view shares.
+- Flagged design conflations for review: language is used as a proxy for
+  national culture without creator/audience geolocation, and genre is
+  strongly entangled with inferred presenter gender.
+- Added no dossier prose because no study5-cross-language dossier exists
+  in the current atlas and the source does not directly warrant changes
+  to the existing Paper 1 or Paper 2 dossiers.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; this is a peer-reviewed journal article
+  reporting original multilingual content analysis.
+- Routed it to existing `cross-linguistic-variation` and `creator-
+  economy` themes; no taxonomy addition was necessary.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/hallinan_et_al_2026?quick_pull=1
