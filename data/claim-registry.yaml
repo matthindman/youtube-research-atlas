@@ -1736,3 +1736,22 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_creator_categories_professional_and_influencer_roles_overlap
+  text: Professional credentials and personality-led creator practices can coexist within the same social-video account, so institutional, professional, and individual-creator categories should not be treated as automatically mutually exclusive.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Egyptian physician-vlogger interviews and vlogs from 2019-2021.
+  primary_sources:
+  - atef_et_al_2023
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: Direct support comes from 12 already-visible Egyptian health-professional vloggers using YouTube and Facebook; the study identifies hybrid identity performance but does not validate a universal channel taxonomy or estimate an attention premium.
+  themes:
+  - creator-economy
+  census_papers:
+  - paper1-attention-economy
+  - study3-media-system
+  appears_in:
+  - wiki/sources/atef_et_al_2023.md
+  - wiki/themes/creator_economy.md
+  verification: machine_extracted
