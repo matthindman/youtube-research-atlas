@@ -3044,3 +3044,14 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+## 2026-07-15 — Bredikhina (2021) ingest
+**Operation:** ingest-source
+**Branch:** ingest/bredikhina_2021
+**By:** Codex (GPT-5)
+
+- Archived and verified the 12-page version-of-record PDF (`1ebf7b22d3199be4eb8143c7fd437d571aadcb6a303d8ea35c98d52dc198f30e`) in the external YouTube paper archive; raw source left immutable. [🤖]
+- Added `bredikhina_2021` as a machine-draft source card and updated the source and claim registries, creator-economy and cross-linguistic syntheses, and atlas index. [🤖]
+- Reconstructed the evidence streams: 55 Japanese-speaking Japanese survey respondents, 15 longer-tenured respondents purposively selected for personal interviews, archived Twitter materials and broadcasts, and January-August 2020 ethnography. Recruitment used Twitter search, direct messages, and uncontrolled reposting. [🤖]
+- Corrected two manifest assumptions against the version of record: the paper says 38 survey questions, not 41; it says ten were selected for analysis but prints a numbered list of nine. The abstract's statement that 55 were interviewed is also narrowed by the methods, which identify 55 survey replies and 15 personal interviews. [🤖]
+- Scoped the substantive findings as qualitative respondent practice and narrative interpretation. Claims that bishōjo presentation brings more views or fans are perceived-demand hypotheses, not platform-metric results. [🤖]
+- Kept Japanese-speaking creator evidence separate from Japanese-language channel, content, audience, and view-share estimates. [🤖]
