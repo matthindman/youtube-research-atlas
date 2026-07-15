@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
@@ -19,9 +19,10 @@ key_sources:
   - newman_et_al_2025
   - youtube_2024
   - akgul_et_al_2022
+  - martinez_pastor_et_al_2022
 split_candidates: []
 verification:
-  machine_extracted: 30
+  machine_extracted: 33
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -172,6 +173,7 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 
 ## Sources Consulted
 
+- [[martinez_pastor_et_al_2022]]
 - [[abou_el_komboz_et_al_2023]]
 - [[mathur_et_al_2018]]
 - [[kumar_2019]]
@@ -182,6 +184,22 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - [[newman_et_al_2025]]
 - [[youtube_2024]]
 - [[akgul_et_al_2022]]
+
+## Child-Creator Professionalization as an Unmeasured Mechanism
+
+Martínez-Pastor et al. compare nine high-frequency/high-output child
+channels with six lower-frequency/lower-output channels and report
+higher mean views and reactions in the latter group. They interpret
+this as evidence that heavier production schedules may reduce
+creativity or spontaneity, in tension with accounts that link
+professionalization to success (2022, pp. 9-14). [🤖]
+
+That interpretation should not be treated as a measured labor-market
+effect. The study does not code professional status, agencies, studios,
+scripts, parent labor, production costs, brand involvement, or realized
+revenue; frequency and weekly duration are bundled in the group rule,
+and all channels are selected visible winners (Martínez-Pastor et al.
+2022, pp. 6-7, 10, 13-14). [🤖]
 
 ## Cross-References
 

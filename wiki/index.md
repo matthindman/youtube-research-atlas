@@ -38,6 +38,7 @@ executive synthesis.
 
 ## Source cards
 
+- [[martinez_pastor_et_al_2022]] — 5,388 uploads from 15 selected child/toy channels in Spain, the UK, and the US, useful for longitudinal hypotheses but not country or language population estimates
 - [[mcgrady_2023]] — random-video sampling, denominator problems, and YouTube's long tail
 - [[mcgrady_2025]] — cross-language random sampling showing English is not the platform
 - [[brown_et_al_2022]] — real-user recommendation experiment showing mild echo chambers, few rabbit holes, and a modest conservative nudge

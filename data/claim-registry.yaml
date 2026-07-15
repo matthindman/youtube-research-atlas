@@ -1736,3 +1736,26 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_descriptive_deficit_selected_head_channels_are_not_population_frames
+  text: Cross-country comparisons built from manually screened, highly ranked channels describe selected visible winners rather than country, language, topic, or platform populations.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Fifteen child/toy channels selected through global Social Blade rankings, covering uploads from 2011-2019.
+  primary_sources:
+  - martinez_pastor_et_al_2022
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The supporting study manually screened globally high-ranked channels and retained five relevant channels in each of Spain, the UK, and the US; it supplies no denominator for all relevant channels or views in any country or language.
+  themes:
+  - descriptive-deficit
+  - cross-linguistic-variation
+  census_papers:
+  - methods-companion
+  - paper1-attention-economy
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/martinez_pastor_et_al_2022.md
+  - wiki/themes/descriptive_deficit.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/methods/channel_classification.md
+  verification: machine_extracted

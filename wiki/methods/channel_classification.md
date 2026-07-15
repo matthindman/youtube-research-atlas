@@ -12,9 +12,9 @@ project_modules:
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 25
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -110,6 +110,22 @@ video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
 ## Variants in the Literature
+
+[LIT] Martínez-Pastor et al. add a manually screened head-channel
+variant. Starting from global Social Blade ranks, the authors reviewed
+high-ranked channels for two substantive attributes—a child under 14 as
+protagonist and toys as the main topic—then retained five channels in
+each of three countries. The procedure is useful for finding salient
+cases but does not report screening recall, coder reliability, a full
+candidate denominator, or rules for ambiguous operator identity
+(2022, pp. 6-7). [🤖]
+
+[PROJECT] For the Census taxonomy, child protagonist, child-directed
+content, toy topic, country, language, parent/family operation,
+agency/MCN affiliation, and brand ownership should be distinct labels.
+A single “kid YouTuber” class would collapse production organization
+into who appears on screen and reproduce the ambiguity visible in this
+study (Martínez-Pastor et al. 2022, pp. 6-7, 10-14). [🤖]
 
 [LIT] The current atlas now contains four direct variants. Simonet is a
 historical internal product-classification design; Rieder is a public

@@ -6,15 +6,16 @@ status: machine-draft
 temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
+  - martinez_pastor_et_al_2022
 split_candidates: []
 verification:
-  machine_extracted: 18
+  machine_extracted: 20
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -68,6 +69,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| Selected successful child/toy channels differ in duration and visible reaction rates across Spain, the UK, and the US, but country and viewer culture are not identified. | [[martinez_pastor_et_al_2022]] | 5,388 uploads from five manually selected high-ranked channels per country | Limited | Uploads from 2011-2019; counter observation date unreported | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -102,6 +104,11 @@ beyond the handful currently studied. [🤖]
   sets and observation windows each study actually covers, and cross-
   national language should be used sparingly unless geography is
   directly measured. [🤖]
+- Country assignment, spoken language, operator location, and audience
+  geography must remain separate fields. Martínez-Pastor et al.'s
+  country-labeled channel comparison does not measure language or
+  viewer nationality, despite interpreting reaction differences through
+  national culture (2022, pp. 6-9, 14). [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -117,6 +124,7 @@ beyond the handful currently studied. [🤖]
 
 ## Sources Consulted
 
+- [[martinez_pastor_et_al_2022]]
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]

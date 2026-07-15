@@ -3044,3 +3044,22 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+## 2026-07-15 — ingest martinez_pastor_et_al_2022
+**Operation:** ingest-source
+**Branch:** ingest/martinez_pastor_et_al_2022
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/martinez_pastor_et_al_2022.md` and updated the
+source and claim registries, descriptive-deficit, cross-linguistic, and
+creator-economy themes, channel-classification method, and index.
+
+- Verified the 19-page archived PDF and DOI.
+- Preserved the exact frame: 5,388 uploads from 15 manually screened,
+  highly ranked child/toy channels, five each in Spain, the UK, and the
+  US—not a language, country, or platform sample.
+- Distinguished country assignment from spoken language, uploader
+  location, audience geography, and reactor age.
+- Flagged winner/survivor conditioning, an unstated API/ranking date,
+  bundled frequency-duration groups, unmeasured professionalization,
+  and an internal duration inconsistency between Table 2 and the
+  conclusion.
