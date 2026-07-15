@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
@@ -19,9 +19,10 @@ key_sources:
   - newman_et_al_2025
   - youtube_2024
   - akgul_et_al_2022
+  - bidav_mehta_2024
 split_candidates: []
 verification:
-  machine_extracted: 30
+  machine_extracted: 42
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -57,6 +58,21 @@ development. [🤖]
   Cross-platform linking, memberships, marketplaces, digital
   tipping, and other hybrid strategies recur across the evidence
   base. [🤖]
+- Qualitative evidence from India, Ireland, and Turkey broadens that
+  diversification pattern: participants described brand deals,
+  merchandising, television, live appearances, licensing, diaspora
+  targeting, and cross-platform production as responses to precarious
+  advertising and visibility. (Bidav and Mehta 2024, pp. 6–9) [🤖]
+- Views are not a uniform monetary unit. Participant cases show that
+  audience geography can change revenue per view, making monetizable
+  attention distinct from cumulative attention; these cases motivate a
+  hypothesis but do not estimate national CPM schedules. (Bidav and Mehta
+  2024, pp. 6–8) [🤖]
+- Creator opportunity is also organized by language and media geography.
+  Interviewees described Hindi and Mumbai advantages over Marathi and
+  Bengali production, Turkish-language barriers to global reach, and
+  locally bounded discovery for English-producing Irish creators. (Bidav
+  and Mehta 2024, pp. 4–9) [🤖]
 - Affiliate marketing is one measurable off-platform monetization
   route, but Mathur, Narayanan, and Chetty find that disclosure was
   uncommon in a 2017 prefix sample: 3,472 YouTube videos contained
@@ -83,6 +99,12 @@ development. [🤖]
   channels, legacy media, general-industry channels, and
   commentary-driven news creators occupy different niches rather
   than collapsing into a single creator type. [🤖]
+- Bidav and Mehta make that heterogeneity operationally visible: their
+  interview sample mixes independent creators, actors, producers,
+  production-house employees and founders, MCNs, talent agents, platform
+  staff, and streaming executives. The study illuminates an ecosystem but
+  does not supply a validated individual-versus-organization channel
+  classifier. (Bidav and Mehta 2024, pp. 3, 12–13) [🤖]
 - Influencer sponsorships are another monetization layer with its own
   measurement and governance problems. Akgul et al. identify 243
   influencer VPN ad videos with 62.7 million views in a filtered
@@ -107,6 +129,14 @@ regional market, while Newman highlights creator-type and gender
 composition in a news-adjacent creator sector rather than direct
 income outcomes. [🤖]
 
+Bidav and Mehta complicate creator-economy accounts built chiefly from
+English-speaking individual influencers. Their cases suggest that
+production houses, legacy-media competition, regional-language hierarchy,
+and platform or streaming intermediaries can be central to creator work.
+Because the sample is purposive and occupationally heterogeneous, this is
+a conceptual expansion rather than a prevalence estimate. (Bidav and
+Mehta 2024, pp. 2–5, 12–13) [🤖]
+
 ## Evidence Inventory
 
 | Claim | Source | Evidence | Strength | Period | Verified |
@@ -119,6 +149,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| Language, audience geography, and local media institutions shape reported creator visibility and revenue strategies. | Bidav and Mehta 2024 | 84 purposive/snowball interviews with creators, intermediaries, and executives across India, Ireland, and Turkey | qualitative mechanism evidence | 2017-2023 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -130,6 +161,17 @@ income outcomes. [🤖]
   German-speaking channels, a purposive global channel sample,
   public platform documents, and a 24-country survey each reveal
   different slices of the creator economy. [🤖]
+- Bidav and Mehta's 84 interviews are people and occupational roles, not
+  84 channels. India contributes 68 participants, including 23
+  intermediaries or executives; Turkey contributes nine, mainly
+  production-house workers; Ireland contributes seven, mainly
+  aspirational independents. Country differences may therefore reflect
+  sample composition as well as creator-culture differences. (Bidav and
+  Mehta 2024, pp. 3, 12–13) [🤖]
+- Their a posteriori inter-referencing approach is designed for contextual
+  theory building, not formal country comparison, causal inference, or
+  estimates of how many creators experience each mechanism. (Bidav and
+  Mehta 2024, pp. 3–4) [🤖]
 - Periodization matters. The core empirical channel studies are
   anchored in 2019 or 2022-2023, while the engagement-economy
   paper reads platform strategy around 2021-2022 and Newman maps
@@ -147,11 +189,26 @@ organizational type, creator sociostructural traits, creator
 typologies, follower counts, and platform programs such as YPP,
 BrandConnect, memberships, and shopping integrations. [🤖]
 
+The qualitative source adds interview language, production language,
+creator location, audience geography, CPM perceptions, subtitling labor,
+brand-view guarantees, production-house role, legacy-media competition,
+and cross-platform survival strategies. These are mechanism variables,
+not audited platform-wide measures. (Bidav and Mehta 2024, pp. 3–8)
+[🤖]
+
 ## What This Means for Our Project
 
 - For `paper1-attention-economy`, the creator economy should be
   modeled as both an attention-concentration problem and a
   conversion-infrastructure problem. [🤖]
+- `paper1-attention-economy` should distinguish total views from the
+  advertising value of those views by audience geography and should not
+  treat a subscriber or view count as a common revenue unit. (Bidav and
+  Mehta 2024, pp. 6–8) [🤖]
+- Entity coding should distinguish independent people, organization-linked
+  creators, production houses, legacy-media channels, MCNs, and platform
+  or streaming intermediaries rather than assume one creator-channel
+  model. (Bidav and Mehta 2024, pp. 3, 12–13) [🤖]
 - For `paper2-mobility`, threshold crossing and precarity likely
   depend on movement between monetization modes as much as on raw
   audience growth. [🤖]
@@ -182,6 +239,7 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - [[newman_et_al_2025]]
 - [[youtube_2024]]
 - [[akgul_et_al_2022]]
+- [[bidav_mehta_2024]]
 
 ## Cross-References
 

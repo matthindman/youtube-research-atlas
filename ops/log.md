@@ -3044,3 +3044,54 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest bidav_mehta_2024
+**Operation:** ingest-source
+**Branch:** ingest/bidav_mehta_2024
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/bidav_mehta_2024.md` and updated the source and
+claim registries, index, cross-linguistic-variation theme, and
+creator-economy theme.
+
+- Assigned `primary_empirical`; this is a peer-reviewed 2024 *Social
+  Media + Society* article with DOI
+  `10.1177/20563051241234693`, verified on the version-of-record first
+  page and repository cover.
+- Preserved the interview denominator: 84 interviewed people, comprising
+  68 India participants (45 creators, nine intermediaries, 14 streaming
+  or platform executives), nine Turkey participants, and seven Ireland
+  participants. This is not a denominator of channels, videos, creators,
+  views, or national populations.
+- Recorded purposive and snowball recruitment, unequal country samples,
+  multiple interview modes, and the 2017–2023 fieldwork span. The authors
+  use a posteriori inter-referencing rather than a formal comparative
+  design.
+- Distinguished interview language, production language, country, creator
+  location, and audience geography. Interviews used English, Turkish,
+  Hindi, Marathi, Gujarati, Tamil, and Bengali, but the paper does not
+  publish participant counts by channel language.
+- Flagged that all Irish participants produced English-language content
+  and no Irish-language creator was recruited. The one translated
+  monolingual Bengali interview and other Bengali participant accounts
+  support mechanism discovery, not a Bengali creator-community baseline.
+- Treated reported CPM differences, brand-view guarantees, algorithmic
+  localization, and language-market advantages as qualitative participant
+  evidence rather than audited national parameters or prevalence claims.
+- Recorded the source's broad creator ecosystem: independent creators,
+  actors, producers, production-house workers and founders, MCNs, talent
+  agents, platform staff, and streaming executives. It does not validate a
+  metadata rule for individual versus organizational channels.
+
+Tier and taxonomy notes:
+
+- Routed the source to `creator-economy` and
+  `cross-linguistic-variation`; no new taxonomy term was needed.
+- Added cross-cutting claims on within-country language hierarchy,
+  audience-geography monetization, and heterogeneous creator-entity
+  definitions; also added the source to the existing off-platform
+  diversification claim.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/bidav_mehta_2024?quick_pull=1
