@@ -1736,3 +1736,26 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_descriptive_deficit_country_top_lists_do_not_measure_language_or_attention_share
+  text: Third-party country-ranked top-channel lists can describe heterogeneity within a selected national head but do not by themselves estimate content-language prevalence, platform channel coverage, or view share.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: SocialBlade Top 250 Indonesia list observed in April 2019.
+  primary_sources:
+  - badruttamam_et_al_2020
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The supporting study clusters 247 complete records from an April 2019 SocialBlade Indonesia list using categorical grade, award, topic, owner type, and estimated income; it does not analyze video language, raw view share, or channels outside the ranked list.
+  themes:
+  - descriptive-deficit
+  - cross-linguistic-variation
+  census_papers:
+  - methods-companion
+  - paper1-attention-economy
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/badruttamam_et_al_2020.md
+  - wiki/themes/descriptive_deficit.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/methods/channel_classification.md
+  verification: machine_extracted

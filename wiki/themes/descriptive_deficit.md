@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "2005-present; particularly acute for the current era"
 themes: [descriptive-deficit]
 census_papers: [paper1-attention-economy, methods-companion]
-last_refreshed: 2026-04-24
-source_count: 19
+last_refreshed: 2026-07-15
+source_count: 20
 key_sources: [mcgrady_2023, zhou_et_al_2011, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 key_sources: [mcgrady_2023, rieder_et_al_2025, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 key_sources: [mcgrady_2023, golnari_et_al_2014, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
@@ -15,7 +15,7 @@ key_sources: [mcgrady_2023, mathur_et_al_2018, munger_2024, munger_et_al_2025, n
 key_sources: [mcgrady_2023, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 split_candidates: []
 verification:
-  machine_extracted: 48
+  machine_extracted: 54
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -126,6 +126,11 @@ generalize to the wider platform (McGrady et al. 2023, p. 4; Munger
   existing descriptive literature remains country-specific, niche-
   specific, and built from top-performing public traces rather than
   platform-wide frames (Reveilhac 2024, pp. 1, 8-9). [🤖]
+- Badruttamam et al. show how a national label can still leave the
+  denominator unresolved: their data are 247 complete records from
+  SocialBlade's April 2019 Top 250 Indonesia list, not a census of
+  Indonesia-associated channels or views (Badruttamam et al. 2020,
+  pp. 263, 267). [🤖]
 
 ## Main Disagreements
 
@@ -170,6 +175,7 @@ evidence about the field and its platform-level claims as framing
 | English-language YouTube findings should not be assumed to generalize across the platform. | McGrady et al. 2025 | Random samples of English, Spanish, Hindi, and Russian public videos | multi-source | Samples collected 2023-2024; uploads through 2023 | [🤖] |
 | Large public YouTube metadata infrastructure can still be English-centric. | Ribeiro and West 2021 | 136k-channel English-language metadata corpus with explicit weighting caveats | single-source | 2019 collection covering uploads through October 2019 | [🤖] |
 | Descriptive mapping can illuminate a current YouTube subsystem while still remaining too bounded for platform-wide inference. | Reveilhac 2024 | 50-channel French alternative-news map built from top videos and commenter overlap | single-source | 2023 | [🤖] |
+| Third-party country-ranked channel lists describe a selected head rather than national platform coverage or attention share. | Badruttamam et al. 2020 | 247 complete cases from SocialBlade's April 2019 Top 250 Indonesia list | single-source | April 2019 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -214,6 +220,11 @@ evidence about the field and its platform-level claims as framing
   they focus on one national subsystem, one channel genre, and only a
   channel's top-performing videos, as in Reveilhac's French
   alternative-news mapping (Reveilhac 2024, pp. 3-6, 9). [🤖]
+- Proprietary variables can add a second selection layer after the list
+  itself. Badruttamam et al. cluster SocialBlade grade and estimated-
+  income categories without validating their construction, so those
+  bins cannot substitute for raw subscriber, view, revenue, or view-
+  share measures (Badruttamam et al. 2020, pp. 264, 267-272). [🤖]
 - Format blind spots now matter too. Violot et al. show that Shorts
   became a large and behaviorally distinct part of YouTube by 2021-
   2022, which means descriptive work still centered on regular videos

@@ -3044,3 +3044,46 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest badruttamam_et_al_2020
+**Operation:** ingest-source
+**Branch:** ingest/badruttamam_et_al_2020
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/badruttamam_et_al_2020.md` and updated the source
+and claim registries, descriptive-deficit and cross-linguistic theme
+pages, channel-classification method page, index, and log.
+
+- Verified the archived PDF against SHA256
+  `fef3a5c8b9acc67a18fb676453953e15042a548a77d73190914313c3203112ac`.
+- Preserved the provider/date scope: SocialBlade's April 2019 Top 250
+  Indonesia list, with no documented SocialBlade list URL, ranking
+  algorithm, exact extraction day, or country-assignment rule.
+- Corrected the analytic denominator to 247 complete records after
+  three records with unspecified missing data were excluded; the six
+  cluster sizes sum exactly to 247.
+- Audited the five inputs: grade, subscriber award, content category,
+  personal/non-personal ownership, and estimated annual income. The
+  article does not provide a complete integer-to-category codebook.
+- Preserved the personal-channel definition as individually owned and
+  managed and outside a company or institution, while noting the lack
+  of hybrid-case rules or reliability checks.
+- Recorded all k = 3-8 DBI values and the six-cluster minimum of
+  1.080509, while noting that random seed, repeated starts, and cluster-
+  stability diagnostics are not reported.
+- Treated SocialBlade estimated income as an unvalidated provider
+  estimate and the cluster-6 advertising recommendation as normative,
+  not as revenue evidence or a causal attention-premium estimate.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the Indonesian peer-reviewed article
+  reports original clustering of secondary channel data.
+- Routed to `descriptive-deficit` and `cross-linguistic-variation`.
+  A country-ranked top list is not Indonesian-language evidence and
+  does not estimate platform channel or view-share coverage.
+- The archived PDF was read only; no file under `sources/` was modified.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/badruttamam_et_al_2020?quick_pull=1

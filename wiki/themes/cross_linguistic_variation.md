@@ -3,18 +3,19 @@ type: theme-synthesis
 canonical_name: cross_linguistic_variation
 title: "Cross-Linguistic and Cross-National Variation on YouTube"
 status: machine-draft
-temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
+temporal_scope: "Evidence spans an April 2019 SocialBlade Indonesia top-channel list, a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
+  - badruttamam_et_al_2020
 split_candidates: []
 verification:
-  machine_extracted: 18
+  machine_extracted: 22
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -49,6 +50,11 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- Indonesian country-list evidence is not automatically Indonesian-
+  language evidence. Badruttamam et al. use SocialBlade's Indonesia
+  ranking without coding channel or video language or documenting how
+  country assignment was made (Badruttamam et al. 2020, pp. 263-264,
+  267). [🤖]
 
 ## Main Disagreements
 
@@ -68,6 +74,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| A top-channel list labeled Indonesia does not estimate Indonesian-language channel or attention shares. | [[badruttamam_et_al_2020]] | 247 complete records from SocialBlade's April 2019 Top 250 Indonesia list | Limited but useful for scope discipline | April 2019 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -77,6 +84,11 @@ above a subscriber threshold and partially corrected with rank
 weights, whereas the McGrady papers start from random public-video
 sampling. Both are useful, but they answer different questions about
 coverage, representativeness, and multilingual generalization. [🤖]
+
+Badruttamam et al. add a selected country-head design. Its ownership,
+topic, grade, award, and estimated-income clusters describe complete
+records within one proprietary ranking, while language and view share
+are not measured (Badruttamam et al. 2020, pp. 263-264, 267-272). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -102,6 +114,11 @@ beyond the handful currently studied. [🤖]
   sets and observation windows each study actually covers, and cross-
   national language should be used sparingly unless geography is
   directly measured. [🤖]
+- `study5-cross-language` should retain separate fields for country
+  assignment, channel language, video language, and audience geography;
+  the SocialBlade Indonesia frame provides only the first, through an
+  undocumented provider rule (Badruttamam et al. 2020, pp. 263, 267).
+  [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -120,6 +137,7 @@ beyond the handful currently studied. [🤖]
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
+- [[badruttamam_et_al_2020]]
 
 ## Cross-References
 
