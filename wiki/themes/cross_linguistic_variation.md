@@ -3,18 +3,19 @@ type: theme-synthesis
 canonical_name: cross_linguistic_variation
 title: "Cross-Linguistic and Cross-National Variation on YouTube"
 status: machine-draft
-temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
+temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, 2023-2024 four-language random samples, and one Bengali news-channel corpus covering 2017-May 2023"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
+  - chowdhury_et_al_2024
 split_candidates: []
 verification:
-  machine_extracted: 18
+  machine_extracted: 22
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -49,6 +50,11 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- Chowdhury et al.'s Bengali corpus expands the set of language-specific
+  resources, but its one-channel Somoy TV frame cannot establish Bengali
+  channel prevalence, topic composition, view share, or audience structure.
+  Corpus language, publisher country, and viewer geography remain distinct
+  variables. [🤖]
 
 ## Main Disagreements
 
@@ -68,6 +74,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| A large Bengali news corpus is available but does not supply a Bengali-language platform denominator. | [[chowdhury_et_al_2024]] | 16,016 deduplicated videos and 762,678 visible comments/replies from one Bangladesh-based Bengali news channel | single-source | Videos published June 2017-May 2023 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -77,6 +84,11 @@ above a subscriber threshold and partially corrected with rank
 weights, whereas the McGrady papers start from random public-video
 sampling. Both are useful, but they answer different questions about
 coverage, representativeness, and multilingual generalization. [🤖]
+
+Chowdhury et al. add a third observational strategy: a deep, browser-
+collected corpus from one institution. It is useful for within-channel NLP and
+participation analysis but cannot adjudicate the population distributions that
+the random-video studies target. [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -114,12 +126,16 @@ beyond the handful currently studied. [🤖]
 - The theme would especially benefit from sources that connect
   language, geography, and politics rather than relying on language
   alone as a proxy. [🤖]
+- For Bengali specifically, the next evidentiary step is a multi-channel or
+  probability-based frame with view denominators; adding more comments from
+  Somoy TV would not resolve the missing population frame. [🤖]
 
 ## Sources Consulted
 
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
+- [[chowdhury_et_al_2024]]
 
 ## Cross-References
 

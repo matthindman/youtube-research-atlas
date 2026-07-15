@@ -3,11 +3,11 @@ type: theme-synthesis
 canonical_name: governance_data_access
 title: "Platform Governance and Researcher Data Access"
 status: machine-draft
-temporal_scope: "Particularly attentive to the post-DSA, post-API-restriction era"
+temporal_scope: "Particularly attentive to late-2019 API access, a May 2023 browser-automation case, 2024 Search API audits, and the post-DSA era"
 themes: [governance-data-access]
 census_papers: [methods-companion]
-last_refreshed: 2026-04-24
-source_count: 11
+last_refreshed: 2026-07-15
+source_count: 12
 key_sources:
   - norton_shapiro_2024
   - rieder_et_al_2025
@@ -20,9 +20,10 @@ key_sources:
   - european_commission_2025
   - rieder_2020
   - ribeiro_jhaver_et_al_2025
+  - chowdhury_et_al_2024
 split_candidates: []
 verification:
-  machine_extracted: 43
+  machine_extracted: 46
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -58,6 +59,10 @@ pathway. [🤖]
   featured-channel links, and a 50M-unit/day Data API token, but the
   paper already notes that similarly generous tokens were no longer
   being issued for new projects (§ 2.1; note 11-12). [🤖]
+- Browser automation can bypass some API constraints without solving the
+  evidence problem. Chowdhury et al.'s 2023 NodeJS/Puppeteer collection
+  documents neither stopping/loading rules nor retrieval failures well enough
+  to estimate video or comment/reply recall. [🤖]
 - The official Search API itself can be unstable for research: Rieder,
   Padilla, and Coromina show that retrievable videos for a fixed
   publication window can drop sharply after 20-60 days and that
@@ -142,6 +147,7 @@ pathway. [🤖]
 | Governance and ownership changes can alter information quality, but the direct outcome evidence here is comparative rather than YouTube-specific. | [[ozturan_et_al_2025]] | Twitter panel plus global Decahose interrupted time-series analysis | Moderate | January 2022-April 2023 | [🤖] |
 | The DSA creates a post-October-2025 qualified-researcher route to request previously unavailable VLOP/VLOSE data, subject to DSC review. | [[european_commission_2025]] | Official policy announcement | Moderate | Post-October 2025 | [🤖] |
 | YouTube Search API results can decay and vary even with fixed query parameters. | [[rieder_et_al_2025]] | Six-month audit of eleven YouTube Data API search queries plus a European Parliament election case study | Moderate | 2024 search behavior, published 2025 | [🤖] |
+| Browser-automated collections still require denominator and recall audits. | [[chowdhury_et_al_2024]] | NodeJS/Puppeteer sequential-plus-keyword collection from one channel, with 22,757 raw and 16,016 deduplicated video records | single-source | Collection initiated May 23, 2023 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -163,6 +169,12 @@ Temporal mismatch is part of the theme rather than a nuisance. The
 strongest current sources describe different governance regimes, so the
 atlas should not collapse them into a single present-tense claim about
 what YouTube governance "is." [🤖]
+
+Collection mechanism is also not the same as completeness. Official API
+search, browser-controlled scraping, and platform-provided research access
+expose different traces; each requires its own recall, missingness, and policy
+audit rather than an assumption that public visibility means full retrieval.
+[🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -209,6 +221,9 @@ what YouTube governance "is." [🤖]
   information flows rather than just public policy text. [🤖]
 - More non-English and non-Western evidence on creator governance,
   moderation disputes, and public pressure. [🤖]
+- Reproducible evaluations of browser-based YouTube collection mechanics,
+  including scroll termination, reply expansion, rate limits, failure logs,
+  and comparison with known channel inventories. [🤖]
 - Stronger evidence on when public creator noise or media criticism
   actually changes platform policy rather than merely forcing a public
   response. [🤖]
@@ -226,6 +241,7 @@ what YouTube governance "is." [🤖]
 - [[rieder_2020]]
 - [[rieder_et_al_2025]]
 - [[ribeiro_jhaver_et_al_2025]]
+- [[chowdhury_et_al_2024]]
 
 ## Cross-References
 

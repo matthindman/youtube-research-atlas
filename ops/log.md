@@ -3044,3 +3044,42 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest chowdhury_et_al_2024
+
+**Operation:** ingest-source
+**Branch:** ingest/chowdhury_et_al_2024
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/chowdhury_et_al_2024.md` and updated the source
+registry, claim registry, atlas index, cross-linguistic variation theme,
+news-ecosystem theme, and governance/data-access theme.
+
+- Archived the verified version-of-record PDF as
+  `Chowdhury-Islam-Shatabda-2024-bengali-news-public-opinion-dataset.pdf`.
+  NCBI PMC Cloud metadata for `PMC10762352.1` supplied MD5
+  `95bd61e1da352427f9eb76f915bfd53f`, which matched the downloaded file;
+  SHA-256 is
+  `473c185fe4cfbd880c6e609b9e9226ff384336b1f9fdb53cf1189d81e8c18a25`.
+- Recorded the exact frame: one Bangladesh-based Bengali news channel
+  (Somoy TV), 22,757 raw video records, 16,016 deduplicated videos, and
+  762,678 captured comments/replies for videos published June 21, 2017-May
+  23, 2023.
+- Distinguished the sequential recent-video collection from the 19-keyword
+  collection and flagged missing stopping, loading, retry, and recall details
+  in the NodeJS/Puppeteer browser-automation method.
+- Preserved the core inferential limits: this is not a Bengali-language
+  platform denominator; comments are not an audience sample; publisher
+  country and text language do not identify viewer geography; and the
+  translation was not independently evaluated.
+- Noted the repository-wide YAML damage inherited from `origin/main`. The
+  citation validator cannot parse the pre-existing malformed source registry;
+  this branch appends a complete source record but does not repair unrelated
+  historical merge damage.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; *Data in Brief* is a peer-reviewed journal and
+  the article reports an original data collection and release.
+- Routed the source to `cross-linguistic-variation`, `news-ecosystem`, and
+  `governance-data-access`; no new taxonomy term or method page was needed.

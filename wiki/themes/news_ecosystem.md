@@ -3,11 +3,11 @@ type: theme-synthesis
 canonical_name: news_ecosystem
 title: "YouTube and the News Ecosystem"
 status: machine-draft
-temporal_scope: "2019 recommendation benchmarks, 2020 partisan-discussion evidence, a 2023 French alternative-news map, and 2024-2025 cross-national creator and audience surveys"
+temporal_scope: "2019 recommendation benchmarks, 2020 partisan-discussion evidence, a Bengali single-channel corpus covering 2017-May 2023, a 2023 French alternative-news map, and 2024-2025 cross-national creator and audience surveys"
 themes: [news-ecosystem]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-16
-source_count: 6
+last_refreshed: 2026-07-15
+source_count: 7
 key_sources:
   - lee_et_al_2022
   - huang_yang_2024
@@ -15,9 +15,10 @@ key_sources:
   - reveilhac_2024
   - newman_et_al_2025
   - reuters_dnr_2025
+  - chowdhury_et_al_2024
 split_candidates: []
 verification:
-  machine_extracted: 29
+  machine_extracted: 33
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -40,6 +41,10 @@ The news ecosystem on YouTube is no longer well described as a choice between in
 - News and public-affairs attention can be organized through hybrid alternative-media ecologies rather than a simple legacy-versus-creator split. Reveilhac's French case shows overlapping channel clusters that mediate between politics, entertainment, and re-information. [🤖]
 - Cross-platform comparison matters too. Lee et al. show that controversial political YouTube attention and Twitter attention do not line up ideologically: left-leaning videos often lead on YouTube views and engagement while right-leaning videos lead on Twitter diffusion and attention persistence. [🤖]
 - The evidence base is better than the old two-report scaffold, but it remains uneven across countries, methods, and platform layers. The strongest global evidence is still survey-based, while the strongest structural evidence remains country- or interface-specific. [🤖]
+- Bengali-language news research now includes a sizable Somoy TV data release,
+  but the 762,678 captured comments/replies represent visible participation on
+  one institutional channel, not a representative news audience or a measure
+  of Bangladeshi public opinion. [🤖]
 
 ## Main Disagreements
 
@@ -56,6 +61,7 @@ The news ecosystem on YouTube is no longer well described as a choice between in
 | French alternative news on YouTube forms five channel clusters with overlapping active publics. | Reveilhac 2024 | 50-channel, 500-video case study with manual coding and commenter-overlap network | single-source | 2023 | [🤖] |
 | Commentary-led creators are central to YouTube's contemporary news-creator layer across 24 countries. | Newman et al. 2025 | Open-text survey responses plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | YouTube remains a high-reach global news platform and a major video distribution channel for commentary and podcasts. | Reuters Institute 2025 | 48-market survey data plus trend comparisons and country cases | single-source | 2025 with 2020/2021 trend context | [🤖] |
+| A large Bengali institutional-news comment corpus exists, but its one-channel mixed-retrieval frame does not measure the wider Bengali news ecosystem or audience. | [[chowdhury_et_al_2024]] | 16,016 Somoy TV videos plus 762,678 visible comments/replies | single-source | June 2017-May 2023 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -64,6 +70,10 @@ The news ecosystem on YouTube is no longer well described as a choice between in
 - Reveilhac is the richest supply-side map in the theme, but it is a French case study of alternative news rather than a cross-national or platform-wide census. [🤖]
 - Newman and Reuters are much broader geographically, but both rely on survey recall and category coding rather than direct observation of channel catalogs or recommendation paths. [🤖]
 - All five sources face boundary problems around journalism, commentary, personality, alternative media, and politics. The disagreement is partly substantive and partly classificatory. [🤖]
+- Chowdhury et al. observe a different layer again: publisher output and
+  visible comment threads from one channel. Their corpus is valuable for text
+  analysis, but comments, views, recalled news use, and audience exposure are
+  not interchangeable measures. [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -80,6 +90,9 @@ The current evidence base uses category-transition probabilities, Markov-chain s
 - We still need direct channel-level and video-level evidence about what people actually watch on YouTube for news, not just whom they recall, comment on, or are structurally exposed to. [🤖]
 - The current corpus cannot yet tell us how recommendations, subscriptions, and actual viewing histories jointly shape news exposure over time. [🤖]
 - More country-bounded supply-side studies are needed to know whether Reveilhac's clustered French pattern generalizes elsewhere. [🤖]
+- Bengali news research needs multiple institutional and creator channels plus
+  explicit channel/video denominators before it can benchmark ecosystem-level
+  supply, attention, or institutional premiums. [🤖]
 - We also need stronger evidence on the reliability, durability, and business sustainability of news creators on YouTube. [🤖]
 
 ## Sources Consulted
@@ -90,6 +103,7 @@ The current evidence base uses category-transition probabilities, Markov-chain s
 - [[reveilhac_2024]]
 - [[newman_et_al_2025]]
 - [[reuters_dnr_2025]]
+- [[chowdhury_et_al_2024]]
 
 ## Cross-References
 
