@@ -9,8 +9,9 @@ claims:
   supporting_sources:
   - zhou_et_al_2011
   - zaitsev_clark_2025
+  - daoudi_awais_2026
   conflicting_sources: []
-  scope_conditions: Especially acute for studies built from convenience, seed-based, or recommendation-based samples.
+  scope_conditions: Especially acute for studies built from convenience, seed-based, purposive-channel, comment-based, or recommendation-based samples.
   themes:
   - descriptive-deficit
   census_papers:
@@ -20,7 +21,9 @@ claims:
   - wiki/sources/mcgrady_2023.md
   - wiki/sources/zhou_et_al_2011.md
   - wiki/sources/zaitsev_clark_2025.md
+  - wiki/sources/daoudi_awais_2026.md
   - wiki/themes/descriptive_deficit.md
+  - wiki/themes/cross_linguistic_variation.md
   verification: machine_extracted
 - id: claim_descriptive_deficit_multilingual_misrepresentation
   text: English-centric or user-experienced views of YouTube are not representative of the platform's broader linguistic composition.
