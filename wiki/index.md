@@ -111,6 +111,7 @@ executive synthesis.
 - [[akgul_et_al_2022]] — large-scale RPS study of influencer VPN ads showing how post-sampling thresholds change the substantive estimand
 - [[paolillo_et_al_2019]] — historical YouTube channel-network crawl useful for genre history but not representative denominator claims
 - [[liu_et_al_2015]] — RPS duplicate-video study showing how video-count denominators can include repeated visual content
+- [[chowdhury_et_al_2024]] — one-channel Somoy TV corpus releasing Bengali news metadata and 762,678 visible comments/replies, with sharp limits on language-wide and audience inference
 
 ## Paper dossiers
 

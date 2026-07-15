@@ -1736,3 +1736,64 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_cross_linguistic_bengali_news_corpus_is_single_channel
+  text: A large Bengali-language YouTube corpus can provide useful within-channel news and comment data while remaining unable to estimate Bengali YouTube's channel, upload, topic, or view distributions when it comes from one publisher channel.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Somoy TV videos published June 21, 2017-May 23, 2023 and collected beginning May 23, 2023.
+  primary_sources:
+  - chowdhury_et_al_2024
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The supporting paper releases 16,016 deduplicated videos from one Bangladesh-based Bengali news channel; it is evidence about corpus construction and scope, not Bengali-language platform prevalence.
+  themes:
+  - cross-linguistic-variation
+  - descriptive-deficit
+  census_papers:
+  - methods-companion
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/chowdhury_et_al_2024.md
+  - wiki/themes/cross_linguistic_variation.md
+  verification: machine_extracted
+- id: claim_news_comments_are_participation_not_audience
+  text: YouTube comments and replies measure visible, self-selected participation and should not be treated as a representative audience or public-opinion sample without additional sampling evidence.
+  claim_type: methodological
+  evidence_strength: multi-source
+  temporal_scope: Visible comments in bounded YouTube channel and political-channel corpora, including Somoy TV videos published through May 2023.
+  primary_sources:
+  - chowdhury_et_al_2024
+  supporting_sources:
+  - munger_et_al_2025
+  - reveilhac_2024
+  conflicting_sources: []
+  scope_conditions: The Chowdhury paper supplies a large one-channel Bengali comment/reply corpus but no viewer-to-commenter sampling model; the claim concerns inference from comments, not whether comments are substantively valuable data.
+  themes:
+  - news-ecosystem
+  - descriptive-deficit
+  census_papers:
+  - methods-companion
+  - study3-media-system
+  appears_in:
+  - wiki/sources/chowdhury_et_al_2024.md
+  - wiki/themes/news_ecosystem.md
+  verification: machine_extracted
+- id: claim_governance_browser_scrapes_require_recall_audits
+  text: Browser-automated YouTube collections need explicit stopping rules, loading and pagination mechanics, retry and failure accounting, and denominator checks before their recall or completeness can be evaluated.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: NodeJS/Puppeteer collection initiated May 23, 2023 under YouTube's then-current public interface.
+  primary_sources:
+  - chowdhury_et_al_2024
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The supporting paper reports browser automation plus sequential and keyword retrieval but does not document enough mechanics to estimate video or comment/reply recall.
+  themes:
+  - governance-data-access
+  - descriptive-deficit
+  census_papers:
+  - methods-companion
+  appears_in:
+  - wiki/sources/chowdhury_et_al_2024.md
+  - wiki/themes/governance_data_access.md
+  verification: machine_extracted
