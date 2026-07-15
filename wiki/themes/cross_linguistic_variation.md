@@ -3,18 +3,19 @@ type: theme-synthesis
 canonical_name: cross_linguistic_variation
 title: "Cross-Linguistic and Cross-National Variation on YouTube"
 status: machine-draft
-temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
+temporal_scope: "Evidence spans a Russia-account Popular-interface election case from early 2018, a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
+  - litvinenko_2021
 split_candidates: []
 verification:
-  machine_extracted: 18
+  machine_extracted: 22
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -49,6 +50,11 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- Country-configured interfaces and language-specific corpora are
+  different objects: Litvinenko's Russia-registered account supplies a
+  bounded national-interface case but does not identify the spoken
+  language, uploader country, or viewer geography of all retained videos
+  (pp. 4–5). [🤖]
 
 ## Main Disagreements
 
@@ -68,6 +74,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| A Russia-configured interface can surface a strongly oppositional political-video public without establishing the composition of Russian-language YouTube. | [[litvinenko_2021]] | 169 political videos retained from one Russia-registered account's daily 12-slot Popular interface | Bounded case | January 28-March 25, 2018 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -77,6 +84,11 @@ above a subscriber threshold and partially corrected with rank
 weights, whereas the McGrady papers start from random public-video
 sampling. Both are useful, but they answer different questions about
 coverage, representativeness, and multilingual generalization. [🤖]
+
+Litvinenko adds a third distinction: interface geography is neither
+content language nor audience geography. A stable account and a daily
+interface protocol improve internal consistency, but do not convert the
+result into a national or linguistic population sample (pp. 4–5). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -102,6 +114,10 @@ beyond the handful currently studied. [🤖]
   sets and observation windows each study actually covers, and cross-
   national language should be used sparingly unless geography is
   directly measured. [🤖]
+- `study5-cross-language` should store account region, interface region,
+  detected content language, uploader geography, and viewer geography as
+  separate variables rather than treating “Russian YouTube” as a single
+  interchangeable category. [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -120,6 +136,7 @@ beyond the handful currently studied. [🤖]
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
+- [[litvinenko_2021]]
 
 ## Cross-References
 

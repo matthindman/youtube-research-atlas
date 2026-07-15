@@ -3044,3 +3044,46 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest litvinenko_2021
+**Operation:** ingest-source
+**Branch:** ingest/litvinenko_2021
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/litvinenko_2021.md` and updated the source
+registry, cross-linguistic-variation theme, news-ecosystem theme, and
+index.
+
+- Audited the complete sample flow: 176 political-content candidates
+  from the daily 12-slot Popular interface, minus seven videos dealing
+  only with domestic Ukrainian politics, yielding 169 retained videos
+  from 79 publishing accounts.
+- Kept the observational frame explicit: one persistent account
+  registered in Russia, observed January 28-March 25, 2018. This is not
+  a Russian-language sample, a national audience panel, a total-view
+  denominator, or a census of political videos.
+- Recorded the distinct finding denominators: 79 publisher accounts,
+  46 videos supporting political figures, 47 videos opposing political
+  figures, and 29 sampled videos above one million cumulative views.
+- Recorded the reliability procedure: a 60-video pilot and a reported
+  60-video double-coded subset, without a statement about whether they
+  overlap; Cohen's-kappa agreement was reported as 88%-99% across
+  variables.
+- Routed the source to `news-ecosystem` for the institutional,
+  oppositional, and YouTube-only actor comparison and to
+  `cross-linguistic-variation` to preserve the distinction between
+  country-configured interface, language, uploader location, and viewer
+  geography.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical` because this peer-reviewed journal
+  article reports original daily interface observation and manual
+  qualitative content analysis.
+- Used existing `news-ecosystem` and `cross-linguistic-variation`
+  taxonomy entries; no new taxonomy concept or claim-registry entry was
+  needed.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/litvinenko_2021?quick_pull=1

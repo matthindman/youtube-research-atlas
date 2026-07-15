@@ -3,11 +3,11 @@ type: theme-synthesis
 canonical_name: news_ecosystem
 title: "YouTube and the News Ecosystem"
 status: machine-draft
-temporal_scope: "2019 recommendation benchmarks, 2020 partisan-discussion evidence, a 2023 French alternative-news map, and 2024-2025 cross-national creator and audience surveys"
+temporal_scope: "A Russia-account election-interface case from early 2018, 2019 recommendation benchmarks, 2020 partisan-discussion evidence, a 2023 French alternative-news map, and 2024-2025 cross-national creator and audience surveys"
 themes: [news-ecosystem]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-16
-source_count: 6
+last_refreshed: 2026-07-15
+source_count: 7
 key_sources:
   - lee_et_al_2022
   - huang_yang_2024
@@ -15,9 +15,10 @@ key_sources:
   - reveilhac_2024
   - newman_et_al_2025
   - reuters_dnr_2025
+  - litvinenko_2021
 split_candidates: []
 verification:
-  machine_extracted: 29
+  machine_extracted: 34
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -25,7 +26,7 @@ verification:
 
 # YouTube and the News Ecosystem
 
-> Temporal scoping is mandatory here. The current five-source corpus now supports a real synthesis, but it still mixes a 2019 recommendation benchmark, a 2020 partisan discussion study, a 2023 France case, and 2024-2025 survey snapshots rather than a unified current-platform census.
+> Temporal scoping is mandatory here. The current seven-source corpus now supports a real synthesis, but it still mixes a bounded 2018 Russian-election interface case, a 2019 recommendation benchmark, a 2020 partisan discussion study, a 2023 France case, and 2024-2025 survey snapshots rather than a unified current-platform census.
 
 ## Why This Theme Matters
 
@@ -40,12 +41,23 @@ The news ecosystem on YouTube is no longer well described as a choice between in
 - News and public-affairs attention can be organized through hybrid alternative-media ecologies rather than a simple legacy-versus-creator split. Reveilhac's French case shows overlapping channel clusters that mediate between politics, entertainment, and re-information. [🤖]
 - Cross-platform comparison matters too. Lee et al. show that controversial political YouTube attention and Twitter attention do not line up ideologically: left-leaning videos often lead on YouTube views and engagement while right-leaning videos lead on Twitter diffusion and attention persistence. [🤖]
 - The evidence base is better than the old two-report scaffold, but it remains uneven across countries, methods, and platform layers. The strongest global evidence is still survey-based, while the strongest structural evidence remains country- or interface-specific. [🤖]
+- In Litvinenko's bounded 2018 Russian-election case, opposition-linked
+  and YouTube-only actors outperformed pro-state actors in the videos
+  surfaced by one account's Popular interface, showing that institutional
+  advantage cannot be assumed to operate identically across political
+  systems or platform surfaces (pp. 5–7). [🤖]
 
 ## Main Disagreements
 
 - The current evidence base does not support a simple story that creators have displaced institutional journalism everywhere. Reuters shows that traditional brands still retain stronger positions in some markets and remain important for verification, while Newman emphasizes substantial cross-country variation in how central creators are. [🤖]
 - There is also a category disagreement. Newman uses a creator typology, Reuters separates news creators from personalities while acknowledging overlap, and Reveilhac maps clusters that combine politics, entertainment, opposition, and business strategies in hybrid ways. [🤖]
 - The mechanism disagreement is now clearer: Huang emphasizes recommendation structure, Wu emphasizes interaction structure, and Reuters/Newman emphasize audience-side attention. Those are related but not interchangeable ways of describing the YouTube news system. [🤖]
+- Litvinenko complicates any universal “institutional attention premium”:
+  professional opposition actors and YouTube-native channels dominated
+  this interface corpus, while pro-state actors often imitated amateur
+  styles. The result is an election- and interface-specific contrast, not
+  a general estimate that institutions lack attention advantages
+  (pp. 5–7). [🤖]
 
 ## Evidence Inventory
 
@@ -56,14 +68,20 @@ The news ecosystem on YouTube is no longer well described as a choice between in
 | French alternative news on YouTube forms five channel clusters with overlapping active publics. | Reveilhac 2024 | 50-channel, 500-video case study with manual coding and commenter-overlap network | single-source | 2023 | [🤖] |
 | Commentary-led creators are central to YouTube's contemporary news-creator layer across 24 countries. | Newman et al. 2025 | Open-text survey responses plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | YouTube remains a high-reach global news platform and a major video distribution channel for commentary and podcasts. | Reuters Institute 2025 | 48-market survey data plus trend comparisons and country cases | single-source | 2025 with 2020/2021 trend context | [🤖] |
+| Opposition and YouTube-only political actors dominated the bounded Popular-interface corpus during Russia's 2018 presidential campaign. | [[litvinenko_2021]] | 169 retained political videos from 79 publishing accounts; manual orientation and genre coding | single-source bounded case | January 28-March 25, 2018 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
-- The five sources observe different layers of the ecosystem: Huang studies recommendation structure, Wu studies visible discussion, Reveilhac studies channel supply and overlap, and Newman/Reuters study reported audience attention. [🤖]
+- The seven sources observe different layers of the ecosystem: Litvinenko studies a popularity interface, Huang studies recommendation structure, Wu studies visible discussion, Reveilhac studies channel supply and overlap, Lee studies cross-platform attention, and Newman/Reuters study reported audience attention. [🤖]
 - Huang and Wu are both structurally informative, but one is an incognito interface audit and the other is a commenter-population study. Neither is a direct measure of total viewing. [🤖]
 - Reveilhac is the richest supply-side map in the theme, but it is a French case study of alternative news rather than a cross-national or platform-wide census. [🤖]
 - Newman and Reuters are much broader geographically, but both rely on survey recall and category coding rather than direct observation of channel catalogs or recommendation paths. [🤖]
-- All five sources face boundary problems around journalism, commentary, personality, alternative media, and politics. The disagreement is partly substantive and partly classificatory. [🤖]
+- All seven sources face boundary problems around journalism, commentary, personality, alternative media, and politics. The disagreement is partly substantive and partly classificatory. [🤖]
+- Litvinenko observes a daily popularity surface rather than a channel
+  roster, recommendation trail, or viewing panel. Its 41 oppositional,
+  27 pro-state, and 11 neutral publishers therefore describe accounts
+  represented in the retained corpus, not Russian news supply or audience
+  shares (pp. 4–6). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -74,6 +92,11 @@ The current evidence base uses category-transition probabilities, Markov-chain s
 - For `paper1-attention-economy`, news and public-affairs attention on YouTube cannot be modeled as legacy journalism alone. Creator-led commentary, alternative clusters, and recommendation-driven entertainment drift are part of the same ecosystem. [🤖]
 - For `study3-media-system`, the theme now offers a better bridge between global survey orientation and subsystem mapping, but it still needs more country cases and more direct exposure measures. [🤖]
 - For the methods companion, the theme reinforces that recommendation structure, channel supply, audience overlap, and self-reported attention should be treated as complementary rather than interchangeable measures. [🤖]
+- For `study3-media-system`, the 2018 Russia case supplies a bounded
+  precedent for coding institutional, opposition, YouTube-only, and
+  hybrid actors, while warning that production style cannot by itself
+  establish organizational ownership or political alignment (pp. 5–7).
+  [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -90,6 +113,7 @@ The current evidence base uses category-transition probabilities, Markov-chain s
 - [[reveilhac_2024]]
 - [[newman_et_al_2025]]
 - [[reuters_dnr_2025]]
+- [[litvinenko_2021]]
 
 ## Cross-References
 
