@@ -3044,3 +3044,43 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest ergen_2024
+**Operation:** ingest-source
+**Branch:** ingest/ergen_2024
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/ergen_2024.md` and updated the source registry,
+claim registry, index, cross-linguistic-variation theme, creator-economy
+theme, and channel-classification method page.
+
+- Read the full 22-page article and retained the exact discovery frame:
+  139 religious queries, first 30 YouTube results per query, at least
+  50,000 subscribers, three years of religious-content production,
+  recent activity, Turkish-language religious content, and 176 eligible
+  channels in March 2024.
+- Recorded the operator counts (93 community, 67 individual, and 16
+  traditional-media extensions) while flagging that these are the
+  author's study-specific categories rather than an established
+  individual-versus-institutional ontology.
+- Separated the paper's author-created "algorithmic authority" metric
+  bins from recommendation exposure, audience legitimacy, and a causal
+  institutional attention premium.
+- Preserved the difference between channel counts and attention: the
+  content-category distribution does not estimate category view share.
+- Flagged the limits of the visible-monetization proxy, mixed-content
+  channel totals, absent recall audit, high-subscriber threshold, and
+  unreported intercoder reliability.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the peer-reviewed journal article
+  reports original channel discovery, coding, and descriptive analysis.
+- Routed the source to `cross-linguistic-variation` and `creator-economy`
+  and to the `channel_classification` method page. Its language evidence
+  is about a Turkish-language religious subsystem, not country-level
+  YouTube use or all Turkish-language channels.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/ergen_2024?quick_pull=1

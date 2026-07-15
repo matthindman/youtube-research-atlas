@@ -1736,3 +1736,24 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_cross_linguistic_turkish_religious_channel_operator_heterogeneity
+  text: A thresholded search-led inventory of established Turkish-language religious channels is organizationally heterogeneous, with community-operated channels forming a majority and individually operated and traditional-media-extension channels also making up substantial identifiable groups.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: Active Turkish-language religious channels inventoried in March 2024.
+  primary_sources:
+  - ergen_2024
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The 176-channel inventory requires at least 50,000 subscribers, three years of religious-content production, recent activity, and appearance within the first 30 results for at least one of 139 queries. Operator categories are the author's study-specific rules, and the finding does not estimate all Turkish-language channels, uploader geography, view shares, or an institutional attention premium.
+  themes:
+  - cross-linguistic-variation
+  - creator-economy
+  census_papers:
+  - paper1-attention-economy
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/ergen_2024.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/themes/creator_economy.md
+  verification: machine_extracted

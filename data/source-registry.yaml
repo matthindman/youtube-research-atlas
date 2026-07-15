@@ -2139,3 +2139,35 @@ sources:
   notes: Hybrid search/browse/crawl source useful for historical network interpretation and for anchoring later critique of non-systematic crawl frames; not a representative platform-wide sample.
   temporal_scope: Random Prefix Sampling collection conducted July 2013
   notes: RPS-based duplicate-level study; useful as a two-stage precedent because duplicate candidates are generated through title search and then validated by visual comparison and manual review.
+- id: ergen_2024
+  type: journal_article
+  evidence_tier: primary_empirical
+  title: 'Religious Digital Creatives in Türkiye: A Research on the Axis of Algorithmic Authority'
+  authors:
+  - Ergen, Yunus
+  year: 2024
+  venue: Türkiye İletişim Araştırmaları Dergisi / Turkish Review of Communication Studies 46
+  doi: 10.17829/turcom.1488194
+  canonical_format: pdf
+  formats_available:
+  - pdf
+  status: ingested
+  date_ingested: 2026-07-15
+  wiki_pages_touched:
+  - wiki/sources/ergen_2024.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/themes/creator_economy.md
+  - wiki/methods/channel_classification.md
+  - wiki/index.md
+  tags:
+  - cross-linguistic-variation
+  - creator-economy
+  themes:
+  - cross-linguistic-variation
+  - creator-economy
+  census_relevance: medium
+  census_papers:
+  - paper1-attention-economy
+  - study5-cross-language
+  temporal_scope: Channel discovery and screening March 11-21, 2024, with channel metrics updated March 22, 2024
+  notes: Purposive search-ranked inventory of 176 active Turkish-language religious channels with at least 50,000 subscribers and a three-year history. Use for bounded operator/content taxonomy evidence, not for Turkish YouTube prevalence, country-level inference, causal algorithm effects, or an institutional attention premium.

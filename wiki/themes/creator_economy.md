@@ -6,9 +6,10 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
+  - ergen_2024
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
   - kumar_2019
@@ -89,6 +90,12 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- Operator composition and operator advantage are different claims.
+  Ergen finds 93 community-operated, 67 individual, and 16 traditional-
+  media-extension channels in a selected Turkish-language religious
+  channel inventory, but reports no conditional estimate showing that
+  institutional status causes higher attention (Ergen 2024, pp. 30–38).
+  [🤖]
 
 ## Main Disagreements
 
@@ -119,6 +126,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| Established Turkish-language religious channels span community, individual, and traditional-media operators, but their relative attention advantage is not estimated. | [[ergen_2024]] | 176-channel search-led inventory and manual coding | single-source, selected subsystem | March 2024 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +145,12 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- Operator labels are not standardized. Ergen defines an individual by
+  a known owner or one-person production, a community by corporate form
+  or multi-person production, and a traditional-media extension by an
+  active television, radio, or newspaper parent. Those rules partly
+  overlap conceptually and should not be treated as a validated general
+  creator ontology (Ergen 2024, p. 32). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -169,9 +183,14 @@ BrandConnect, memberships, and shopping integrations. [🤖]
   commerce changes. [🤖]
 - We also need more comparable evidence on non-elite and non-
   Western creator labor markets. [🤖]
+- A robust institutional-attention-premium test still requires a
+  project-defined operator ontology and conditional comparisons of view
+  outcomes by operator type. Existing head-channel composition counts
+  do not provide that estimate. [🤖]
 
 ## Sources Consulted
 
+- [[ergen_2024]]
 - [[abou_el_komboz_et_al_2023]]
 - [[mathur_et_al_2018]]
 - [[kumar_2019]]

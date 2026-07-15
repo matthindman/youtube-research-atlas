@@ -6,9 +6,10 @@ status: machine-draft
 temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
+  - ergen_2024
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
@@ -49,6 +50,11 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- Turkish-language religious YouTube contains multiple operator forms—
+  individual, organizational or "community," and traditional-media
+  extensions—even within a highly selected head-channel subsystem.
+  Those operator labels are study-specific and should not be imported
+  as a universal individual-versus-institutional taxonomy. [🤖]
 
 ## Main Disagreements
 
@@ -68,6 +74,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| Established Turkish-language religious channels include substantial organizational and individual operator segments. | [[ergen_2024]] | Search-led inventory of 176 active channels with at least 50,000 subscribers: 93 community, 67 individual, and 16 traditional-media extensions | Limited, selected subsystem | March 2024 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -89,6 +96,12 @@ What remains weakly measured are audience-side exposure patterns, the
 full platform distribution of languages, and language communities
 beyond the handful currently studied. [🤖]
 
+Ergen adds an operator taxonomy, original-versus-stock production,
+dominant religious-content categories, visible monetization, and
+channel-total metric bins. Its evidence is compositional: it does not
+measure view share by content category, user exposure, uploader
+country, or recommendation treatment (Ergen 2024, pp. 30–38). [🤖]
+
 ## What This Means for Our Project
 
 - The atlas should treat English-language infrastructure as both an
@@ -102,6 +115,11 @@ beyond the handful currently studied. [🤖]
   sets and observation windows each study actually covers, and cross-
   national language should be used sparingly unless geography is
   directly measured. [🤖]
+- The Census should keep four constructs separate when benchmarking
+  language-specific scholarship: content language, uploader location,
+  audience geography, and topic subsystem. Ergen verifies Turkish-
+  language religious content but does not directly establish the latter
+  two constructs (Ergen 2024, pp. 30–31). [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -117,6 +135,7 @@ beyond the handful currently studied. [🤖]
 
 ## Sources Consulted
 
+- [[ergen_2024]]
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
