@@ -3044,3 +3044,54 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest dikmen_2018
+**Operation:** ingest-source
+**Branch:** ingest/dikmen_2018
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/dikmen_2018.md` and updated the source registry,
+index, descriptive-deficit and cross-linguistic themes, and the channel-
+classification method page.
+
+- Verified the 24-page open-access journal PDF, DOI
+  `10.24955/ilef.491648`, and SHA-256
+  `8afb4aab717fff7e7f0685557f480e33d0660f585e84e56cadcfc7afab363a51`.
+- Reconstructed the nested denominators: 182 universities in the YÖK
+  national list (114 state, 68 foundation), 161 identified primary
+  official channels (99 state, 62 foundation), and 146 channels in the
+  homepage-content analysis (91 state; 55 foundation implied by Figure
+  3's exact percentages).
+- Verified visually that the web-harvest produced 1,716 screenshots, not
+  171,645; the latter is a PDF-text extraction artifact caused by a
+  superscript footnote marker.
+- Distinguished aggregate inventory from harvested records: Table 2
+  totals 26,802 uploaded videos, but the study did not collect 26,802
+  video-level observations and coded only thumbnails and titles displayed
+  on channel homepages.
+- Recorded the institutional boundary: the primary channel linked from
+  the official university domain was retained, while subordinate channels
+  such as Anadolu University's 17,189-video Open Education System channel
+  were excluded.
+- Treated the language result as channel-level incidence of at least one
+  English homepage item, not a Turkish upload share or view share.
+- Treated the foundation/state view comparison as unadjusted cumulative
+  channel attention with missing About-page data, not as evidence of an
+  institutional attention premium.
+- The PDF was read from a verified temporary acquisition. The external
+  paper archive was policy-blocked for this worker, so no archival write
+  was attempted.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the peer-reviewed study reports original
+  institution-level discovery, manual web harvesting, metadata collection,
+  and content coding.
+- Routed to `descriptive-deficit` for its explicit nested denominators and
+  to `cross-linguistic-variation` as a bounded Turkish institutional-sector
+  baseline.
+- Updated `channel_classification` because the institution-list, official-
+  domain, and parent/subunit distinctions are directly reusable for the
+  Census institutional-channel protocol.
+- No claim-registry entry was added; the method lesson is incorporated in
+  the method page, and the attention comparison is not exposure-adjusted.
