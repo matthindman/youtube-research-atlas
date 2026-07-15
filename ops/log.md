@@ -3044,3 +3044,50 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest ilhan_aydogdu_2018
+**Operation:** ingest-source
+**Branch:** ingest/ilhan_aydogdu_2018
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/ilhan_aydogdu_2018.md` and updated the source and
+claim registries, creator-economy and cross-linguistic theme pages,
+channel-classification method page, index, and log.
+
+- Verified the archived PDF against SHA256
+  `73218d5a31edc1f3ad0d9417f795f84a6825f6f50b9ddda39fb99fb3e2a819ee`.
+- Audited the sample as six Turkey-based creators above 50,000
+  subscribers, with reported counts from 54,936 to 2.621 million. The
+  article does not supply a candidate frame, ranking rule, contact
+  method, refusal count, response rate, or evidence these were the exact
+  six highest-ranked creators.
+- Recorded that interview dates, mode, duration, recording,
+  transcription, language, consent, and saturation are not reported.
+  A question form is described, but no formal coding procedure, coder
+  count, codebook, negative-case method, or reliability statistic.
+- Preserved participant-level self-labels and organization: YouTuber,
+  television worker, content creator/influencer; solo production, team
+  support, agency work, and MCN intermediation.
+- Captured testimony on broad task bundles, production time, full-time
+  labor, platform advertising, sponsorship, cross-platform work,
+  audience feedback, and beliefs about success without converting any
+  of them into prevalence or causal estimates.
+- Preserved disagreement about expertise, objectivity, child content,
+  Turkey's relative platform maturity, ethics, and television's future.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; this peer-reviewed qualitative study
+  reports original in-depth interviews.
+- Routed to `creator-economy` and `cross-linguistic-variation`, with the
+  latter limited to Turkish country context. The study supplies no
+  language coding, national creator denominator, view-share coverage,
+  or attention-effect evidence.
+- Treated regular publishing and occupational self-identification as
+  study-specific creator concepts, distinct from subscriber selection,
+  legal status, platform status, ownership, team, and agency fields.
+- The archived PDF was read only; no file under `sources/` was modified.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/ilhan_aydogdu_2018?quick_pull=1
