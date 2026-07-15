@@ -12,9 +12,9 @@ project_modules:
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 25
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -110,6 +110,19 @@ video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
 ## Variants in the Literature
+
+[LIT] Mesbah and Almujaibel's Saudi case exposes a classification layer
+that channel metadata alone may hide. Their interviewees identified as
+YouTubers while working through two production companies with crews,
+advertising, sponsorship, investors, and possible television crossover
+(2019, pp. 8-10). [🤖]
+
+[PROJECT] The Census should therefore separate the visible host or
+channel persona from legal owner, production employer, financing,
+editorial control, crew structure, and MCN or broadcaster affiliation.
+The study establishes that these dimensions can diverge, but its
+two-company snowball sample does not supply a portable prevalence prior
+(Mesbah and Almujaibel 2019, pp. 1, 8-10). [🤖]
 
 [LIT] The current atlas now contains four direct variants. Simonet is a
 historical internal product-classification design; Rieder is a public

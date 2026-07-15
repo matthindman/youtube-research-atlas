@@ -38,6 +38,7 @@ executive synthesis.
 
 ## Source cards
 
+- [[mesbah_almujaibel_2019]] — interviews with 19 workers in two Saudi YouTube production companies plus a one-respondent follow-up, separating creator persona from production organization and governance constraints
 - [[mcgrady_2023]] — random-video sampling, denominator problems, and YouTube's long tail
 - [[mcgrady_2025]] — cross-language random sampling showing English is not the platform
 - [[brown_et_al_2022]] — real-user recommendation experiment showing mild echo chambers, few rabbit holes, and a modest conservative nudge

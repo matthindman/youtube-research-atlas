@@ -6,9 +6,9 @@ title: "Paper 1: YouTube's Attention Economy (working title)"
 status: machine-draft
 authors: ["Hindman, M.", "Waggoner, P.", "Tucker, J."]
 stage: scoping
-last_refreshed: 2026-04-15
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 0
+  machine_extracted: 2
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -32,6 +32,7 @@ verification:
 
 | Source | What It Supports | Claim Registry ID | Verified |
 |--------|------------------|-------------------|----------|
+| [[mesbah_almujaibel_2019]] | [LIT] Personality-led channels may be produced through companies, crews, investors, sponsors, and broadcaster relationships; visible persona and production organization are distinct (pp. 8-10). | `claim_creator_economy_visible_creator_identity_differs_from_production_organization` | [🤖] |
 
 ## [LIT] Most Relevant Limiting or Contrary Literature
 
@@ -41,6 +42,11 @@ verification:
 ## [PROJECT] Reviewer Objections to Anticipate
 
 _See [reviewer_defense.md](reviewer_defense.md) for full versions._
+
+- [PROJECT] A binary individual-versus-institution label will be
+  challenged by hybrid channels. Predeclare separate owner, operator,
+  production, financing, and editorial-control fields, then specify
+  which contrast defines any institutional attention premium. [🤖]
 
 ## [LIT] Citations to Deploy
 

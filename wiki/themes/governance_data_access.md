@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "Particularly attentive to the post-DSA, post-API-restriction era"
 themes: [governance-data-access]
 census_papers: [methods-companion]
-last_refreshed: 2026-04-24
-source_count: 11
+last_refreshed: 2026-07-15
+source_count: 12
 key_sources:
   - norton_shapiro_2024
   - rieder_et_al_2025
@@ -20,9 +20,10 @@ key_sources:
   - european_commission_2025
   - rieder_2020
   - ribeiro_jhaver_et_al_2025
+  - mesbah_almujaibel_2019
 split_candidates: []
 verification:
-  machine_extracted: 43
+  machine_extracted: 44
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -215,6 +216,7 @@ what YouTube governance "is." [🤖]
 
 ## Sources Consulted
 
+- [[mesbah_almujaibel_2019]]
 - [[norton_shapiro_2024]]
 - [[kumar_2019]]
 - [[hallinan_et_al_2025]]
@@ -226,6 +228,21 @@ what YouTube governance "is." [🤖]
 - [[rieder_2020]]
 - [[rieder_et_al_2025]]
 - [[ribeiro_jhaver_et_al_2025]]
+
+## Governance Through Unclear Legal Status
+
+Mesbah and Almujaibel add a creator-side governance mechanism distinct
+from formal platform rules. Workers in two Saudi YouTube production
+companies described unclear licensing status, police encounters during
+outdoor filming, informal legal advice, surveillance concerns, and
+deleting uploads in anticipation of audience or government reaction
+(2019, p. 11). [🤖]
+
+The evidence supports a context-specific expectation that ambiguity can
+produce anticipatory self-censorship even without a clear written rule.
+It does not estimate national prevalence: the first wave is a snowball
+sample of 19 workers, and only one returned for the follow-up four years
+later (Mesbah and Almujaibel 2019, pp. 8-11). [🤖]
 
 ## Cross-References
 

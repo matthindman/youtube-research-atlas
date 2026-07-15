@@ -3044,3 +3044,24 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest mesbah_almujaibel_2019
+**Operation:** ingest-source
+**Branch:** ingest/mesbah_almujaibel_2019
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/mesbah_almujaibel_2019.md` and updated the source
+and claim registries, creator-economy, cross-linguistic, and governance
+themes, channel-classification method, Paper 1 dossier, index, and log.
+
+- Verified the 18-page archived IntechOpen chapter and DOI.
+- Preserved the first-wave denominator: 25 contacted, 19 interviewed,
+  18 men and one woman, ten Saudis and nine non-Saudis, clustered in
+  two unnamed Saudi production companies and reached by snowballing.
+- Preserved the follow-up denominator: one of 19 original participants
+  returned four years later, so follow-up claims are not panel trends.
+- Separated participant testimony and eight contextual head-channel
+  counters from Arabic-language, Saudi-channel, and view-share claims.
+- Flagged the unreported counter date, incomplete qualitative protocol,
+  three-year/four-year timing ambiguity, and the inconsistent reported
+  average crew size of eight versus six.

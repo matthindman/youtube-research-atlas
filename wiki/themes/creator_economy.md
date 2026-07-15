@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
@@ -19,9 +19,10 @@ key_sources:
   - newman_et_al_2025
   - youtube_2024
   - akgul_et_al_2022
+  - mesbah_almujaibel_2019
 split_candidates: []
 verification:
-  machine_extracted: 30
+  machine_extracted: 34
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -172,6 +173,7 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 
 ## Sources Consulted
 
+- [[mesbah_almujaibel_2019]]
 - [[abou_el_komboz_et_al_2023]]
 - [[mathur_et_al_2018]]
 - [[kumar_2019]]
@@ -182,6 +184,27 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - [[newman_et_al_2025]]
 - [[youtube_2024]]
 - [[akgul_et_al_2022]]
+
+## Creator Identity Versus Production Organization
+
+Mesbah and Almujaibel show that an audience-facing “YouTuber” can be a
+worker in an organizational production system. Their 19 interviewees
+worked in two Saudi production companies; reported episode crews ranged
+from one to 30, and financing included personal funds, advertising,
+sponsorship, investors, and acquisition offers (2019, pp. 8-10). [🤖]
+
+This evidence sharpens the institutional-form problem without solving
+it through a single inherited definition. Visible host identity, legal
+ownership, employer, crew, financing, editorial control, and MCN or
+television relationships need separate variables. The study's two-firm
+snowball sample cannot estimate how frequent any arrangement is (Mesbah
+and Almujaibel 2019, pp. 1, 8-10). [🤖]
+
+The four-years-later result is especially fragile: only one of the 19
+original participants returned. Claims about group production giving
+way to solo creators or about security control are therefore mechanism
+evidence from one respondent, not a longitudinal estimate of creator-
+sector transition (Mesbah and Almujaibel 2019, pp. 8-10). [🤖]
 
 ## Cross-References
 
