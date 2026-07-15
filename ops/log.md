@@ -3044,3 +3044,78 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+## 2026-07-15 — Ingest felitti_2022
+
+**Operation:** ingest-source
+**Branch:** ingest/felitti_2022
+**By:** Codex (GPT-5)
+
+Ingested Guilherme Felitti's 2022 *Internet & Sociedade* article,
+`Turvando as águas: três casos de coordenação de discurso político da
+extrema-direita no YouTube Brasil`, from the archived 26-page PDF.
+
+Created `wiki/sources/felitti_2022.md` and updated
+`data/source-registry.yaml`, `wiki/methods/channel_classification.md`,
+`wiki/themes/news_ecosystem.md`, `wiki/themes/cross_linguistic_variation.md`,
+and `wiki/index.md`.
+
+### Source and archive verification
+
+- Confirmed the archived PDF at
+  `sources/papers/Felitti-2022-far-right-youtube-brazil.pdf` in the canonical
+  external paper archive; the worktree does not carry the ignored symlink.
+- Verified 26 PDF pages and SHA256
+  `793220c29a9406e3b60c0f46387043ce4962619724e0931097391510373a4b4e`.
+- Verified the journal landing page identifies *Internet & Sociedade*, volume
+  3, number 1, August 2022; no DOI is reported.
+
+### Evidence and denominator decisions
+
+- Recorded the two-stage video denominator exactly: a little more than
+  341,000 API-extracted videos from 307 selected channels, reduced to 299,470
+  videos because not all videos had automatic transcripts (p. 10).
+- Treated the roughly 87.8% retention / 12.2% omission calculation as
+  approximate because the paper reports only "a little more than" 341,000 as
+  the initial total.
+- Preserved the relevance rule: more than 50,000 subscribers and/or a channel
+  belonging to a federal-government member, after manual judgment that the
+  content aligned with Bolsonarism (p. 10; p. 30 nn. 1-2).
+- Did not relabel this as a representative Portuguese-language sample. The
+  frame is Brazilian, political, ideological, head/government-linked, and
+  transcript-conditioned; the paper reports no language classifier or known
+  share of Brazilian/Portuguese views.
+
+### Coordination inference
+
+- Recorded the paper's strongest descriptive evidence: recurring frames and
+  close publication sequences across three selected political cases, with
+  some waves following cues from Bolsonaro or close allies and others showing
+  more initial narrative variation.
+- Kept the author's cautious language of indications and suspicion. The study
+  does not observe private coordination channels, specify a statistical null,
+  establish a similarity threshold, or identify causal diffusion among
+  channels.
+- Separated content/timing evidence from audience effects. Recorded video
+  views do not establish recommendation amplification, unique reach,
+  persuasion, political effects, or attention share.
+
+### Method and theme routing
+
+- Reused existing taxonomy pages `news-ecosystem` and
+  `cross-linguistic-variation`; no new theme or debate page was needed.
+- Added the study to `channel_classification` as a purposive manual subsystem
+  variant, emphasizing the missing candidate-discovery frame, lack of
+  intercoder reliability, and downstream transcript missingness.
+- Did not add a platform-wide claim-registry entry because the case evidence
+  does not establish a cross-platform prevalence or causal claim. The source
+  card and synthesis pages instead preserve the bounded estimand.
+
+### Human attention requested
+
+- Check whether the project's Brazilian political-channel taxonomy would
+  reproduce the paper's manual Bolsonaro-alignment judgments.
+- Treat the broad *rachadinha* keyword category and narrow *Folha* query as
+  asymmetric measures when interpreting cross-corpus agenda differences.
+- If used to label coordination in later work, validate the inferred waves
+  against an explicit null model and, where possible, communication or
+  diffusion evidence.
