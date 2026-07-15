@@ -1736,3 +1736,24 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_recommendation_graphs_measure_opportunity_not_realized_attention
+  text: Query-seeded recommendation graphs measure captured recommendation opportunities under specified audit conditions, not realized impressions, clicks, views, watch time, or user trajectories.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Undated Brazilian-locale recommendation crawl conducted before a June 2020 manuscript submission.
+  primary_sources:
+  - kaiser_et_al_2021
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The supporting study used one Zika query, 450 search seeds, the top 10 anonymous recommendations, and two expansion rounds; the claim distinguishes its graph estimand from audience behavior without denying that recommendations can affect behavior.
+  themes:
+  - recommendation-radicalization
+  - descriptive-deficit
+  census_papers:
+  - methods-companion
+  - paper1-attention-economy
+  appears_in:
+  - wiki/sources/kaiser_et_al_2021.md
+  - wiki/themes/recommendation_radicalization.md
+  - wiki/methods/recommendation_audit.md
+  verification: machine_extracted
