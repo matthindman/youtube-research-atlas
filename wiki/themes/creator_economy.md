@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
@@ -19,6 +19,7 @@ key_sources:
   - newman_et_al_2025
   - youtube_2024
   - akgul_et_al_2022
+  - bredikhina_2021
 split_candidates: []
 verification:
   machine_extracted: 30
@@ -89,6 +90,17 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- Avatar-mediated creators complicate the boundary between character
+  form and producer identity. Bredikhina's Japanese VTuber respondents
+  describe human-operated virtual characters whose public persona can
+  appear autonomous even though performance depends on a human and
+  technological apparatus (Bredikhina 2021, pp. 21, 25-30). [🤖]
+- Virtual form can simultaneously widen expressive possibilities and
+  reproduce conventionalized aesthetics. Respondents associated
+  bishōjo avatars with freedom, soothing kawaii presentation, and
+  perceived popularity, while the author emphasizes their dependence
+  on established gendered archetypes and perceived fan demand
+  (Bredikhina 2021, pp. 26-30). [🤖]
 
 ## Main Disagreements
 
@@ -119,6 +131,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| Japanese VTuber respondents describe avatar performance as both expressive freedom and culturally constrained character production. | Bredikhina 2021 | Twitter-recruited survey of 55, 15 selected interviews, archived discussion, and ethnography | single-source, exploratory | January-August 2020 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +150,11 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- Bredikhina's respondent accounts and narrative analysis reveal how
+  creators interpret avatar practice, but they cannot establish a
+  bishōjo attention premium. The article reports no comparative views,
+  subscribers, audience sample, or channel-selection denominator
+  (Bredikhina 2021, pp. 22, 27). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -146,6 +164,11 @@ descriptions, monetization categories, channel topic and
 organizational type, creator sociostructural traits, creator
 typologies, follower counts, and platform programs such as YPP,
 BrandConnect, memberships, and shopping integrations. [🤖]
+
+Bredikhina adds character form, performer/avatar relation, perceived
+audience demand, bishōjo and kawaii repertoires, virtual embodiment,
+and operator visibility. These measures concern identity and cultural
+practice rather than earnings or population attention (pp. 22-30). [🤖]
 
 ## What This Means for Our Project
 
@@ -158,6 +181,11 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - For `study3-media-system`, news creators need to be treated as
   part of the wider creator economy rather than as a separate
   institutional universe. [🤖]
+- For `paper1-attention-economy`, avatar form and operator type should
+  be distinct fields: a fictional-seeming character may be operated by
+  an individual, collective, agency, or other institution. Bredikhina
+  supplies the conceptual reason for separation, not a ready-made
+  classifier (pp. 21, 25-30). [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -169,6 +197,10 @@ BrandConnect, memberships, and shopping integrations. [🤖]
   commerce changes. [🤖]
 - We also need more comparable evidence on non-elite and non-
   Western creator labor markets. [🤖]
+- Bredikhina's claim that bishōjo characters attract larger audiences
+  remains a useful testable hypothesis, not an established result. It
+  requires a defined VTuber denominator, reliable avatar-form coding,
+  and view-weighted comparisons with non-bishōjo forms. [🤖]
 
 ## Sources Consulted
 
@@ -182,6 +214,7 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - [[newman_et_al_2025]]
 - [[youtube_2024]]
 - [[akgul_et_al_2022]]
+- [[bredikhina_2021]]
 
 ## Cross-References
 

@@ -22,6 +22,42 @@ claims:
   - wiki/sources/zaitsev_clark_2025.md
   - wiki/themes/descriptive_deficit.md
   verification: machine_extracted
+- id: claim_creator_economy_avatar_form_and_operator_identity_are_distinct
+  text: A channel's public-facing avatar or character form does not by itself identify whether production is operated by an individual, collective, agency, or other institution, so character ontology and production organization should be coded separately.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Japanese VTuber practice observed January-August 2020.
+  primary_sources:
+  - bredikhina_2021
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The source establishes the conceptual distinction through qualitative evidence about human-operated virtual characters; it does not supply a validated scalable classifier for operator identity.
+  themes:
+  - creator-economy
+  census_papers:
+  - paper1-attention-economy
+  appears_in:
+  - wiki/sources/bredikhina_2021.md
+  - wiki/themes/creator_economy.md
+  verification: machine_extracted
+- id: claim_cross_linguistic_japanese_speaking_vtuber_survey_is_not_language_sample
+  text: A Japanese-language survey of Japanese-speaking creators recruited through Twitter provides evidence about respondent practice and interpretation, not the prevalence or view share of Japanese-language YouTube channels or content.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: January-August 2020 fieldwork and June 15-July 1, 2020 survey.
+  primary_sources:
+  - bredikhina_2021
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The source surveyed 55 self-selected VTubers and personally interviewed 15; neither people nor channels had known inclusion probabilities, and audience attention was not sampled.
+  themes:
+  - cross-linguistic-variation
+  census_papers:
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/bredikhina_2021.md
+  - wiki/themes/cross_linguistic_variation.md
+  verification: machine_extracted
 - id: claim_descriptive_deficit_multilingual_misrepresentation
   text: English-centric or user-experienced views of YouTube are not representative of the platform's broader linguistic composition.
   claim_type: methodological
