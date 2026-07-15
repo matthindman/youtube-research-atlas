@@ -3044,3 +3044,42 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest kruglova_konovaltseva_2020
+**Operation:** ingest-source
+**Branch:** ingest/kruglova_konovaltseva_2020
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/kruglova_konovaltseva_2020.md` and updated the
+source registry, cross-linguistic and news-ecosystem themes, index, and
+operations log.
+
+- Verified and append-only archived the nine-page CC BY publisher PDF,
+  then read the full Russian article and its English abstract.
+- Preserved the exact frame: 27 selected Russian television-channel
+  accounts observed in July 2019, with an incompletely documented
+  channel-selection rule and an unstated top-video denominator.
+- Separated Russian television institutions from Russian-language
+  channels, Russia-based uploaders, Russian viewers, and platform view
+  share; none of the latter are measured.
+- Recorded the selected-channel head metrics but did not convert them
+  into an institutional attention premium because the paper has no
+  independent-creator comparison or all-platform denominator.
+- Downgraded the paper's broad bot-inflation and Trending-exclusion
+  conclusions to unvalidated author inferences. The proposed diagnostics
+  rely on unsupported like/dislike and comment/view baselines, hidden
+  engagement fields, topic plausibility, and anecdotal comments, with
+  no ground truth, classifier output table, or enforcement observation.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical` because this is a peer-reviewed journal
+  article with original platform observation. Evidence tier does not
+  repair the weak measurement validity of its manipulation claims.
+- Routed to `news-ecosystem`, `cross-linguistic-variation`, and
+  `descriptive-deficit`; no cross-cutting claim-registry entry was
+  created for the bot claim.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/kruglova_konovaltseva_2020?quick_pull=1
