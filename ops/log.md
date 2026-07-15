@@ -3044,3 +3044,13 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+## 2026-07-15 — Bachmid and Yuhertiana (2023) ingest
+**Operation:** ingest-source
+**Branch:** ingest/bachmid_yuhertiana_2023
+**By:** Codex (GPT-5)
+
+- Archived and verified the 13-page PDF (`bb0057d914df596d4e2eae170ba832049b34d2b2d332a9ec8a200163bc17f7d1`) in the external YouTube paper archive; raw source left immutable. [🤖]
+- Added `bachmid_yuhertiana_2023` as a machine-draft source card and updated the source and claim registries, creator-economy synthesis, cross-linguistic synthesis, and atlas index. [🤖]
+- Reconstructed the paper's frame as far as the text allows: 98 purposively described Social Blade-listed Indonesian channels from a stated population of 4,561, with a 6.93-million subscriber floor and March 1-31, 2023 metrics. The paper supplies no reproducible purposive criterion or draw rule. [🤖]
+- Flagged the central construct problem: “income” is not observed payout data but a Social Blade estimate calculated from views. The reported 0.973 view-income correlation, 0.968 standardized view path, and R² = 0.950 therefore cannot establish a causal or independent attention-to-income effect. [🤖]
+- Kept the country/language distinction explicit: the source does not code language or audience geography and mixes individual creators with television organizations, so it cannot benchmark Indonesian-language view share. [🤖]
