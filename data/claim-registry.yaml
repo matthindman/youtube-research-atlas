@@ -1736,3 +1736,24 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_cross_linguistic_retrieval_and_language_filters_define_estimand
+  text: In language-specific YouTube research, query terms, search ranking, preferred-language and preferred-location parameters, automated language identification, topical relevance classification, and missing-data exclusions jointly define the observed corpus; a large final sample does not by itself establish coverage of the language community.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Brazilian climate-video retrieval covering uploads from January 1, 2019 through May 1, 2025.
+  primary_sources:
+  - dong_et_al_2025
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: Current direct support is one topic-specific Brazilian Portuguese corpus. The study does not report Search API recall, the number of channels in the final corpus, or uploader/audience geography, so the claim concerns estimand definition rather than the direction of any platform-wide language bias.
+  themes:
+  - cross-linguistic-variation
+  - descriptive-deficit
+  census_papers:
+  - methods-companion
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/dong_et_al_2025.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/methods/channel_classification.md
+  verification: machine_extracted

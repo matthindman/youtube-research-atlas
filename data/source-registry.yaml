@@ -2139,3 +2139,37 @@ sources:
   notes: Hybrid search/browse/crawl source useful for historical network interpretation and for anchoring later critique of non-systematic crawl frames; not a representative platform-wide sample.
   temporal_scope: Random Prefix Sampling collection conducted July 2013
   notes: RPS-based duplicate-level study; useful as a two-stage precedent because duplicate candidates are generated through title search and then validated by visual comparison and manual review.
+- id: dong_et_al_2025
+  type: conference_paper
+  evidence_tier: primary_empirical
+  title: Characterizing Persuasion Patterns in Climate Discourse on Brazilian Portuguese YouTube Videos
+  authors:
+  - Dong, Wenchao
+  - Locatelli, Marcelo Sartori
+  - Almeida, Virgilio
+  - Cha, Meeyoung
+  year: 2025
+  venue: Proceedings of the International Conference on Information Technology for Social Good (GoodIT '25)
+  doi: 10.1145/3748699.3749799
+  canonical_format: pdf
+  formats_available:
+  - pdf
+  status: ingested
+  date_ingested: 2026-07-15
+  wiki_pages_touched:
+  - wiki/sources/dong_et_al_2025.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/methods/channel_classification.md
+  - wiki/index.md
+  tags:
+  - cross-linguistic-variation
+  - descriptive-deficit
+  themes:
+  - cross-linguistic-variation
+  - descriptive-deficit
+  census_relevance: high
+  census_papers:
+  - methods-companion
+  - study5-cross-language
+  temporal_scope: Videos published January 1, 2019-May 1, 2025; metadata collection date and metric snapshot date are not separately reported
+  notes: Peer-reviewed GoodIT '25 proceedings paper. Its 227,159-video corpus is a filtered Brazilian-climate search corpus, not a probability sample or denominator for Brazilian Portuguese YouTube; preferred language/location parameters do not establish uploader or audience geography.
