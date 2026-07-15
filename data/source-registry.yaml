@@ -2139,3 +2139,37 @@ sources:
   notes: Hybrid search/browse/crawl source useful for historical network interpretation and for anchoring later critique of non-systematic crawl frames; not a representative platform-wide sample.
   temporal_scope: Random Prefix Sampling collection conducted July 2013
   notes: RPS-based duplicate-level study; useful as a two-stage precedent because duplicate candidates are generated through title search and then validated by visual comparison and manual review.
+- id: aji_2022
+  type: journal_article
+  evidence_tier: primary_empirical
+  title: Content Stilistics on Indonesian Youtuber Vlog
+  authors:
+  - Aji, Fajar
+  year: 2022
+  venue: 'CAPTURE: Jurnal Seni Media Rekam'
+  doi: 10.33153/capture.v13i2.4088
+  canonical_format: pdf
+  formats_available:
+  - pdf
+  status: ingested
+  date_ingested: 2026-07-15
+  wiki_pages_touched:
+  - wiki/sources/aji_2022.md
+  - wiki/themes/creator_economy.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/themes/descriptive_deficit.md
+  - wiki/index.md
+  tags:
+  - creator-economy
+  - cross-linguistic-variation
+  - descriptive-deficit
+  themes:
+  - creator-economy
+  - cross-linguistic-variation
+  - descriptive-deficit
+  census_relevance: medium
+  census_papers:
+  - paper1-attention-economy
+  - study5-cross-language
+  temporal_scope: Social Blade top-ten subscriber snapshot for October 2020; named video examples uploaded January 2018-October 2020
+  notes: Qualitative formal analysis of top-ranked Indonesian-listed channels. Exact channel table is reported, but the analyzed video corpus and coding protocol are not reproducible; audience intimacy and engagement are interpretive claims rather than measured effects. No language coding or view-share denominator.

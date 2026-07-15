@@ -3044,3 +3044,14 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+## 2026-07-15 — Aji (2022) ingest
+**Operation:** ingest-source
+**Branch:** ingest/aji_2022
+**By:** Codex (GPT-5)
+
+- Archived and verified the 16-page PDF (`0f15dddf4847a5042b22a9d41043b3b0a88a15c92b6f582c998552819bf283ad`) in the external YouTube paper archive; raw source left immutable. [🤖]
+- Added `aji_2022` as a machine-draft source card and updated both registries, the creator-economy, cross-linguistic, and descriptive-deficit syntheses, and the atlas index. [🤖]
+- Transcribed the October 2020 Social Blade top-ten table, including channels, video counts, subscribers, and view metrics. The list mixes general-public-origin creators, celebrities, gaming channels, and television corporations. [🤖]
+- Flagged the missing second-stage denominator: the paper does not enumerate its analyzed videos, scenes, selection rules, or coding protocol, and the detailed discussion names examples from only four of the ten channels. [🤖]
+- Scoped “authentic,” “dynamic,” “spontaneous,” “intimate,” and “engaging” carefully. These are interpretive claims about audiovisual construction; the study has no audience data or causal design. [🤖]
+- Preserved the distinction between a provider-defined Indonesian country ranking and Indonesian-language evidence; the paper contains no language coding or view-share denominator. [🤖]
