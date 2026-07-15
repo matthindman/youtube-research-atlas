@@ -3044,3 +3044,58 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest santini_et_al_2023
+**Operation:** ingest-source
+**Branch:** ingest/santini_et_al_2023
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/santini_et_al_2023.md` and updated the source
+registry, index, recommendation-radicalization, news-ecosystem, and
+cross-linguistic themes, and the recommendation-audit method page.
+
+- Verified the archived 22-page PDF, DOI `10.1002/poi3.380`, and SHA-256
+  `0a227764f4b89e54450e9b0da4978d50dc0ee7443fef36735fa251236594cead`.
+- Reconstructed all audit units: 205 manual homepage visits, 180 visits
+  containing Jovem Pan, 109 visits with Jovem Pan first among Brazilian
+  news, 962 Jovem Pan appearances, and 525 unique Jovem Pan videos from
+  12 official channels.
+- Clarified that first among news is not first on the whole homepage and
+  that the paper reports no denominator for total homepage or news slots.
+  Its supported outcomes are visit incidence and relative news rank, not
+  recommendation share, impressions, clicks, watch time, or views.
+- Recorded the reset protocol: Chrome incognito, no login or watch/search
+  history, random within-Brazil VPN location, deletion of each simulated
+  user, and stated device formatting and trace removal.
+- Flagged the remaining independence gap: device count, fingerprint
+  controls, exact visit timing, VPN endpoint reuse, and technical clean-
+  state verification are not reported.
+- Preserved both stages and Appendix S3 subperiods: 18 visits on August
+  23-30; 82 on September 15-October 2; and 105 on October 3-November 1,
+  totaling 205. Appendix prose's August 15 date and two 2023 screenshot
+  captions are treated as internal typos against the consistent 2022
+  methods, figures, and table.
+- Treated CNN Brasil as a qualitative comparator only. The paper does not
+  match media groups on channel portfolio, upload volume, recency,
+  subscribers, prior demand, or watch time, so the audit identifies an
+  institutional recommendation advantage but not its cause.
+- Reconstructed the February 2023 availability check: 34 of 525 unique
+  videos unavailable, 29 private, one removed by YouTube, and four not
+  disaggregated. This is not a platform or Jovem Pan takedown rate.
+- Distinguished Brazilian geography and publisher coding from Portuguese
+  language; no video-level language test or language-share denominator is
+  reported.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the peer-reviewed paper reports an
+  original manual agent-based recommendation audit and later API status
+  checks.
+- Routed to `recommendation-radicalization`, `news-ecosystem`, and
+  `cross-linguistic-variation`, with the last limited to a Brazilian
+  interface benchmark rather than a Portuguese-language sample.
+- Updated `recommendation_audit` to distinguish visit incidence, eligible-
+  source rank, item appearances, unique items, and realized attention.
+- No claim-registry entry was added because the institutional advantage is
+  bounded to one interface, period, and focal group and its mechanism is
+  not identified.

@@ -3,18 +3,19 @@ type: theme-synthesis
 canonical_name: cross_linguistic_variation
 title: "Cross-Linguistic and Cross-National Variation on YouTube"
 status: machine-draft
-temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
+temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a 2022 Brazilian election homepage audit and random public-video sample, and 2023-2024 four-language random samples"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
+  - santini_et_al_2023
 split_candidates: []
 verification:
-  machine_extracted: 18
+  machine_extracted: 22
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -49,6 +50,12 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- Country-localized interface audits add a different layer from language
+  samples. Santini et al. simulate anonymous users at random Brazilian
+  VPN locations and restrict coding to Brazilian news groups, but do not
+  test video language; their result is about a Brazilian election
+  interface, not Portuguese-language YouTube (Santini et al. 2023, pp.
+  6-9; Appendix S2-S3). [🤖]
 
 ## Main Disagreements
 
@@ -68,6 +75,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| Anonymous Brazilian homepages strongly favored Jovem Pan among local news sources during the 2022 election, but the audit does not estimate Portuguese-language recommendation or view share. | [[santini_et_al_2023]] | 205 manual cold-start homepage visits from random within-Brazil VPN locations | Strong for the bounded interface outcome; no language-wide denominator | August-November 2022 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -78,12 +86,20 @@ weights, whereas the McGrady papers start from random public-video
 sampling. Both are useful, but they answer different questions about
 coverage, representativeness, and multilingual generalization. [🤖]
 
+Santini et al. add a geography-controlled interface audit. It is useful
+for testing what an anonymous Brazilian cold-start homepage displayed,
+but country targeting, publisher nationality, content language, and viewer
+language remain separate variables (Santini et al. 2023, pp. 6-9). [🤖]
+
 ## Measures and Variables Used in the Literature
 
 Current measures include spoken-language detection, upload dates,
 channel and video metadata, subscriber ranks, weighting schemes,
 duration, categories, Shorts prevalence, views, likes, comments, and
-cross-language distributional comparisons. [🤖]
+cross-language distributional comparisons. The Brazilian audit adds
+random within-country VPN locations, visit incidence, first-news rank,
+recommendation appearances, and video availability (Santini et al. 2023,
+pp. 6-10). [🤖]
 
 What remains weakly measured are audience-side exposure patterns, the
 full platform distribution of languages, and language communities
@@ -102,11 +118,15 @@ beyond the handful currently studied. [🤖]
   sets and observation windows each study actually covers, and cross-
   national language should be used sparingly unless geography is
   directly measured. [🤖]
+- Study 5 should not treat Brazil-based audits as Portuguese observations
+  unless video language is directly classified; they remain valuable as
+  country-interface benchmarks with a different estimand. [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
-- More direct studies of non-English and non-anglophone YouTube are
-  needed, especially beyond English, Spanish, Hindi, and Russian.
+- More direct studies of non-English and nonanglophone YouTube are
+  needed. Brazil now has a strong election-interface audit, but Portuguese
+  still lacks a comparable language-wide recommendation baseline.
   [🤖]
 - The atlas still lacks strong evidence about how multilingual content
   translates into user-side exposure, recommendation, and search
@@ -120,9 +140,10 @@ beyond the handful currently studied. [🤖]
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
+- [[santini_et_al_2023]]
 
 ## Cross-References
 
-- **Methods:** _(none yet)_
+- **Methods:** [[recommendation_audit]]
 - **Debates:** _(none yet)_
 - **Papers:** [[methods_companion_dossier]], [[paper1_attention_economy_dossier]]
