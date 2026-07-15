@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
@@ -19,9 +19,10 @@ key_sources:
   - newman_et_al_2025
   - youtube_2024
   - akgul_et_al_2022
+  - atef_et_al_2023
 split_candidates: []
 verification:
-  machine_extracted: 30
+  machine_extracted: 36
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -89,6 +90,11 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- Professional and creator identities are not mutually exclusive.
+  Atef, Fleerackers, and Alperin show 12 highly visible Egyptian health
+  professionals combining credentials, clinical settings, and white
+  coats with creator awards, audience intimacy, direct address, and
+  engagement-oriented self-presentation (2023, pp. 2668-2680). [🤖]
 
 ## Main Disagreements
 
@@ -107,6 +113,13 @@ regional market, while Newman highlights creator-type and gender
 composition in a news-adjacent creator sector rather than direct
 income outcomes. [🤖]
 
+Atef et al. add a category-boundary problem: an account may be
+personality-led and influencer-like while also deriving authority from
+licensed professional status. Their “doctor-influencer” evidence argues
+against a simple institutional/individual binary, but it does not show
+that professional status causes greater attention (2023, pp. 2668-2681).
+[🤖]
+
 ## Evidence Inventory
 
 | Claim | Source | Evidence | Strength | Period | Verified |
@@ -119,6 +132,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| Professional authority and influencer practices can be performed by the same personality-led account. | Atef et al. 2023 | Interviews, two focus groups, and discourse analysis of 48 vlogs from 12 Egyptian health-professional creators | single-source | Vlogs 2019-2021; fieldwork 2021 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +151,11 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- Creator definitions are design choices. Atef et al. require a
+  professional license, Egyptian Arabic, biweekly activity, health-vlog
+  content, and at least 100,000 followers or subscribers; that identifies
+  a visible professional-creator niche, not a general creator population
+  (2023, pp. 2668-2669). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -158,6 +177,11 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - For `study3-media-system`, news creators need to be treated as
   part of the wider creator economy rather than as a separate
   institutional universe. [🤖]
+- For institutional-attention analysis, code ownership, professional
+  credential, organizational affiliation, named presenter, and creator
+  style separately. Atef et al. support the need for those dimensions
+  but provide no matched comparison or causal attention estimate
+  (2023, pp. 2668-2671, 2679-2681). [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -182,6 +206,7 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - [[newman_et_al_2025]]
 - [[youtube_2024]]
 - [[akgul_et_al_2022]]
+- [[atef_et_al_2023]]
 
 ## Cross-References
 

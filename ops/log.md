@@ -3044,3 +3044,47 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest atef_et_al_2023
+**Operation:** ingest-source
+**Branch:** ingest/atef_et_al_2023
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/atef_et_al_2023.md` and updated the source and
+claim registries, creator-economy and cross-linguistic theme pages, and
+atlas index.
+
+- Verified the 12-participant denominator from a 42-person candidate
+  database: two pharmacists, two psychologists, seven specialists, and
+  one physiologist, selected using professional-license, Egyptian-
+  dialect, health-vlog, biweekly-activity, and 100,000-follower/
+  subscriber criteria.
+- Preserved the multi-method design: 40-50 minute interviews in April-
+  May 2021, critical discourse analysis of 48 vlogs published in 2019-
+  2021, and two 90-minute focus groups in September 2021.
+- Recorded the exact four-vlog-per-participant rule and the non-
+  equivalent YouTube/Facebook popularity and engagement selection
+  procedures. The paper does not report how many participants or vlogs
+  came from each platform or how many participants attended each focus
+  group.
+- Treated Egyptian-dialect Arabic and Egyptian geography as explicit
+  inclusion criteria, while rejecting generalization to Arabic-language
+  YouTube, Egyptian YouTube, or Arab creators as populations.
+- Added a cross-cutting claim that professional credentials and
+  personality-led creator practices can overlap within one account.
+  This supports multidimensional coding, not a universal creator
+  taxonomy.
+- Made the institutional-attention scope condition explicit: the study
+  contains already-visible creators above a 100,000 threshold, no
+  matched nonprofessional or institutional-channel comparison, and no
+  attention model, so it cannot estimate a professional or
+  institutional attention premium.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; this is a peer-reviewed journal article
+  reporting original interviews, focus groups, and vlog analysis.
+- Routed to existing `creator-economy`, `cross-linguistic-variation`,
+  and `descriptive-deficit` concepts; no taxonomy addition was needed.
+- The PDF remains in `/tmp` because archive writes were policy-blocked;
+  no raw-source archive path was modified.
