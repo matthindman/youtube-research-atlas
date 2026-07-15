@@ -6,16 +6,16 @@ status: machine-draft
 temporal_scope: "2005-present; particularly acute for the current era"
 themes: [descriptive-deficit]
 census_papers: [paper1-attention-economy, methods-companion]
-last_refreshed: 2026-04-24
-source_count: 19
+last_refreshed: 2026-07-15
+source_count: 20
 key_sources: [mcgrady_2023, zhou_et_al_2011, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 key_sources: [mcgrady_2023, rieder_et_al_2025, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 key_sources: [mcgrady_2023, golnari_et_al_2014, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 key_sources: [mcgrady_2023, mathur_et_al_2018, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
-key_sources: [mcgrady_2023, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
+key_sources: [mcgrady_2023, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025, geris_tunga_2017]
 split_candidates: []
 verification:
-  machine_extracted: 48
+  machine_extracted: 58
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -112,6 +112,13 @@ generalize to the wider platform (McGrady et al. 2023, p. 4; Munger
   returned `403` at ingest time, so this remains machine-draft pending
   human verification.]* (Social Blade 2014; Social Blade n.d.; Social
   Blade n.d.). [🤖]
+- Geriş and Tunga provide a historical example of exactly that problem:
+  they describe SocialBlade's Turkey top 100 by cumulative views, but
+  report neither the provider snapshot date nor the eligible channel
+  universe or total views below rank 100. Their category shares are
+  informative inside the selected head, not concentration estimates for
+  Turkey-associated or Turkish-language YouTube (Geriş and Tunga 2017,
+  pp. 372-379). [🤖]
 - English-language evidence cannot safely stand in for YouTube as a
   whole. The current multilingual random-sample evidence shows large
   enough cross-language differences to make generalization itself an
@@ -148,6 +155,13 @@ do not answer the same representativeness question (McGrady et al.
 2023, pp. 10-13; Munger 2024, pp. 46-54; Munger et al. 2025, pp.
 8-10, 20-21). [🤖]
 
+Geriş and Tunga sharpen the difference between a ranked-head description
+and a population baseline. Their cumulative-view category totals are
+properly attention-weighted within SocialBlade's top 100, but the study
+cannot say what fraction of all Turkey-chart views those channels capture
+because the below-top-100 denominator is absent (Geriş and Tunga 2017,
+pp. 372-376). [🤖]
+
 Norton and Shapiro is a `policy_research`-tier source (academically
 authored, non-peer-reviewed venue, original bibliometric audit and
 original interview data with 48 researchers). Its findings about the
@@ -170,6 +184,7 @@ evidence about the field and its platform-level claims as framing
 | English-language YouTube findings should not be assumed to generalize across the platform. | McGrady et al. 2025 | Random samples of English, Spanish, Hindi, and Russian public videos | multi-source | Samples collected 2023-2024; uploads through 2023 | [🤖] |
 | Large public YouTube metadata infrastructure can still be English-centric. | Ribeiro and West 2021 | 136k-channel English-language metadata corpus with explicit weighting caveats | single-source | 2019 collection covering uploads through October 2019 | [🤖] |
 | Descriptive mapping can illuminate a current YouTube subsystem while still remaining too bounded for platform-wide inference. | Reveilhac 2024 | 50-channel French alternative-news map built from top videos and commenter overlap | single-source | 2023 | [🤖] |
+| Commercial top-channel charts can describe a visible head without identifying its coverage or concentration relative to the full country/language population. | Geriş and Tunga 2017 | SocialBlade Turkey top 100 ranked by cumulative views; 190,172 videos and approximately 77.8B cumulative views | bounded provider chart | Undated 2017 snapshot | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -226,6 +241,12 @@ evidence about the field and its platform-level claims as framing
   depends on available English subtitles, so its rare-content estimates
   are lower-bound and visibility-conditioned rather than a pure
   all-video prevalence estimate (Akgul et al. 2022, pp. 3-5). [🤖]
+- Ranked-head designs answer a different question again. Geriş and
+  Tunga's top 100 condition on the outcome of interest—cumulative views—
+  so category composition is expected to favor established mass-audience
+  channels. Without the provider's full eligibility and view denominator,
+  neither missing-channel mass nor top-100 concentration can be recovered
+  (Geriş and Tunga 2017, pp. 372-379). [🤖]
 - Post-March-2025 Shorts measurement adds a second format problem:
   public Shorts views now count starts and replays with no minimum
   watch-time threshold, while monetization and eligibility continue to
@@ -244,6 +265,12 @@ platforms, languages, and media types within the research record
 (McGrady et al. 2023, pp. 12-21, 33-49; Munger 2024, pp. 46-54;
 Munger et al. 2025, pp. 20-24; Norton and Shapiro 2024, pp. 3-5;
 McGrady et al. 2025, pp. 5-17). [🤖]
+
+Commercial-chart studies add rank, cumulative channel views, subscriber
+stock, video stock, and views-per-video ratios. Geriş and Tunga also show
+why those measures need consistency checks: their category view rows sum
+to 77.830B while the printed total is 77.780B, and one reported ratio is
+off by a factor of ten (p. 375). [🤖]
 
 What remains largely unmeasured is the full platform beyond public
 searchable videos, especially nonpublic content and direct audience
@@ -269,6 +296,11 @@ McGrady et al. 2025, p. 5). [🤖]
   engagement as equivalent to audience-wide attention without explicit
   scope conditions and representativeness language (Munger et al.
   2025, pp. 20-21; McGrady et al. 2023, p. 4). [🤖]
+- A top-*k* concentration claim requires both the cumulative attention
+  held by the top *k* and the corresponding all-channel denominator.
+  Geriş and Tunga provide the first quantity for a provider-defined top
+  100 but not the second, so their 2017 table is a head-composition
+  benchmark rather than a concentration benchmark (pp. 372-376). [🤖]
 - The next adjacent refreshes that matter most for Batch 1 follow-up
   are `governance_data_access` for the infrastructure side of the
   problem and `cross_linguistic_variation` for the multilingual
@@ -300,6 +332,11 @@ McGrady et al. 2025, p. 5). [🤖]
   analysis needs an explicit measurement note even when identification
   is otherwise sound (YouTube Help 2025, § Changes.to.Shorts.views.count).
   [🤖]
+- Historical country-chart studies still need reconstruction against
+  provider definitions: country assignment, snapshot time, rank cutoff,
+  eligibility, and total below-cutoff view mass are all missing from
+  Geriş and Tunga's otherwise useful 2017 top-100 description (pp.
+  372-379). [🤖]
 - A future full refresh should integrate Ribeiro and West (2021) more
   systematically with the multilingual random-sample papers rather than
   leaving its English-centric infrastructure point as an incremental
@@ -332,6 +369,7 @@ McGrady et al. 2025, p. 5). [🤖]
 - [[akgul_et_al_2022]]
 - [[paolillo_et_al_2019]]
 - [[liu_et_al_2015]]
+- [[geris_tunga_2017]]
 
 ## Cross-References
 

@@ -3044,3 +3044,79 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+## 2026-07-15 — Ingest geris_tunga_2017
+
+**Operation:** ingest-source
+**Branch:** ingest/geris_tunga_2017
+**By:** Codex (GPT-5)
+
+Ingested Ali Geriş and Yeliz Tunga's 2017 article, `Examining Top 100
+Turkish YouTube Channels` / `Türkiye’de En Çok İzlenen 100 YouTube
+Kanalının İncelenmesi`, from the publisher-hosted PDF.
+
+Created `wiki/sources/geris_tunga_2017.md` and updated
+`data/source-registry.yaml`, `wiki/themes/descriptive_deficit.md`,
+`wiki/themes/cross_linguistic_variation.md`, and `wiki/index.md`.
+
+### Source acquisition and verification
+
+- Confirmed the paper was absent from the canonical external archive.
+- Resolved the journal's indirect full-text action to an HTML viewer, then
+  extracted the exact PDF `<object>` URL:
+  `https://asosjournal.com/files/asosjournalmakaleler/1195256009_13145%20Ali%20GER%C4%B0%C5%9E.pdf`.
+- Verified a valid, unencrypted 15-page PDF with DOI
+  `10.16992/ASOS.13145` and SHA256
+  `c8b89dd7bc5a226af4c188be61ad10d80cb1c114db2ec4561a6e3f723a97a39b`.
+- Appended the exact binary as
+  `sources/papers/Geris-Tunga-2017-top-100-turkish-youtube.pdf` in the
+  external archive without modifying an existing raw source.
+
+### Provider, date, and ranking audit
+
+- Corrected the planning shorthand: the paper uses `socialblade.com`, not
+  Socialband.
+- Recorded that no exact provider snapshot or data-collection date appears in
+  the paper. The manuscript was received November 6, 2017 and published
+  December 14, but those dates only bound the likely snapshot indirectly.
+- Defined the analytic denominator as 100 channels at the head of SocialBlade's
+  Turkey chart ranked by cumulative video views.
+- Recorded that the paper does not explain SocialBlade's Turkey-country rule,
+  the eligible ranked population, rank-100 cutoff, tied ranks, missing channels,
+  or total views below rank 100.
+
+### Stock and arithmetic audit
+
+- Category rows sum to 190,172 current video-stock records and 95,091,100
+  subscribers.
+- The 12 cumulative-view rows sum to 77,830,369,790, but the printed total row
+  says 77,780,369,790—a 50,000,000-view discrepancy.
+- The reported 778,303,698 figure corresponds to the category-row sum divided
+  by 100 channels, not the printed total and not an average across 12
+  categories despite the prose label.
+- The how-to/style views-per-video entry is off by a factor of ten: the
+  published numerator and denominator yield about 518,877, not 5,188,775.
+- Treated videos, subscribers, and cumulative views as cross-sectional stocks,
+  not common-window flows or current-period attention.
+
+### Inference decisions
+
+- Preserved the finding that music, film/animation, and entertainment account
+  for about 84.5% of cumulative view stock inside the selected top 100.
+- Did not convert that figure into a Turkish platform view share. The paper
+  provides no all-channel denominator and therefore no estimate of what share
+  of total views the top 100 capture.
+- Did not infer Turkish-language composition from a provider Turkey chart; no
+  channel/video language test or audience geography is reported.
+- Treated the two education channels' 3.61 million subscriber stock as
+  evidence of large following among included channels, not direct evidence of
+  loyalty or regular viewing.
+
+### Taxonomy and human attention
+
+- Reused `descriptive-deficit` and `cross-linguistic-variation`; no new page or
+  claim-registry entry was warranted.
+- Human review should reconstruct the 2017 provider ranking if possible,
+  identify the country-assignment rule, and use recomputed row sums rather than
+  the printed view total.
+- A concentration comparison requires the missing below-rank-100 denominator;
+  this source is a head-composition benchmark, not a concentration benchmark.
