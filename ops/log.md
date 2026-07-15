@@ -3044,3 +3044,51 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest ota_et_al_2025
+**Operation:** ingest-source
+**Branch:** ingest/ota_et_al_2025
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/ota_et_al_2025.md` and updated the source and
+claim registries, index, cross-linguistic-variation,
+recommendation-radicalization, and creator-economy themes, and the
+channel-classification method page.
+
+- Read the complete seven-page ICWSM poster paper from a verified
+  temporary PDF. No archive write was attempted because the source
+  archive was policy-blocked.
+- Recorded the exact reported eligibility frame: Japanese-language
+  vaccine-keyword discovery, at least 1,000 subscribers, at least 100
+  lifetime uploads, and at least 10 uploads from April 2021 through
+  September 2024.
+- Preserved the three different denominators: 850 categorized channels,
+  143 conspiracy-labeled channels in the creator-trajectory analysis,
+  and 300 nodes in the largest comment-transition component. Table 1
+  additionally reports 32,001 videos and 6,448,577 comments, although
+  the paper does not define that video subset precisely enough to
+  reconcile it with the 100-lifetime-upload eligibility rule.
+- Documented all six channel categories and flagged that they combine
+  topic, organizational form, presentation style, monetization, and
+  inferred motive under a single-annotator scheme.
+- Recorded the GPT-4o-mini validation (100 videos; precision .90,
+  recall .98, F1 .94), the four creator-trajectory clusters, and the
+  28-channel sharp-increase cluster without converting association into
+  a causal financial-incentive claim.
+- Defined the paper's gateway result as simulated reachability in an
+  aggregate same-day comment-transition network, not observed watch
+  history, recommender exposure, belief change, or individual
+  radicalization.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; this is a peer-reviewed ICWSM poster
+  paper with original API, annotation, classification, time-series, and
+  network analysis.
+- Routed the source to `cross-linguistic-variation`, `recommendation-
+  radicalization`, and `creator-economy`, with a methods link to
+  `channel_classification`.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/ota_et_al_2025?quick_pull=1

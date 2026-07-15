@@ -7,14 +7,17 @@ method_family: classification
 themes_touched:
   - descriptive-deficit
   - governance-data-access
+  - cross-linguistic-variation
+  - recommendation-radicalization
+  - creator-economy
 project_modules:
   - classification-llm
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 29
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -27,18 +30,20 @@ verification:
 [LIT] Channel-classification methods try to discover and sort large
 sets of YouTube channels into meaningful categories without manually
 reviewing every channel one by one. In the current atlas, the method
-appears in four linked forms: Simonet's historical internal
+appears in five linked forms: Simonet's historical internal
 video-to-entity-to-taxonomy pipeline, Rieder's large-scale crawl of
 channel relations and metadata, Boesinger et al.'s embedding-based
 reconstruction of channel similarity from public traces, and Zaitsev
 and Clark's commenter-subscription discovery plus KNN classification
-pipeline (Simonet 2013, pp. 1295-1296; Rieder et al. 2020, § 2.1;
+pipeline, and Ota et al.'s single-annotator channel taxonomy paired
+with GPT title-description video classification (Simonet 2013, pp.
+1295-1296; Rieder et al. 2020, § 2.1;
 Boesinger et al. 2024, pp. 2084-2087; Zaitsev and Clark 2025, § III;
-Appendix B-C). [🤖]
+Appendix B-C; Ota et al. 2025, pp. 2636–2637). [🤖]
 
 ## Where It Has Been Used
 
-[LIT] The four sources in this branch cover distinct access regimes and
+[LIT] The five sources in this page cover distinct access regimes and
 classification logics. Simonet shows how YouTube itself operationalized
 taxonomy-based channel discovery in 2013; Rieder shows what late-2019
 crawling could still do when public subscriptions, featured channels,
@@ -46,9 +51,12 @@ and high API quotas were available; Boesinger shows how to replace
 exhaustive manual channel discovery with embeddings from public
 relational traces; and Zaitsev and Clark show how co-subscription
 embeddings can support both channel discovery and supervised political
-classification when a labeled seed set is available (Simonet 2013, pp.
+classification when a labeled seed set is available. Ota shows a
+smaller language-specific design that manually types channels and uses
+an LLM classifier for within-channel video trajectories (Simonet 2013, pp.
 1295-1302; Rieder et al. 2020, § 2.1-§ 2.3; Boesinger et al. 2024, pp.
-2084-2087; Zaitsev and Clark 2025, § III-§ VI). [🤖]
+2084-2087; Zaitsev and Clark 2025, § III-§ VI; Ota et al. 2025, pp.
+2636–2637). [🤖]
 
 | Source | Data | Sample | Key Design Choice | Verified |
 |--------|------|--------|-------------------|----------|
@@ -56,6 +64,7 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| ota_et_al_2025 | Vaccine-keyword API retrieval, channel surfaces, video titles/descriptions, and comments | 850 Japanese-language channels; 143 in the creator-trajectory analysis | Combines a six-way manual channel taxonomy with a five-point GPT conspiracism score validated on 100 videos | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -109,18 +118,27 @@ universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
+[LIT] Classification targets can also mix incompatible constructs.
+Ota's six labels combine organizational form, topic, presentation
+style, conspiracism, monetization status, and inferred motive. A single
+annotator assigns channel labels without a reported reliability test,
+while the separate video classifier has a small 100-video validation
+set (Ota et al. 2025, pp. 2636–2637). [🤖]
+
 ## Variants in the Literature
 
-[LIT] The current atlas now contains four direct variants. Simonet is a
+[LIT] The current atlas now contains five direct variants. Simonet is a
 historical internal product-classification design; Rieder is a public
 crawl-and-description design that treats discovery itself as a major
 methodological contribution; Boesinger is an embedding-construction
 design that asks which public trace best captures channel similarity;
 and Zaitsev and Clark is a discovery-plus-classification design that
 turns embeddings into a supervised mapping pipeline for a specific
-political universe (Simonet 2013, pp. 1295-1302; Rieder et al. 2020, §
+political universe. Ota adds a topical, language-specific hybrid of
+manual channel typing and validated LLM video coding (Simonet 2013, pp.
+1295-1302; Rieder et al. 2020, §
 2.1-§ 2.3; Boesinger et al. 2024, pp. 2085-2087; Zaitsev and Clark
-2025, § III-§ VI). [🤖]
+2025, § III-§ VI; Ota et al. 2025, pp. 2636–2637). [🤖]
 
 [LIT] Another key variant is the representation layer. Some approaches
 begin from platform metadata and network links; some from off-platform
@@ -165,12 +183,15 @@ than partisan placement alone. [🤖]
 - How should the project benchmark English-linked or Reddit-linked
   classification infrastructure against multilingual and channel-tail
   coverage needs? [🤖]
+- How should channel taxonomies separate organization, topic, format,
+  monetization, and inferred motive rather than encoding them in one
+  mutually exclusive label? [🤖]
 - What is the right evaluation design when no platform-wide ground
   truth exists: label accuracy, coverage estimates, or downstream task
   performance? [🤖]
 
 ## Cross-References
 
-- **Themes:** [[descriptive_deficit]], [[governance_data_access]]
+- **Themes:** [[descriptive_deficit]], [[governance_data_access]], [[cross_linguistic_variation]], [[recommendation_radicalization]], [[creator_economy]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[ota_et_al_2025]]

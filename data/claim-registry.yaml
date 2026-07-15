@@ -1736,3 +1736,48 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_recommendation_japan_comment_network_gateway_proxy
+  text: In a selected Japanese vaccine-discourse corpus, aggregate same-day comment transitions place monetized-conspiracist and spiritual channels closer than mass-media or miscellaneous channels to dedicated conspiracist channels under weighted random-walk simulation.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: Japanese-language vaccine-related YouTube activity collected from April 2021 through September 2024.
+  primary_sources:
+  - ota_et_al_2025
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The network contains only the 300-channel largest weakly connected component, requires at least five same-day comment transitions per edge, and uses comments as a viewing proxy. Random-walk reachability is not observed viewing, recommendation exposure, belief change, or individual escalation.
+  themes:
+  - recommendation-radicalization
+  - cross-linguistic-variation
+  census_papers:
+  - study3-media-system
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/ota_et_al_2025.md
+  - wiki/themes/recommendation_radicalization.md
+  - wiki/themes/cross_linguistic_variation.md
+  verification: machine_extracted
+- id: claim_creator_economy_japan_conspiracism_engagement_association
+  text: Among 143 Japanese vaccine-conspiracy channels, a 28-channel trajectory cluster that sharply increased conspiratorial titles and descriptions also more often recorded large increases in median views, likes, and comments between early and late videos.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: Channel histories through September 30, 2024, for channels selected through 2021-2024 vaccine-keyword discovery.
+  primary_sources:
+  - ota_et_al_2025
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The analysis is conditioned on channels ultimately labeled Conspiracist or Monetized Conspiracist, has no counterfactual or revenue data, and does not identify whether engagement causes conspiratorial production, conspiratorial production causes engagement, or both follow other events. The monetized category is partly based on inferred intent.
+  themes:
+  - creator-economy
+  - recommendation-radicalization
+  - cross-linguistic-variation
+  census_papers:
+  - paper1-attention-economy
+  - study3-media-system
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/ota_et_al_2025.md
+  - wiki/themes/creator_economy.md
+  - wiki/themes/recommendation_radicalization.md
+  - wiki/themes/cross_linguistic_variation.md
+  verification: machine_extracted

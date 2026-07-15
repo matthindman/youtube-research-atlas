@@ -3,12 +3,13 @@ type: theme-synthesis
 canonical_name: recommendation_radicalization
 title: "Recommendation Algorithms, Exposure, and Radicalization"
 status: machine-draft
-temporal_scope: "Pre-2017 ecosystem formation, 2017-2020 transition and behavioral evidence, and a still-thin 2021-2024 post-2019 intervention literature"
+temporal_scope: "Pre-2017 ecosystem formation, 2017-2020 transition and behavioral evidence, and a still-thin 2021-2024 post-2019 literature including Japanese comment-transition evidence"
 themes: [recommendation-radicalization]
 census_papers: [methods-companion, paper1-attention-economy, study3-media-system]
-last_refreshed: 2026-04-16
-source_count: 21
+last_refreshed: 2026-07-15
+source_count: 22
 key_sources:
+  - ota_et_al_2025
   - lewis_2018
   - ledwich_zaitsev_2020
   - ribeiro_et_al_2020
@@ -38,7 +39,7 @@ verification:
 
 # Recommendation Algorithms, Exposure, and Radicalization
 
-> Temporal scoping is mandatory here. The 16-source corpus no longer supports treating "the YouTube algorithm" as one stable object across pre-2019 growth, the 2019 transition, 2020 real-user evidence, and the thinner post-2022 period.
+> Temporal scoping is mandatory here. The 22-source corpus does not support treating "the YouTube algorithm" as one stable object across pre-2019 growth, the 2019 transition, 2020 real-user evidence, and the thinner post-2022 period.
 
 ## Why This Theme Matters
 
@@ -70,6 +71,12 @@ Recommendation-radicalization remains the most publicly salient story about YouT
 - The strongest post-2022 evidence is still thin but no longer empty. Yu shows recommendation inputs can be nudged toward more diverse news exposure, and Liu partially reaches 2024 while still finding limited short-run downstream effects. [🤖]
 - Audit results and realized-consumption results are not automatically contradictory: Ribeiro, Veselovsky, and West offer a coherent mechanism for why blind-following audits can overstate amplification relative to real-user consumption. [🤖]
 - The Yesilada and Lewandowsky review is best read as a map of the pre-2022 field rather than as a direct statement about the current recommender. [🤖]
+- Ota et al. add rare post-2021 Japanese-language pathway evidence,
+  but their pathway is built from same-day public-comment transitions
+  and random-walk simulation rather than recommendation impressions or
+  observed watch histories. It supports a channel-proximity claim, not
+  an algorithmic rabbit-hole claim (Ota et al. 2025, pp. 2636–2639).
+  [🤖]
 
 ## Evidence Inventory
 
@@ -78,6 +85,7 @@ Recommendation-radicalization remains the most publicly salient story about YouT
 | Rabbit holes | Strong pathway claims are now periodized and conditional: pre-2019 guest networks and residual recommendation reach existed, but late-2010s and post-2019 real-user evidence weakens broad present-tense rabbit-hole claims. | lewis_2018, ledwich_zaitsev_2020, ribeiro_et_al_2020, faddoul_et_al_2020, hosseinmardi_et_al_2021, munger_phillips_2022, haroon_et_al_2023, brown_et_al_2022, chen_et_al_2023, hosseinmardi_et_al_2024 | [[rabbit_hole_debate]] | [🤖] |
 | Filter bubbles | Sorting and narrowing remain observable across search, recommendations, cross-platform attention, and comment interaction, but the strongest downstream studies still suggest limited short-run persuasion effects. | hussein_et_al_2020, haroon_et_al_2023, brown_et_al_2022, lai_et_al_2024, wu_resnick_2021, huang_yang_2024, lee_et_al_2022, liu_et_al_2025, yu_et_al_2024, ribeiro_veselovsky_west_2023 | [[filter_bubble_evidence]] | [🤖] |
 | Regime change | The 2019 intervention still looks like a real regime break, but the richer pre-2019 and transition corpus shows multiple mechanisms moving differently across guest networks, search, video recommendations, and real-user behavior. | lewis_2018, munger_phillips_2022, ledwich_zaitsev_2020, ribeiro_et_al_2020, hosseinmardi_et_al_2021, hussein_et_al_2020, faddoul_et_al_2020, brown_et_al_2022, haroon_et_al_2023, hosseinmardi_et_al_2024, huang_yang_2024, liu_et_al_2025, yu_et_al_2024 | [[pre_2019_vs_post_2019_algorithm]] | [🤖] |
+| Japanese comment-transition pathways | Monetized-conspiracist and spiritual nodes have greater simulated reachability to dedicated conspiracist nodes than mass-media or miscellaneous nodes, but the result is limited to a 300-node largest component and does not observe recommendations or belief change. | [[ota_et_al_2025]] | Source card; method does not enter the recommender-audit evidence pool | [🤖] |
 
 ## Main Disagreements
 
@@ -85,12 +93,22 @@ Recommendation-radicalization remains the most publicly salient story about YouT
 - [[filter_bubble_evidence]] carries the dispute over whether ideological sorting, entertainment diversion, and comment-layer hostility should count as central harms even when short-run attitude change is hard to detect. [🤖]
 - Ledwich, Ribeiro, Faddoul, Hussein, and Hosseinmardi make the transition period itself contested: the late-2010s can look like mainstreaming, residual conspiratorial recommendation, search-side misinformation risk, or demand-concentrated radical consumption depending on the interface and unit of analysis. [🤖]
 - Ribeiro, Veselovsky, and West sharpen a methodological disagreement rather than an empirical one: how much weight should the atlas place on audit outputs that do not model user choice? [🤖]
+- Ota et al. introduce a parallel measurement dispute: aggregate
+  comment sequences are behavioral traces, but concatenating them in
+  random walks does not recover any one person's viewing path. Calling
+  this a gateway is defensible only if "gateway" is defined as network
+  reachability rather than realized escalation (Ota et al. 2025, pp.
+  2638–2639). [🤖]
 
 ## Temporal Scope Summary
 
 - The pre-2018 part of the corpus is strongest on ecosystem formation, community intensity, and cross-platform attention asymmetry rather than on direct causal recommendation effects: Lewis and Lee show that the late-2010s political video environment was already structured by guest networks and platform-specific ideological attention patterns. [🤖]
 - The 2018-2020 transition period is now much better populated: Ribeiro bridges pre-2019 commenter migration with a May-July 2019 audit, Faddoul directly spans late 2018 through early 2020, Ledwich audits a 2019 anonymous baseline, Hosseinmardi tracks 2016-2019 real-user behavior, Hussein adds 2020 search/recommendation audit evidence, Brown and Wu add fall-2020 real-user and comment-layer evidence, and Huang turns 2019 Up Next dyads into a news-diversion account. [🤖]
 - The 2021-2024 literature is the strongest source of present-tense caution: Hosseinmardi, Liu, and Yu are the best evidence that post-2019 recommendation effects are narrower and more contingent than the classic rabbit-hole narrative implies. [🤖]
+- Ota's April 2021–September 2024 Japanese vaccine-discourse study
+  extends the time and language range, but not the recommendation-effect
+  evidence: it analyzes selected channel histories and commenter
+  co-transition structure (Ota et al. 2025, pp. 2636–2639). [🤖]
 - Post-2022 coverage is still thin relative to how often public discussion treats it as settled. Yu is clearly post-2022, Liu only partly reaches 2024, and the corpus still lacks strong contemporary search-side, Shorts-era, or mobile-first evidence. [🤖]
 
 ## What This Means for Our Project
@@ -98,6 +116,10 @@ Recommendation-radicalization remains the most publicly salient story about YouT
 - The methods companion should present recommendation-radicalization as a family of periodized debates rather than as a single stable proposition. [🤖]
 - `paper1_attention_economy` and `study3_media_system` should keep supply, demand, search, subscriptions, creator-community formation, and entertainment diversion in view when discussing recommendation effects. [🤖]
 - Future empirical work should combine recommendation outputs with actual clicking, search, subscriptions, comments, and repeated outcome measures rather than relying on any single method in isolation. [🤖]
+- When using comment transitions, the project should report the number
+  of unique commenters and observed transitions, component exclusions,
+  time-window and edge-threshold sensitivity, and distinguish observed
+  paths from paths created only by simulation. [🤖]
 - The atlas now has enough source coverage to treat this as a relatively mature literature cluster for manuscript framing, but not enough to make strong present-tense claims about the post-2022 or Shorts-era system. [🤖]
 
 ## Open Holes / Next Sources to Acquire
@@ -105,10 +127,14 @@ Recommendation-radicalization remains the most publicly salient story about YouT
 - More post-2022 and post-Shorts evidence is still needed, especially work that observes contemporary recommendation behavior for real users on mobile over time. [🤖]
 - The corpus still lacks strong post-2022 evidence on YouTube search behavior, even though Hussein shows search can be a distinct exposure pathway. [🤖]
 - The corpus still lacks strong non-U.S. and cross-linguistic evidence about recommendation-radicalization dynamics. [🤖]
+- The Japanese evidence now reduces the absolute non-U.S. gap, but it
+  does not fill the need for Japanese recommendation logs, realized
+  watch histories, or causal exposure designs. [🤖]
 - The remaining gap is now less about foundational pre-2022 papers than about connecting exposure opportunities to realized behavior and longer-run outcomes in contemporary settings. [🤖]
 
 ## Sources Consulted
 
+- [[ota_et_al_2025]]
 - [[lewis_2018]]
 - [[hosseinmardi_et_al_2021]]
 - [[hussein_et_al_2020]]
