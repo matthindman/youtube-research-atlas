@@ -111,6 +111,7 @@ executive synthesis.
 - [[akgul_et_al_2022]] — large-scale RPS study of influencer VPN ads showing how post-sampling thresholds change the substantive estimand
 - [[paolillo_et_al_2019]] — historical YouTube channel-network crawl useful for genre history but not representative denominator claims
 - [[liu_et_al_2015]] — RPS duplicate-video study showing how video-count denominators can include repeated visual content
+- [[dikmen_2018]] — institution-first census of 182 Turkish universities' official channels, homepage content, and unadjusted channel attention
 
 ## Paper dossiers
 

@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "2005-present; particularly acute for the current era"
 themes: [descriptive-deficit]
 census_papers: [paper1-attention-economy, methods-companion]
-last_refreshed: 2026-04-24
-source_count: 19
+last_refreshed: 2026-07-15
+source_count: 26
 key_sources: [mcgrady_2023, zhou_et_al_2011, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 key_sources: [mcgrady_2023, rieder_et_al_2025, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 key_sources: [mcgrady_2023, golnari_et_al_2014, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
@@ -15,7 +15,7 @@ key_sources: [mcgrady_2023, mathur_et_al_2018, munger_2024, munger_et_al_2025, n
 key_sources: [mcgrady_2023, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 split_candidates: []
 verification:
-  machine_extracted: 48
+  machine_extracted: 55
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -126,6 +126,12 @@ generalize to the wider platform (McGrady et al. 2023, p. 4; Munger
   existing descriptive literature remains country-specific, niche-
   specific, and built from top-performing public traces rather than
   platform-wide frames (Reveilhac 2024, pp. 1, 8-9). [🤖]
+- Bounded institution-first censuses can solve one denominator while
+  leaving others open. Dikmen begins from all 182 universities in
+  Turkey and identifies 161 official channels, but its content analysis
+  covers only displayed homepage items and its view comparisons use
+  cumulative channel totals with missing metadata (Dikmen 2018, pp.
+  37-43). [🤖]
 
 ## Main Disagreements
 
@@ -170,6 +176,7 @@ evidence about the field and its platform-level claims as framing
 | English-language YouTube findings should not be assumed to generalize across the platform. | McGrady et al. 2025 | Random samples of English, Spanish, Hindi, and Russian public videos | multi-source | Samples collected 2023-2024; uploads through 2023 | [🤖] |
 | Large public YouTube metadata infrastructure can still be English-centric. | Ribeiro and West 2021 | 136k-channel English-language metadata corpus with explicit weighting caveats | single-source | 2019 collection covering uploads through October 2019 | [🤖] |
 | Descriptive mapping can illuminate a current YouTube subsystem while still remaining too bounded for platform-wide inference. | Reveilhac 2024 | 50-channel French alternative-news map built from top videos and commenter overlap | single-source | 2023 | [🤖] |
+| An authoritative institution list can supply a defensible organizational denominator even when video, language, and attention denominators remain incomplete. | [[dikmen_2018]] | Census frame of 182 Turkish universities, 161 identified primary channels, and homepage content coding | single-source; bounded sector | June 2017 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -214,6 +221,11 @@ evidence about the field and its platform-level claims as framing
   they focus on one national subsystem, one channel genre, and only a
   channel's top-performing videos, as in Reveilhac's French
   alternative-news mapping (Reveilhac 2024, pp. 3-6, 9). [🤖]
+- Organizational population coverage does not make every downstream
+  measure complete. Dikmen's university census separates institutions,
+  identified official channels, channels with visible About-page
+  metrics, and channels with homepage content, and those denominators
+  should not be interchanged (Dikmen 2018, pp. 37-43, 52). [🤖]
 - Format blind spots now matter too. Violot et al. show that Shorts
   became a large and behaviorally distinct part of YouTube by 2021-
   2022, which means descriptive work still centered on regular videos
@@ -260,6 +272,11 @@ McGrady et al. 2025, p. 5). [🤖]
   whether the evidence comes from public videos, political-channel
   subsystems, or visible comments (McGrady et al. 2023, p. 4; Munger
   et al. 2025, pp. 20-21). [🤖]
+- Institution-type comparisons require a hierarchy rule and an exposure
+  denominator. Dikmen's exclusion of a 17,189-video distance-education
+  subchannel shows that consolidating or separating subunits can reverse
+  apparent institutional scale, while its raw view totals do not identify
+  an institutional attention premium (Dikmen 2018, pp. 39-42, 52). [🤖]
 - The methods companion should treat denominator design, multilingual
   calibration, and infrastructure limits as linked methodological
   problems rather than as separate caveats added after analysis
@@ -332,10 +349,11 @@ McGrady et al. 2025, p. 5). [🤖]
 - [[akgul_et_al_2022]]
 - [[paolillo_et_al_2019]]
 - [[liu_et_al_2015]]
+- [[dikmen_2018]]
 
 ## Cross-References
 
 - **Themes:** [[cross_linguistic_variation]], [[governance_data_access]]
-- **Methods:** [[random_video_sampling]]
+- **Methods:** [[random_video_sampling]], [[channel_classification]]
 - **Debates:** _(none yet)_
 - **Papers:** [[methods_companion_dossier]], [[paper1_attention_economy_dossier]]
