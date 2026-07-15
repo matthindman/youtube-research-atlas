@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
@@ -19,9 +19,10 @@ key_sources:
   - newman_et_al_2025
   - youtube_2024
   - akgul_et_al_2022
+  - tomasena_2021_booktubers
 split_candidates: []
 verification:
-  machine_extracted: 30
+  machine_extracted: 36
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -47,6 +48,17 @@ development. [🤖]
   shows severe concentration of views among elite channels, and
   Verwiebe finds similarly extreme concentration of earnings among
   monetized creators. [🤖]
+- A bounded Spanish-language niche shows the same qualitative pattern:
+  Tomasena reports that the top fifth of 464 discovered BookTube channels
+  held 92.03% of cumulative channel views in early 2019. This is a
+  within-sample concentration statistic, not a Spanish-language or
+  platform-wide attention share. (Tomasena 2021, pp. 46, 49) [🤖]
+- In that niche, head-channel visibility coincided with search prominence,
+  media attention, book-fair invitations, and publishing opportunities,
+  while most channels remained in smaller participatory networks. The
+  study supports descriptive co-occurrence, not a causal or universally
+  defined institutional-attention premium. (Tomasena 2021, pp. 49—53)
+  [🤖]
 - Monetization rules do not just sort creators into winners and
   losers after the fact; they also causally shape subsequent content
   supply. Abou El-Komboz, Kerkhof, and Loh find that losing YPP
@@ -119,6 +131,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| The top fifth of a discovered Spanish-language BookTube sample held 92.03% of cumulative channel views. | Tomasena 2021 | 464 channels found from featured-channel links around 20 known seeds, then manually screened | single-source, frame-conditional | Metadata collected January-February 2019 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -130,6 +143,12 @@ income outcomes. [🤖]
   German-speaking channels, a purposive global channel sample,
   public platform documents, and a 24-country survey each reveal
   different slices of the creator economy. [🤖]
+- Tomasena's featured-channel crawl adds a topic- and language-bounded
+  sample whose unknown discovery recall can change both the observed
+  channel denominator and view concentration. Its 92.03% should therefore
+  be compared with other concentration estimates only after aligning the
+  sampling frame, ranking variable, attention measure, and observation
+  date. (Tomasena 2021, pp. 46, 49) [🤖]
 - Periodization matters. The core empirical channel studies are
   anchored in 2019 or 2022-2023, while the engagement-economy
   paper reads platform strategy around 2021-2022 and Newman maps
@@ -146,6 +165,12 @@ descriptions, monetization categories, channel topic and
 organizational type, creator sociostructural traits, creator
 typologies, follower counts, and platform programs such as YPP,
 BrandConnect, memberships, and shopping integrations. [🤖]
+
+Tomasena adds a useful entity breakdown for one creator niche: 446 of
+464 channels were centered on an identifiable person, ten on couples,
+and eight on institutions or collectives. This is an empirical coding
+rule for BookTube, not an established platform-wide definition of an
+individual creator. (Tomasena 2021, pp. 48, 52) [🤖]
 
 ## What This Means for Our Project
 
@@ -182,6 +207,7 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - [[newman_et_al_2025]]
 - [[youtube_2024]]
 - [[akgul_et_al_2022]]
+- [[tomasena_2021_booktubers]]
 
 ## Cross-References
 

@@ -22,6 +22,44 @@ claims:
   - wiki/sources/zaitsev_clark_2025.md
   - wiki/themes/descriptive_deficit.md
   verification: machine_extracted
+- id: claim_descriptive_deficit_concentration_is_frame_conditional
+  text: Channel view-concentration estimates are conditional on the channel-discovery frame and observation date; a top-group share inside a seed-expanded niche sample is not a platform-wide or language-wide attention share.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Spanish-language BookTube channel and cumulative-view metadata collected in early 2019.
+  primary_sources:
+  - tomasena_2021_booktubers
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: Tomasena's 92.03% result uses cumulative channel views within 464 channels retained after featured-channel expansion from 20 seeds. The study does not estimate undiscovered-channel count or view mass.
+  themes:
+  - descriptive-deficit
+  - creator-economy
+  census_papers:
+  - methods-companion
+  - paper1-attention-economy
+  appears_in:
+  - wiki/sources/tomasena_2021_booktubers.md
+  - wiki/themes/creator_economy.md
+  verification: machine_extracted
+- id: claim_cross_linguistic_language_is_not_country
+  text: Language-defined YouTube communities can span multiple countries, while uploader territory can diverge from creator identity and audience geography; language, country, upload location, and audience location should not be treated as interchangeable.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Spanish-language BookTube channels observed in early 2019.
+  primary_sources:
+  - tomasena_2021_booktubers
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: Direct evidence comes from one topic-bounded Spanish-language creator network and documents migration-related location mismatches rather than estimating all multilingual YouTube geography.
+  themes:
+  - cross-linguistic-variation
+  census_papers:
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/tomasena_2021_booktubers.md
+  - wiki/themes/cross_linguistic_variation.md
+  verification: machine_extracted
 - id: claim_descriptive_deficit_multilingual_misrepresentation
   text: English-centric or user-experienced views of YouTube are not representative of the platform's broader linguistic composition.
   claim_type: methodological

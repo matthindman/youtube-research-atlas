@@ -2139,3 +2139,38 @@ sources:
   notes: Hybrid search/browse/crawl source useful for historical network interpretation and for anchoring later critique of non-systematic crawl frames; not a representative platform-wide sample.
   temporal_scope: Random Prefix Sampling collection conducted July 2013
   notes: RPS-based duplicate-level study; useful as a two-stage precedent because duplicate candidates are generated through title search and then validated by visual comparison and manual review.
+- id: tomasena_2021_booktubers
+  type: journal_article
+  evidence_tier: primary_empirical
+  title: "¿Quiénes son los booktubers? Características de los video-blogueros literarios en lengua española"
+  authors:
+  - Tomasena, José M.
+  year: 2021
+  venue: Ocnos
+  doi: 10.18239/ocnos_2021.20.2.2466
+  canonical_format: pdf
+  formats_available:
+  - pdf
+  status: ingested
+  date_ingested: 2026-07-15
+  wiki_pages_touched:
+  - wiki/sources/tomasena_2021_booktubers.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/themes/creator_economy.md
+  - wiki/methods/channel_classification.md
+  - wiki/index.md
+  tags:
+  - cross-linguistic-variation
+  - creator-economy
+  - descriptive-deficit
+  themes:
+  - cross-linguistic-variation
+  - creator-economy
+  - descriptive-deficit
+  census_relevance: high
+  census_papers:
+  - study5-cross-language
+  - paper1-attention-economy
+  - methods-companion
+  temporal_scope: Survey responses collected in 2017; channel and video metadata collected January 28-February 7, 2019, covering uploads from 2012 into early 2019
+  notes: Network expansion from 20 known BookTube seeds through featured-channel links produced 482 candidates and 464 retained Spanish-language book channels. The 92.03% top-fifth view share is conditional on this discovered channel set, not a platform, language-wide, or complete BookTube denominator.

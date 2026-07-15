@@ -3044,3 +3044,44 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest tomasena_2021_booktubers
+**Operation:** ingest-source
+**Branch:** ingest/tomasena_2021_booktubers
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/tomasena_2021_booktubers.md` and updated the
+source and claim registries, index, cross-linguistic-variation theme,
+creator-economy theme, and channel-classification method page.
+
+- Assigned `primary_empirical`; this is a peer-reviewed *Ocnos* article
+  with original YouTube API metadata, manual coding, and survey data.
+- Recorded the discovery frame precisely: 20 known seed channels were
+  expanded through public featured-channel links to 482 candidates, then
+  manually screened to 464 Spanish-language channels about books.
+- Preserved the denominator on the headline concentration result: the
+  top fifth's 92.03% is its share of cumulative channel views inside the
+  464-channel discovered sample, not a complete BookTube,
+  Spanish-language, or platform-wide share.
+- Recorded the absence of a discovery miss-rate estimate and the risk
+  that featured-channel expansion undercovers isolated, new, inactive,
+  or less-recognized channels.
+- Kept Spanish language distinct from Spain and from audience geography;
+  the source documents a transnational niche and migration-related
+  mismatch between territory coding and creators' cultural circuits.
+- Flagged small internal denominator inconsistencies (51,322 versus
+  51,233 videos; an `n=72` age figure beside 71 valid survey responses;
+  and 92.03% plus 7.93%). These were preserved rather than silently
+  harmonized.
+
+Tier and taxonomy notes:
+
+- Routed the source to `cross-linguistic-variation`, `creator-economy`,
+  and `descriptive-deficit`; no new taxonomy term was needed.
+- Added cross-cutting claims that attention concentration is conditional
+  on the discovery frame and that language, country, uploader territory,
+  and audience geography are not interchangeable.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/tomasena_2021_booktubers?quick_pull=1

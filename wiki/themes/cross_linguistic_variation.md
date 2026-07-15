@@ -3,18 +3,19 @@ type: theme-synthesis
 canonical_name: cross_linguistic_variation
 title: "Cross-Linguistic and Cross-National Variation on YouTube"
 status: machine-draft
-temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
+temporal_scope: "Evidence spans a 2017 survey and early-2019 Spanish-language BookTube snapshot, a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
+  - tomasena_2021_booktubers
 split_candidates: []
 verification:
-  machine_extracted: 18
+  machine_extracted: 24
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -49,6 +50,16 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- Spanish-language BookTube is directly observed as a transnational
+  creator niche: the 464-channel sample includes creators across Spain,
+  Mexico, much of Latin America, and migration destinations. A Spanish-
+  language frame is therefore not a Spain frame. (Tomasena 2021, pp.
+  46–48) [🤖]
+- Uploader territory, creator location or identity, content language,
+  and audience geography are distinct variables. Tomasena documents
+  migration cases in which the platform's territory classification does
+  not describe the channel's wider cultural circuit. (Tomasena 2021, p.
+  48) [🤖]
 
 ## Main Disagreements
 
@@ -68,6 +79,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| Spanish-language creator communities can be transnational rather than Spain-specific. | [[tomasena_2021_booktubers]] | Featured-channel expansion from 20 seeds, manual Spanish/book inclusion, country coding, and an online survey | Bounded single-niche evidence | Survey in 2017; API snapshot in early 2019 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -77,6 +89,13 @@ above a subscriber threshold and partially corrected with rank
 weights, whereas the McGrady papers start from random public-video
 sampling. Both are useful, but they answer different questions about
 coverage, representativeness, and multilingual generalization. [🤖]
+
+Tomasena adds a third strategy: relational discovery inside one
+language-and-topic niche. It supplies much richer creator-level country
+and demographic detail than random-video sampling, but it cannot estimate
+the complete Spanish-language channel denominator because featured-
+channel expansion from 20 known seeds has unknown recall. (Tomasena 2021,
+pp. 45–46) [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -102,6 +121,14 @@ beyond the handful currently studied. [🤖]
   sets and observation windows each study actually covers, and cross-
   national language should be used sparingly unless geography is
   directly measured. [🤖]
+- `study5-cross-language` should report language, creator/uploader
+  geography, and audience geography separately wherever the data allow;
+  a country's channel count cannot answer a language community's share of
+  platform views. (Tomasena 2021, pp. 47–48) [🤖]
+- Topic-bounded language studies are useful benchmarks for internal
+  heterogeneity, but their view shares must retain the discovered-sample
+  denominator rather than being presented as language-wide estimates.
+  (Tomasena 2021, pp. 46, 49) [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -120,6 +147,7 @@ beyond the handful currently studied. [🤖]
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
+- [[tomasena_2021_booktubers]]
 
 ## Cross-References
 
