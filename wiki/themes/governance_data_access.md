@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "Particularly attentive to the post-DSA, post-API-restriction era"
 themes: [governance-data-access]
 census_papers: [methods-companion]
-last_refreshed: 2026-04-24
-source_count: 11
+last_refreshed: 2026-07-15
+source_count: 12
 key_sources:
   - norton_shapiro_2024
   - rieder_et_al_2025
@@ -20,9 +20,10 @@ key_sources:
   - european_commission_2025
   - rieder_2020
   - ribeiro_jhaver_et_al_2025
+  - eggleston_et_al_2026
 split_candidates: []
 verification:
-  machine_extracted: 43
+  machine_extracted: 48
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -30,7 +31,7 @@ verification:
 
 # Platform Governance and Researcher Data Access
 
-> Temporal scoping is load-bearing here. The seven-source corpus spans a
+> Temporal scoping is load-bearing here. The current corpus spans a
 > restrictive early-2020s access environment, a 2019-2023 creator
 > accountability wave, comparative evidence about pre-2022 and
 > post-2022 platform response, and a formal DSA access regime that only
@@ -63,6 +64,12 @@ pathway. [🤖]
   publication window can drop sharply after 20-60 days and that
   identical queries can return different video sets over time (Rieder
   et al. 2025, pp. 11-21). [🤖]
+- Public web archives can partially bypass current API dependence.
+  TubeCensus reconstructs at least 106 million channel IDs and historical
+  subscriber observations from Internet Archive captures, but the
+  archive's opaque, popularity-skewed collection process creates a
+  different access bias rather than a probability sample (Eggleston,
+  Handler, and Pacheco 2026, pp. 2781–2785). [🤖]
 - When official channels feel weak, creators use public videos,
   callouts, audits, and signal boosting as informal accountability
   tactics. [🤖]
@@ -130,6 +137,11 @@ pathway. [🤖]
   start of a formal DSA researcher-access regime that could change the
   access side of the theme, even though its operation is not yet
   observed in this corpus. [🤖]
+- `2006-2023 archival window; 2026 release`: TubeCensus shows that
+  third-party preservation infrastructure can recover long channel and
+  subscriber histories across several YouTube access regimes, while
+  leaving archive inclusion and capture depth partly outside researcher
+  control (Eggleston, Handler, and Pacheco 2026, pp. 2781–2785). [🤖]
 
 ## Evidence Inventory
 
@@ -142,6 +154,7 @@ pathway. [🤖]
 | Governance and ownership changes can alter information quality, but the direct outcome evidence here is comparative rather than YouTube-specific. | [[ozturan_et_al_2025]] | Twitter panel plus global Decahose interrupted time-series analysis | Moderate | January 2022-April 2023 | [🤖] |
 | The DSA creates a post-October-2025 qualified-researcher route to request previously unavailable VLOP/VLOSE data, subject to DSC review. | [[european_commission_2025]] | Official policy announcement | Moderate | Post-October 2025 | [🤖] |
 | YouTube Search API results can decay and vary even with fixed query parameters. | [[rieder_et_al_2025]] | Six-month audit of eleven YouTube Data API search queries plus a European Parliament election case study | Moderate | 2024 search behavior, published 2025 | [🤖] |
+| Open web archives can support very large longitudinal channel datasets, but their collection process is not an all-channel probability design. | [[eggleston_et_al_2026]] | 1.21B Internet Archive channel-page captures covering at least 106M IDs; capture-depth audit | Moderate | Captures 2006-2023; published 2026 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -164,11 +177,22 @@ strongest current sources describe different governance regimes, so the
 atlas should not collapse them into a single present-tense claim about
 what YouTube governance "is." [🤖]
 
+Archive-based access and API-based access also fail differently.
+TubeCensus avoids live search decay and daily quota limits, but it
+inherits Internet Archive selection and uneven capture depth; an open
+archive is therefore a complementary research infrastructure, not an
+unbiased substitute for platform data access (Eggleston, Handler, and
+Pacheco 2026, pp. 2783–2785). [🤖]
+
 ## Measures and Variables Used in the Literature
 
 - The field-audit side uses platform shares, geography coverage, method
   mix, access bottlenecks, staffing, tooling, and compute constraints.
   [🤖]
+- The archival-access side uses unique channel identifiers, URL format,
+  capture timestamps and frequency, parsed subscriber counts, benchmark
+  overlap, and current channel video counts (Eggleston, Handler, and
+  Pacheco 2026, pp. 2781–2787). [🤖]
 - The creator-accountability side uses video format, stance toward the
   platform, targets of accountability, problem definitions, solution
   repertoires, bias accusations, channel size, genre, and the
@@ -198,6 +222,11 @@ what YouTube governance "is." [🤖]
 - For the methods companion, the key lesson is that governance is not
   just a substantive theme about platforms. It is also part of the
   reason the field still struggles to study YouTube credibly. [🤖]
+- The methods companion should distinguish live-platform retrievability
+  from archival retrievability. TubeCensus substantially improves the
+  latter while providing no channel-inclusion probability and no direct
+  view-share denominator (Eggleston, Handler, and Pacheco 2026, pp.
+  2783–2785). [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -226,9 +255,10 @@ what YouTube governance "is." [🤖]
 - [[rieder_2020]]
 - [[rieder_et_al_2025]]
 - [[ribeiro_jhaver_et_al_2025]]
+- [[eggleston_et_al_2026]]
 
 ## Cross-References
 
-- **Methods:** _(none yet)_
+- **Methods:** [[channel_classification]]
 - **Debates:** _(none yet)_
 - **Papers:** [[methods_companion_dossier]]

@@ -2,13 +2,14 @@ claims:
 - id: claim_descriptive_deficit_denominator_problem
   text: Without platform-wide denominators or representative samples, prevalence claims about YouTube content cannot be interpreted credibly.
   claim_type: methodological
-  evidence_strength: single-source
-  temporal_scope: Persistent platform-level problem documented in late-2022 scholarship.
+  evidence_strength: multi-source
+  temporal_scope: Persistent platform-level problem documented from 2011 through 2026.
   primary_sources:
   - mcgrady_2023
   supporting_sources:
   - zhou_et_al_2011
   - zaitsev_clark_2025
+  - eggleston_et_al_2026
   conflicting_sources: []
   scope_conditions: Especially acute for studies built from convenience, seed-based, or recommendation-based samples.
   themes:
@@ -20,6 +21,7 @@ claims:
   - wiki/sources/mcgrady_2023.md
   - wiki/sources/zhou_et_al_2011.md
   - wiki/sources/zaitsev_clark_2025.md
+  - wiki/sources/eggleston_et_al_2026.md
   - wiki/themes/descriptive_deficit.md
   verification: machine_extracted
 - id: claim_descriptive_deficit_multilingual_misrepresentation
@@ -104,6 +106,7 @@ claims:
   - rieder_2020
   - rieder_et_al_2025
   - zaitsev_clark_2025
+  - eggleston_et_al_2026
   conflicting_sources: []
   scope_conditions: Anchored by primary empirical evidence on API constraints and supplemented by field-audit and creator-governance evidence showing that opaque moderation and restricted access limit what
     outsiders can verify.
@@ -120,6 +123,7 @@ claims:
   - wiki/sources/rieder_2020.md
   - wiki/sources/rieder_et_al_2025.md
   - wiki/sources/zaitsev_clark_2025.md
+  - wiki/sources/eggleston_et_al_2026.md
   - wiki/themes/descriptive_deficit.md
   - wiki/themes/governance_data_access.md
   verification: machine_extracted
@@ -1713,10 +1717,6 @@ claims:
   - wiki/sources/akgul_et_al_2022.md
   - wiki/themes/creator_economy.md
   verification: machine_extracted
-  - wiki/sources/paolillo_et_al_2019.md
-  - wiki/sources/liu_et_al_2015.md
-  - wiki/themes/descriptive_deficit.md
-  verification: machine_extracted
 - id: claim_descriptive_deficit_two_stage_rps_can_estimate_latent_video_properties
   text: Random Prefix Sampling can support two-stage designs for latent video properties when the second stage uses targeted candidate retrieval, automated scoring, and manual validation.
   claim_type: methodological
@@ -1735,4 +1735,27 @@ claims:
   - wiki/sources/liu_et_al_2015.md
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
+  verification: machine_extracted
+- id: claim_descriptive_deficit_archival_channel_enumeration_is_large_but_selection_biased
+  text: Internet Archive channel-page captures can support a very large, reproducible longitudinal channel index without querying YouTube, but capture frequency is positively associated with subscriber counts and the archive is not a probability sample of all channels.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Internet Archive captures of YouTube channel pages from 2006 through the end of 2023.
+  primary_sources:
+  - eggleston_et_al_2026
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The source establishes a lower bound of at least 106 million archived channel IDs and estimates the videos produced by those channels, but does not estimate the probability that a channel or a view enters the archive.
+  themes:
+  - descriptive-deficit
+  - governance-data-access
+  census_papers:
+  - methods-companion
+  - paper1-attention-economy
+  - paper2-mobility
+  appears_in:
+  - wiki/sources/eggleston_et_al_2026.md
+  - wiki/themes/descriptive_deficit.md
+  - wiki/themes/governance_data_access.md
+  - wiki/methods/channel_classification.md
   verification: machine_extracted

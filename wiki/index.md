@@ -1,7 +1,7 @@
 ---
 type: index
 status: machine-draft
-last_updated: 2026-04-17
+last_updated: 2026-07-15
 ---
 
 # Atlas Index
@@ -111,6 +111,7 @@ executive synthesis.
 - [[akgul_et_al_2022]] — large-scale RPS study of influencer VPN ads showing how post-sampling thresholds change the substantive estimand
 - [[paolillo_et_al_2019]] — historical YouTube channel-network crawl useful for genre history but not representative denominator claims
 - [[liu_et_al_2015]] — RPS duplicate-video study showing how video-count denominators can include repeated visual content
+- [[eggleston_et_al_2026]] — TubeCensus archive of at least 106M channel IDs and longitudinal subscriber histories, with explicit popularity-skew and denominator limits
 
 ## Paper dossiers
 

@@ -6,9 +6,9 @@ title: "Paper 2: Channel Mobility on YouTube (working title)"
 status: machine-draft
 authors: ["Hindman, M.", "Waggoner, P.", "Tucker, J."]
 stage: scoping
-last_refreshed: 2026-04-15
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 0
+  machine_extracted: 2
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -31,11 +31,13 @@ verification:
 
 | Source | What It Supports | Claim Registry ID | Verified |
 |--------|------------------|-------------------|----------|
+| [[eggleston_et_al_2026]] | Provides longitudinal subscriber observations back to 2006 and an exploratory demonstration of logistic-like growth among January 2014 head channels. | `claim_descriptive_deficit_archival_channel_enumeration_is_large_but_selection_biased` | [🤖] |
 
 ## [LIT] Most Relevant Limiting or Contrary Literature
 
 | Source | What It Complicates | Claim Registry ID | Verified |
 |--------|---------------------|-------------------|----------|
+| [[eggleston_et_al_2026]] | Prominent channels receive deeper archive coverage, so observed mobility histories cannot be treated as an unselected all-channel panel. | `claim_descriptive_deficit_archival_channel_enumeration_is_large_but_selection_biased` | [🤖] |
 
 ## [PROJECT] Reviewer Objections to Anticipate
 
