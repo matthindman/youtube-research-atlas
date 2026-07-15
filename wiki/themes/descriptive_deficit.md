@@ -6,16 +6,12 @@ status: machine-draft
 temporal_scope: "2005-present; particularly acute for the current era"
 themes: [descriptive-deficit]
 census_papers: [paper1-attention-economy, methods-companion]
-last_refreshed: 2026-04-24
-source_count: 19
-key_sources: [mcgrady_2023, zhou_et_al_2011, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
-key_sources: [mcgrady_2023, rieder_et_al_2025, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
-key_sources: [mcgrady_2023, golnari_et_al_2014, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
-key_sources: [mcgrady_2023, mathur_et_al_2018, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
-key_sources: [mcgrady_2023, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
+last_refreshed: 2026-07-15
+source_count: 26
+key_sources: [mcgrady_2023, eggleston_et_al_2026, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025, rieder_et_al_2025]
 split_candidates: []
 verification:
-  machine_extracted: 48
+  machine_extracted: 57
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -45,6 +41,18 @@ generalize to the wider platform (McGrady et al. 2023, p. 4; Munger
   around active-channel filtering, popularity-sorted returns, and
   undercoverage of non-Latin-script channels (Bärtl 2018, pp. 16,
   19-22). [🤖]
+- TubeCensus materially improves the known channel denominator without
+  completing it: the Internet Archive yields at least 106 million
+  channel IDs and 1.21 billion channel-page captures from 2006–2023,
+  but capture frequency rises with subscriber count and the archive has
+  no known channel-inclusion probability (Eggleston, Handler, and
+  Pacheco 2026, pp. 2781–2785). [🤖]
+- TubeCensus's estimated 30–36% platform coverage has a precise
+  denominator: it is the estimated share of **videos** produced by the
+  106 million archived channel IDs, relative to prior estimates of
+  YouTube's total video stock. It is not an estimate of channel coverage
+  or view share (Eggleston, Handler, and Pacheco 2026, pp. 2784–2785).
+  [🤖]
 - Head-only political YouTube samples can materially understate what is
   happening in smaller channels: Zaitsev and Clark show that much more
   partisan-right and conspiracy content sits below the most visible
@@ -148,6 +156,14 @@ do not answer the same representativeness question (McGrady et al.
 2023, pp. 10-13; Munger 2024, pp. 46-54; Munger et al. 2025, pp.
 8-10, 20-21). [🤖]
 
+TubeCensus sharpens rather than closes this disagreement. Its archival
+frame is vastly larger than most research datasets and covers prominent
+historical creators well, but its unit of coverage is the video stock
+produced by archived channel IDs. Random video sampling, archival
+channel enumeration, and view-weighted platform description therefore
+answer different denominator questions (Eggleston, Handler, and
+Pacheco 2026, pp. 2784–2787). [🤖]
+
 Norton and Shapiro is a `policy_research`-tier source (academically
 authored, non-peer-reviewed venue, original bibliometric audit and
 original interview data with 48 researchers). Its findings about the
@@ -170,6 +186,7 @@ evidence about the field and its platform-level claims as framing
 | English-language YouTube findings should not be assumed to generalize across the platform. | McGrady et al. 2025 | Random samples of English, Spanish, Hindi, and Russian public videos | multi-source | Samples collected 2023-2024; uploads through 2023 | [🤖] |
 | Large public YouTube metadata infrastructure can still be English-centric. | Ribeiro and West 2021 | 136k-channel English-language metadata corpus with explicit weighting caveats | single-source | 2019 collection covering uploads through October 2019 | [🤖] |
 | Descriptive mapping can illuminate a current YouTube subsystem while still remaining too bounded for platform-wide inference. | Reveilhac 2024 | 50-channel French alternative-news map built from top videos and commenter overlap | single-source | 2023 | [🤖] |
+| Archival enumeration can recover at least 106M channel IDs and long subscriber histories, but not channel-inclusion probabilities or view share. | Eggleston, Handler, and Pacheco 2026 | 1.21B Internet Archive channel-page captures, coverage audits, and a 34,000-channel stratified video-count sample | single-source | Captures 2006-2023; audit October 2025 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -177,6 +194,12 @@ evidence about the field and its platform-level claims as framing
   or recommendation traces that are useful for focused analysis but
   cannot by themselves support platform-wide prevalence claims
   (McGrady et al. 2023, pp. 4-7). [🤖]
+- Archival channel frames introduce a different selection mechanism.
+  TubeCensus is unusually large and reproducible, yet more-subscribed
+  channels receive more captures and the Internet Archive's collection
+  choices are only partly observable; archive depth therefore cannot be
+  treated as random channel coverage (Eggleston, Handler, and Pacheco
+  2026, pp. 2783–2785). [🤖]
 - Historical search/browse/crawl designs can recover content evolution
   that random video samples cannot, but they need to be read as
   connected-network histories rather than representative denominators.
@@ -239,11 +262,13 @@ evidence about the field and its platform-level claims as framing
 Across the current source set, descriptive work relies on counts of
 videos, uploads, views, likes, comments, duration, categories, tags,
 spoken language, Shorts prevalence, channel affiliation, commenter
-concentration, toxicity, network overlap, and bibliometric shares of
+concentration, toxicity, network overlap, archived channel IDs,
+capture frequency, subscriber histories, and bibliometric shares of
 platforms, languages, and media types within the research record
 (McGrady et al. 2023, pp. 12-21, 33-49; Munger 2024, pp. 46-54;
 Munger et al. 2025, pp. 20-24; Norton and Shapiro 2024, pp. 3-5;
-McGrady et al. 2025, pp. 5-17). [🤖]
+McGrady et al. 2025, pp. 5-17; Eggleston, Handler, and Pacheco 2026,
+pp. 2781–2788). [🤖]
 
 What remains largely unmeasured is the full platform beyond public
 searchable videos, especially nonpublic content and direct audience
@@ -260,6 +285,12 @@ McGrady et al. 2025, p. 5). [🤖]
   whether the evidence comes from public videos, political-channel
   subsystems, or visible comments (McGrady et al. 2023, p. 4; Munger
   et al. 2025, pp. 20-21). [🤖]
+- For discovery audits, TubeCensus supplies two distinct benchmarks:
+  identifier overlap against at least 106 million archived channel IDs,
+  and historical subscriber depth for prominent cohorts. Neither
+  benchmark by itself validates the census project's claimed share of
+  platform views (Eggleston, Handler, and Pacheco 2026, pp. 2783–2787).
+  [🤖]
 - The methods companion should treat denominator design, multilingual
   calibration, and infrastructure limits as linked methodological
   problems rather than as separate caveats added after analysis
@@ -277,10 +308,11 @@ McGrady et al. 2025, p. 5). [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
-- No ingested source yet provides a defensible estimate of YouTube
-  beyond public searchable content, so the nonpublic portion of the
-  platform remains outside the current evidence base (McGrady et al.
-  2023, pp. 10-11; McGrady et al. 2025, p. 5). [🤖]
+- TubeCensus provides the strongest ingested lower bound on archived
+  public channels, but no ingested source yet estimates the archive's
+  share of all channels or views, and nonpublic content remains outside
+  the current evidence base (Eggleston, Handler, and Pacheco 2026, pp.
+  2783–2785; McGrady et al. 2023, pp. 10–11). [🤖]
 - No ingested source yet links multilingual platform baselines to
   audience-side exposure or survey measures, leaving open how observed
   cross-language production differences map onto user experience
@@ -332,6 +364,7 @@ McGrady et al. 2025, p. 5). [🤖]
 - [[akgul_et_al_2022]]
 - [[paolillo_et_al_2019]]
 - [[liu_et_al_2015]]
+- [[eggleston_et_al_2026]]
 
 ## Cross-References
 

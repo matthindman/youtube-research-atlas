@@ -3044,3 +3044,52 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest eggleston_et_al_2026
+**Operation:** ingest-source
+**Branch:** ingest/eggleston_et_al_2026
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/eggleston_et_al_2026.md` and updated the source
+registry, claim registry, index, descriptive-deficit and
+governance-data-access themes, channel-classification method page, and
+the three materially relevant paper dossiers.
+
+- Downloaded the official ICWSM PDF to the external YouTube paper
+  archive as `Eggleston-Handler-Pacheco-2026-tubecensus-a-transparent-
+  replicable-and-large-scale-census-of-youtube-channels-and-their-
+  subscriber-counts-over-time.pdf`; verified 14 pages, valid PDF
+  metadata, and SHA-256
+  `edb4ad4116b2c6af23464a81865e592979e3d4ea00e5c28749249a3d04bd0dbf`.
+- Captured the main archival denominator: 1.21 billion channel-page
+  snapshots and at least 106 million channel IDs covering 2006–2023.
+- Preserved the central scope condition: the reported 30–36% estimate
+  is a share of estimated platform **video stock** produced by archived
+  channel IDs, not an estimate of channel inclusion or view share.
+- Recorded positive subscriber-count/capture-frequency correlations and
+  the partly opaque Internet Archive collection mechanism as selection
+  limits.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; this is a peer-reviewed ICWSM paper with
+  original archival enumeration, validation, coverage estimation, and
+  longitudinal subscriber analysis.
+- Routed the source to `descriptive-deficit` and
+  `governance-data-access`, with project-module links to denominator,
+  discovery completeness, activity tail, mobility, and API compliance.
+- Kept the exploratory English topic model out of the cross-linguistic
+  theme because the paper does not estimate platform topic or language
+  shares.
+
+Baseline repair note:
+
+- The fresh `origin/main` baseline contained malformed merge fragments
+  in both YAML registries. This ingest made the narrowest repair needed
+  for parseability: it restored the `liu_et_al_2015` source block and
+  removed four orphaned list items from the claim registry without
+  altering the associated substantive source cards.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/eggleston_et_al_2026?quick_pull=1

@@ -6,9 +6,9 @@ title: "Paper 1: YouTube's Attention Economy (working title)"
 status: machine-draft
 authors: ["Hindman, M.", "Waggoner, P.", "Tucker, J."]
 stage: scoping
-last_refreshed: 2026-04-15
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 0
+  machine_extracted: 2
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -32,11 +32,13 @@ verification:
 
 | Source | What It Supports | Claim Registry ID | Verified |
 |--------|------------------|-------------------|----------|
+| [[eggleston_et_al_2026]] | Supplies a large historical channel frame and subscriber signal against which discovery of prominent cohorts can be audited. | `claim_descriptive_deficit_archival_channel_enumeration_is_large_but_selection_biased` | [🤖] |
 
 ## [LIT] Most Relevant Limiting or Contrary Literature
 
 | Source | What It Complicates | Claim Registry ID | Verified |
 |--------|---------------------|-------------------|----------|
+| [[eggleston_et_al_2026]] | Its 30–36% estimate is a share of estimated platform video stock, not archived channels' share of views or attention. | `claim_descriptive_deficit_denominator_problem` | [🤖] |
 
 ## [PROJECT] Reviewer Objections to Anticipate
 

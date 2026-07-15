@@ -12,9 +12,9 @@ project_modules:
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 28
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -27,18 +27,21 @@ verification:
 [LIT] Channel-classification methods try to discover and sort large
 sets of YouTube channels into meaningful categories without manually
 reviewing every channel one by one. In the current atlas, the method
-appears in four linked forms: Simonet's historical internal
+appears in five linked forms: Simonet's historical internal
 video-to-entity-to-taxonomy pipeline, Rieder's large-scale crawl of
 channel relations and metadata, Boesinger et al.'s embedding-based
 reconstruction of channel similarity from public traces, and Zaitsev
 and Clark's commenter-subscription discovery plus KNN classification
-pipeline (Simonet 2013, pp. 1295-1296; Rieder et al. 2020, § 2.1;
+pipeline. TubeCensus adds archival URL enumeration and identifier
+normalization as a discovery layer that precedes substantive labeling
+(Simonet 2013, pp. 1295-1296; Rieder et al. 2020, § 2.1;
 Boesinger et al. 2024, pp. 2084-2087; Zaitsev and Clark 2025, § III;
-Appendix B-C). [🤖]
+Appendix B-C; Eggleston, Handler, and Pacheco 2026, pp. 2781–2783).
+[🤖]
 
 ## Where It Has Been Used
 
-[LIT] The four sources in this branch cover distinct access regimes and
+[LIT] The five sources in this branch cover distinct access regimes and
 classification logics. Simonet shows how YouTube itself operationalized
 taxonomy-based channel discovery in 2013; Rieder shows what late-2019
 crawling could still do when public subscriptions, featured channels,
@@ -46,9 +49,12 @@ and high API quotas were available; Boesinger shows how to replace
 exhaustive manual channel discovery with embeddings from public
 relational traces; and Zaitsev and Clark show how co-subscription
 embeddings can support both channel discovery and supervised political
-classification when a labeled seed set is available (Simonet 2013, pp.
+classification when a labeled seed set is available; and TubeCensus
+shows what can be enumerated retrospectively from preserved channel URLs
+without a live API crawl (Simonet 2013, pp.
 1295-1302; Rieder et al. 2020, § 2.1-§ 2.3; Boesinger et al. 2024, pp.
-2084-2087; Zaitsev and Clark 2025, § III-§ VI). [🤖]
+2084-2087; Zaitsev and Clark 2025, § III-§ VI; Eggleston, Handler, and
+Pacheco 2026, pp. 2781–2783). [🤖]
 
 | Source | Data | Sample | Key Design Choice | Verified |
 |--------|------|--------|-------------------|----------|
@@ -56,6 +62,7 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| eggleston_et_al_2026 | Internet Archive CDX indexes and four historical YouTube channel-URL formats | 1.21B captures; at least 106M distinct channel IDs | Canonicalizes archived identifiers, releases capture locations, and keeps enumeration distinct from topic labeling | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -64,6 +71,11 @@ research variants in the current atlas show that observable traces can
 map channel ecosystems far beyond the small head-channel or
 keyword-search corpora that dominate a great deal of YouTube work
 (Rieder et al. 2020, § 2.1-§ 2.2; Zaitsev and Clark 2025, § VI). [🤖]
+
+[LIT] TubeCensus adds historical depth and reproducibility: its channel
+index and capture locations can be reused without repeating a live API
+crawl, and subscriber observations can be reconstructed across 2006–2023
+(Eggleston, Handler, and Pacheco 2026, pp. 2781–2784). [🤖]
 
 [LIT] A second strength is that relational traces often recover more
 than one dimension at once. Co-subscription links, Reddit sharing, and
@@ -103,6 +115,14 @@ thresholds; neither should be mistaken for a full-platform multilingual
 census (Boesinger et al. 2024, pp. 2085-2087; Zaitsev and Clark 2025,
 Appendix D; § VII). [🤖]
 
+[LIT] Archive-based discovery has its own coverage asymmetry. TubeCensus
+finds positive correlations between subscriber count and capture
+frequency, cannot fully deduplicate early username URLs across formats,
+and does not know the Internet Archive's complete collection mechanism.
+Its 106 million IDs are therefore a conservative archival lower bound,
+not a probability sample of all YouTube channels (Eggleston, Handler,
+and Pacheco 2026, pp. 2782–2785). [🤖]
+
 [LIT] Channel-level classification is also coarse when creators post
 heterogeneous content. The method can map ecosystems and channel
 universes well while still missing within-channel variation that later
@@ -111,16 +131,20 @@ Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
 ## Variants in the Literature
 
-[LIT] The current atlas now contains four direct variants. Simonet is a
+[LIT] The current atlas now contains five direct variants. Simonet is a
 historical internal product-classification design; Rieder is a public
 crawl-and-description design that treats discovery itself as a major
 methodological contribution; Boesinger is an embedding-construction
 design that asks which public trace best captures channel similarity;
 and Zaitsev and Clark is a discovery-plus-classification design that
 turns embeddings into a supervised mapping pipeline for a specific
-political universe (Simonet 2013, pp. 1295-1302; Rieder et al. 2020, §
+political universe. TubeCensus is an archival-enumeration design: it
+maximizes reusable historical channel discovery but leaves substantive
+classification and probability-based coverage inference to downstream
+work (Simonet 2013, pp. 1295-1302; Rieder et al. 2020, §
 2.1-§ 2.3; Boesinger et al. 2024, pp. 2085-2087; Zaitsev and Clark
-2025, § III-§ VI). [🤖]
+2025, § III-§ VI; Eggleston, Handler, and Pacheco 2026, pp. 2781–2785).
+[🤖]
 
 [LIT] Another key variant is the representation layer. Some approaches
 begin from platform metadata and network links; some from off-platform
@@ -149,6 +173,12 @@ the same as the 2019-2020 environment documented by Rieder and Zaitsev.
 Any modern pipeline will need substitute public traces and direct
 calibration against missing-channel risk. [🤖]
 
+[PROJECT] TubeCensus should be used as an external overlap and historical
+depth audit, not as the project's ground-truth denominator. A channel
+absent from the archive is not necessarily absent from YouTube, and high
+overlap among prominent channels does not establish high view-share
+coverage in every language or topic stratum. [🤖]
+
 [PROJECT] When ideology is only one axis of classification, this method
 should be paired with [[ideology_estimation]] rather than collapsed into
 a single left-right map. The project's public-affairs taxonomy is wider
@@ -168,9 +198,12 @@ than partisan placement alone. [🤖]
 - What is the right evaluation design when no platform-wide ground
   truth exists: label accuracy, coverage estimates, or downstream task
   performance? [🤖]
+- How much does overlap with TubeCensus vary by language, channel age,
+  subscriber tier, topic, and URL format, and can those patterns bound
+  rather than merely describe discovery miss rates? [🤖]
 
 ## Cross-References
 
 - **Themes:** [[descriptive_deficit]], [[governance_data_access]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[eggleston_et_al_2026]]
