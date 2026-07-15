@@ -1736,3 +1736,45 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_cross_linguistic_turkey_top100_language_mix_2019
+  text: A September-October 2019 composite-ranked list of 100 channels assigned a Turkey publication location contained 90 Turkish-language channels, seven monolingual English or Arabic channels, and three bilingual channels spanning Turkish, English, and Arabic.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: September-October 2019 country-list snapshot.
+  primary_sources:
+  - zinderen_2020
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The list was selected through a cross-source process centered on Social Blade's undocumented composite SB Rank, not a probability sample or view ranking. The result is a channel count within one Turkey-location Top 100 and does not estimate Turkish-language channel prevalence, video supply, audience geography, or view-weighted language share.
+  themes:
+  - cross-linguistic-variation
+  census_papers:
+  - paper1-attention-economy
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/zinderen_2020.md
+  - wiki/themes/cross_linguistic_variation.md
+  verification: machine_extracted
+- id: claim_creator_economy_turkey_top100_operator_mix_2019
+  text: In the same 2019 Turkey-location composite Top 100, 41 channels were coded as individually owned and 59 as belonging to multi-person groups or corporate structures.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: September-October 2019 country-list snapshot.
+  primary_sources:
+  - zinderen_2020
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The 59-channel category combines informal groups and corporate structures without a reported coding rule, and the sample is selected on a composite of subscribers and cumulative views. The split is list composition, not operator prevalence, view share, or a conditional institutional attention premium.
+  themes:
+  - creator-economy
+  - cross-linguistic-variation
+  census_papers:
+  - paper1-attention-economy
+  - study3-media-system
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/zinderen_2020.md
+  - wiki/themes/creator_economy.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/methods/channel_classification.md
+  verification: machine_extracted

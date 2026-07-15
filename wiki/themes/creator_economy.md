@@ -6,9 +6,10 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
+  - zinderen_2020
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
   - kumar_2019
@@ -89,6 +90,12 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- Selected-head composition is not an attention premium. Zinderen
+  codes 41 individually owned and 59 group-or-corporate channels in a
+  2019 Turkey-location Top 100, but selection itself depends on an
+  opaque subscriber/cumulative-view composite and no conditional
+  operator comparison is reported (Zinderen 2020, pp. 221–223, 226,
+  230). [🤖]
 
 ## Main Disagreements
 
@@ -119,6 +126,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| A 2019 Turkey-location composite Top 100 contains 41 individually owned and 59 group-or-corporate channels. | [[zinderen_2020]] | Content analysis of an `SB Rank`-centered Top 100 | single-source, selected head | September-October 2019 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +145,11 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- Rank metrics must be named. Zinderen's ordinal positions are neither
+  subscriber rank nor lifetime-view rank: they come from a comparison
+  centered on Social Blade's undocumented `SB Rank`, described as
+  combining subscribers, cumulative views, and an "effect" or success
+  ratio (Zinderen 2020, p. 221). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -169,9 +182,14 @@ BrandConnect, memberships, and shopping integrations. [🤖]
   commerce changes. [🤖]
 - We also need more comparable evidence on non-elite and non-
   Western creator labor markets. [🤖]
+- An institutional-attention-premium estimate still needs separate
+  operator types, a defined attention period, and adjustment for age,
+  uploads, topic, and format. A group/corporate count inside an
+  outcome-selected Top 100 cannot supply it. [🤖]
 
 ## Sources Consulted
 
+- [[zinderen_2020]]
 - [[abou_el_komboz_et_al_2023]]
 - [[mathur_et_al_2018]]
 - [[kumar_2019]]

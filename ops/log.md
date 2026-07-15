@@ -3044,3 +3044,52 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest zinderen_2020
+**Operation:** ingest-source
+**Branch:** ingest/zinderen_2020
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/zinderen_2020.md` and updated the source and claim
+registries, index, cross-linguistic-variation and creator-economy
+themes, and channel-classification method page.
+
+- Read the complete 18-page archived Turkish-language article and
+  verified its SHA-256 hash against the manifest. The raw archive file
+  remained unchanged.
+- Reconstructed the September-October 2019 Top 100 as an author-
+  assembled comparison of Social Blade, Boomsocial, and YouTube data,
+  with particular reliance on Social Blade's composite `SB Rank`.
+- Separated ordinal list position from subscriber totals, cumulative
+  views, and the article's undefined "effect" or success ratio. The
+  paper provides neither the `SB Rank` formula nor per-channel effect
+  values or a complete ranked data appendix.
+- Recorded all 20 coding variables and flagged the absence of a
+  codebook, coder count, reliability, video-inspection rule, and
+  channel-level coded release.
+- Preserved the country/language distinction: all 100 channels had a
+  Turkey publication location, while 90 were coded Turkish-language
+  and 10 English, Arabic, or bilingual.
+- Recorded the operator denominator: 41 individually owned and 59
+  multi-person-group or corporate channels. The latter is a combined
+  category without a reported rule and cannot estimate an
+  institutional attention premium.
+- Flagged internal reporting conflicts: Enes Batur's rank differs
+  between prose and Table 1; its cumulative-view unit appears
+  inconsistent; and once-weekly posting is 7 in prose but 11 in Figure
+  8.
+- Kept lifetime channel views distinct from period attention, unique
+  exposure, recommendation impressions, and platform view share.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the peer-reviewed article reports an
+  original 100-channel content analysis and contemporaneous channel
+  statistics.
+- Routed the source to `cross-linguistic-variation` and `creator-
+  economy`, with `channel_classification` capturing the manual coding
+  and opaque rank-defined discovery frame.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/zinderen_2020?quick_pull=1
