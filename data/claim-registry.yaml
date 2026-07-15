@@ -1736,3 +1736,23 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_creator_identity_is_distinct_from_ownership_and_production_organization
+  text: Occupational self-identification as a YouTuber or creator should be measured separately from channel ownership, solo-versus-team production, agency or intermediary relationships, and platform status.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Six Turkey-based creator interviews reported in 2018; interview dates not stated.
+  primary_sources:
+  - ilhan_aydogdu_2018
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The supporting evidence is purposive testimony from six creators above 50,000 subscribers, whose self-labels and production arrangements varied; it motivates multidimensional coding but does not establish population prevalence or a universal creator definition.
+  themes:
+  - creator-economy
+  census_papers:
+  - methods-companion
+  - paper1-attention-economy
+  appears_in:
+  - wiki/sources/ilhan_aydogdu_2018.md
+  - wiki/themes/creator_economy.md
+  - wiki/methods/channel_classification.md
+  verification: machine_extracted

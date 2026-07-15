@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
@@ -19,9 +19,10 @@ key_sources:
   - newman_et_al_2025
   - youtube_2024
   - akgul_et_al_2022
+  - ilhan_aydogdu_2018
 split_candidates: []
 verification:
-  machine_extracted: 30
+  machine_extracted: 35
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -89,6 +90,12 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- Creator labor can span solo self-employment, team production, and
+  agency or MCN relationships without erasing a shared occupational
+  identity. Six visible Turkey-based creators described wide task
+  bundles, variable production time, mixed income routes, and audience
+  feedback as part of the work (İlhan and Görgülü Aydoğdu 2018, pp.
+  150-162). [🤖]
 
 ## Main Disagreements
 
@@ -119,6 +126,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| Visible creators describe YouTubing as an occupation combining production labor, audience relations, platform revenue, sponsorship, and varied organizational arrangements. | İlhan and Görgülü Aydoğdu 2018 | In-depth interviews with six Turkey-based creators above 50,000 subscribers | single-source purposive testimony | Interview dates unreported; article published 2018 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +145,12 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- İlhan and Görgülü Aydoğdu begin with already-visible survivor
+  channels, and the interview coding procedure is only lightly
+  documented. Their findings are strongest as mechanisms and hypotheses
+  about labor and commercial organization, not estimates of typical
+  hours, income, sponsorship, or success factors (2018, pp. 150-162).
+  [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -158,6 +172,11 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - For `study3-media-system`, news creators need to be treated as
   part of the wider creator economy rather than as a separate
   institutional universe. [🤖]
+- The project should distinguish occupational self-identification from
+  owner type, team structure, agency or MCN affiliation, and revenue
+  portfolio; the six Turkish interviews show that those dimensions do
+  not collapse into one individual-creator label (İlhan and Görgülü
+  Aydoğdu 2018, pp. 150-162). [🤖]
 
 ## Open Holes / Next Sources to Acquire
 

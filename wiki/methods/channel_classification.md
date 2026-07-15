@@ -12,9 +12,9 @@ project_modules:
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 27
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -56,6 +56,7 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| ilhan_aydogdu_2018 | In-depth creator interviews and public subscriber profiles | Six Turkey-based creators above 50,000 subscribers | Elicits occupational self-labels and production arrangements rather than assigning one external creator class | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -109,6 +110,12 @@ universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
+[LIT] Self-identification can expose dimensions hidden by channel
+metadata. In six Turkish interviews, participants used YouTuber,
+television worker, and content creator/influencer labels while also
+reporting solo, team, agency, and MCN arrangements (İlhan and Görgülü
+Aydoğdu 2018, pp. 150-157). [🤖]
+
 ## Variants in the Literature
 
 [LIT] The current atlas now contains four direct variants. Simonet is a
@@ -154,6 +161,18 @@ should be paired with [[ideology_estimation]] rather than collapsed into
 a single left-right map. The project's public-affairs taxonomy is wider
 than partisan placement alone. [🤖]
 
+[PROJECT] Occupational identity should be a separate field from legal
+entity, channel owner, production team, agency or MCN relation, and
+platform monetization status. İlhan and Görgülü Aydoğdu's interviews
+show divergence among those dimensions even within a six-person visible-
+creator sample (2018, pp. 150-162). [🤖]
+
+[PROJECT] A subscriber threshold should remain a sample flag rather than
+become the creator definition. The study selected participants above
+50,000 subscribers, while interviewees themselves defined YouTubing
+mainly through regular content production and occupational practice
+(İlhan and Görgülü Aydoğdu 2018, pp. 150-152). [🤖]
+
 ## Open Methodological Questions
 
 - What current public traces can replace public commenter
@@ -173,4 +192,4 @@ than partisan placement alone. [🤖]
 
 - **Themes:** [[descriptive_deficit]], [[governance_data_access]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[ilhan_aydogdu_2018]]
