@@ -3,11 +3,11 @@ type: theme-synthesis
 canonical_name: recommendation_radicalization
 title: "Recommendation Algorithms, Exposure, and Radicalization"
 status: machine-draft
-temporal_scope: "Pre-2017 ecosystem formation, 2017-2020 transition and behavioral evidence, and a still-thin 2021-2024 post-2019 intervention literature"
+temporal_scope: "Pre-2017 ecosystem formation, 2017-2020 transition and behavioral evidence including a September 2019 Arabic religious-intolerance audit, and a still-thin 2021-2024 post-2019 intervention literature"
 themes: [recommendation-radicalization]
 census_papers: [methods-companion, paper1-attention-economy, study3-media-system]
-last_refreshed: 2026-04-16
-source_count: 21
+last_refreshed: 2026-07-15
+source_count: 22
 key_sources:
   - lewis_2018
   - ledwich_zaitsev_2020
@@ -28,9 +28,10 @@ key_sources:
   - yu_et_al_2024
   - yesilada_lewandowsky_2022
   - ribeiro_jhaver_et_al_2025
+  - albadi_et_al_2022
 split_candidates: []
 verification:
-  machine_extracted: 33
+  machine_extracted: 36
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -70,6 +71,13 @@ Recommendation-radicalization remains the most publicly salient story about YouT
 - The strongest post-2022 evidence is still thin but no longer empty. Yu shows recommendation inputs can be nudged toward more diverse news exposure, and Liu partially reaches 2024 while still finding limited short-run downstream effects. [🤖]
 - Audit results and realized-consumption results are not automatically contradictory: Ribeiro, Veselovsky, and West offer a coherent mechanism for why blind-following audits can overstate amplification relative to real-user consumption. [🤖]
 - The Yesilada and Lewandowsky review is best read as a map of the pre-2022 field rather than as a direct statement about the current recommender. [🤖]
+- The first Arabic-language audit in the atlas complicates an
+  Anglophone-only summary: within a September 2019 religious-keyword
+  frame, Albadi et al. classified 20.80% of unique first-level
+  recommendations as religiously intolerant and found higher predicted
+  intolerance for several trained-profile subgroups. These are bounded
+  exposure outputs, not Arabic-platform prevalence or demonstrated
+  radicalization (Albadi et al. 2022, pp. 14–20). [🤖]
 
 ## Evidence Inventory
 
@@ -85,11 +93,21 @@ Recommendation-radicalization remains the most publicly salient story about YouT
 - [[filter_bubble_evidence]] carries the dispute over whether ideological sorting, entertainment diversion, and comment-layer hostility should count as central harms even when short-run attitude change is hard to detect. [🤖]
 - Ledwich, Ribeiro, Faddoul, Hussein, and Hosseinmardi make the transition period itself contested: the late-2010s can look like mainstreaming, residual conspiratorial recommendation, search-side misinformation risk, or demand-concentrated radical consumption depending on the interface and unit of analysis. [🤖]
 - Ribeiro, Veselovsky, and West sharpen a methodological disagreement rather than an empirical one: how much weight should the atlas place on audit outputs that do not model user choice? [🤖]
+- Albadi et al. sit on both sides of that methodological divide: their
+  API graph and trained profiles show nontrivial exposure opportunities,
+  but they explicitly acknowledge that users choose among recommended
+  items and that exposure does not establish radicalization (Albadi et
+  al. 2022, pp. 15, 19). [🤖]
 
 ## Temporal Scope Summary
 
 - The pre-2018 part of the corpus is strongest on ecosystem formation, community intensity, and cross-platform attention asymmetry rather than on direct causal recommendation effects: Lewis and Lee show that the late-2010s political video environment was already structured by guest networks and platform-specific ideological attention patterns. [🤖]
 - The 2018-2020 transition period is now much better populated: Ribeiro bridges pre-2019 commenter migration with a May-July 2019 audit, Faddoul directly spans late 2018 through early 2020, Ledwich audits a 2019 anonymous baseline, Hosseinmardi tracks 2016-2019 real-user behavior, Hussein adds 2020 search/recommendation audit evidence, Brown and Wu add fall-2020 real-user and comment-layer evidence, and Huang turns 2019 Up Next dyads into a news-diversion account. [🤖]
+- Albadi adds a September 2019 Arabic religious-intolerance audit to
+  that transition cluster, but its relevance-ranked keyword seeds,
+  classifier-based labels, and eight deliberately polarized accounts
+  make it a subsystem audit rather than a general Arab-user estimate
+  (Albadi et al. 2022, pp. 5–6, 10–20). [🤖]
 - The 2021-2024 literature is the strongest source of present-tense caution: Hosseinmardi, Liu, and Yu are the best evidence that post-2019 recommendation effects are narrower and more contingent than the classic rabbit-hole narrative implies. [🤖]
 - Post-2022 coverage is still thin relative to how often public discussion treats it as settled. Yu is clearly post-2022, Liu only partly reaches 2024, and the corpus still lacks strong contemporary search-side, Shorts-era, or mobile-first evidence. [🤖]
 
@@ -104,7 +122,11 @@ Recommendation-radicalization remains the most publicly salient story about YouT
 
 - More post-2022 and post-Shorts evidence is still needed, especially work that observes contemporary recommendation behavior for real users on mobile over time. [🤖]
 - The corpus still lacks strong post-2022 evidence on YouTube search behavior, even though Hussein shows search can be a distinct exposure pathway. [🤖]
-- The corpus still lacks strong non-U.S. and cross-linguistic evidence about recommendation-radicalization dynamics. [🤖]
+- The corpus now has a substantial Arabic audit, but still lacks
+  comparative evidence using common constructs and matched designs
+  across languages; one religious-intolerance subsystem cannot establish
+  that Arabic YouTube differs generally from English YouTube (Albadi et
+  al. 2022, pp. 5–8, 20). [🤖]
 - The remaining gap is now less about foundational pre-2022 papers than about connecting exposure opportunities to realized behavior and longer-run outcomes in contemporary settings. [🤖]
 
 ## Sources Consulted
@@ -130,6 +152,7 @@ Recommendation-radicalization remains the most publicly salient story about YouT
 - [[yu_et_al_2024]]
 - [[yesilada_lewandowsky_2022]]
 - [[ribeiro_jhaver_et_al_2025]]
+- [[albadi_et_al_2022]]
 
 ## Cross-References
 

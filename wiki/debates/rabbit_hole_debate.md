@@ -4,10 +4,10 @@ canonical_name: rabbit_hole_debate
 title: "Rabbit Holes and Alternative Pathways"
 status: machine-draft
 debate_status: active
-temporal_scope: "2017-2019 ecosystem and behavioral evidence, 2019 transition audits, 2020 real-user evidence, and later post-2019 causal work that should not be flattened into one mechanism claim"
+temporal_scope: "2017-2019 ecosystem and behavioral evidence, September 2019 Arabic and other transition audits, 2020 real-user evidence, and later post-2019 causal work that should not be flattened into one mechanism claim"
 themes:
   - recommendation-radicalization
-source_count: 12
+source_count: 13
 key_sources:
   - lewis_2018
   - ledwich_zaitsev_2020
@@ -21,8 +21,9 @@ key_sources:
   - hosseinmardi_et_al_2024
   - huang_yang_2024
   - yesilada_lewandowsky_2022
+  - albadi_et_al_2022
 verification:
-  machine_extracted: 27
+  machine_extracted: 30
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -50,6 +51,7 @@ Does YouTube's recommendation algorithm pull users toward progressively more ext
 | [[faddoul_et_al_2020]] | Default watch-next recommendations to conspiracy videos declined after the 2019 demotion but remained nontrivial, and conspiratorial seeds still generated conspiratorial follow-ons. | More than 8 million recommendations collected daily across the policy transition. | Longitudinal nonpersonalized watch-next audit. | October 2018-February 2020. | [🤖] |
 | [[haroon_et_al_2023]] | Recommendations are ideologically congenial, and problematic-channel exposure increases deeper in trails even if average extremization is modest. | Slight trail extremization plus nontrivial problematic reach. | Large-scale trained sock-puppet audit. | Post-2019, audited circa 2022-2023. | [🤖] |
 | [[yesilada_lewandowsky_2022]] | The pre-2022 literature often read YouTube as facilitating problematic-content pathways. | Review finds many implicated studies and recurring pathway concern. | Systematic review with narrative synthesis of 23 studies. | Studies published 2013-2021. | [🤖] |
+| [[albadi_et_al_2022]] | In a bounded Arabic religious-keyword frame, predicted-hateful destinations comprised about 12% of edges from non-hateful videos and 31% from hateful videos. | Five-level API cascade with 929,596 recommendation edges and classifier-assigned labels. | Nonpersonalized recommendation graph plus eight trained-profile audits. | Core API capture in September 2019. | [🤖] |
 
 ## Position B: Limited algorithmic radicalization; other pathways do more work
 
@@ -68,11 +70,15 @@ Does YouTube's recommendation algorithm pull users toward progressively more ext
 
 - The sides disagree less once the unit of analysis is pinned down: commenter migration, channel discoverability, video-level watch-next paths, and realized user behavior are not interchangeable measures. [🤖]
 - Average-user and susceptible-user claims are different claims. Chen and Haroon both leave room for meaningful risk in specific subpopulations even while rejecting a broad mass rabbit-hole story. [🤖]
+- Albadi et al. add the same distinction cross-linguistically: their
+  deliberately polarized Arabic profiles and religious-query seeds show
+  conditional exposure opportunities, not average Arabic-user behavior
+  or downstream radicalization (Albadi et al. 2022, pp. 15–20). [🤖]
 - The alternative to extremization is not always "no harm." Huang shows that recommendation systems may divert users away from news and public affairs even when they are not pushing them into extremist chains. [🤖]
 
 ## Current Assessment
 
-The updated debate leans even more clearly against a strong present-tense rabbit-hole claim for average users, but it no longer does so by treating older evidence as simply "wrong." The better reading is that pre-2019 guest-network pathways and 2019 transition-era recommendation risk were real, while late-2010s and later real-user evidence makes broad current claims about recommendation-driven radicalization much harder to sustain. [🤖]
+The updated debate leans against a strong present-tense rabbit-hole claim for average users, but it does not treat older or non-English pathway evidence as simply “wrong.” The better reading is that pre-2019 guest-network pathways and 2019 transition-era risks—including religious-intolerance exposure in Albadi et al.’s Arabic audit—were real within their frames, while later real-user evidence makes broad current claims about recommendation-driven radicalization much harder to sustain (Albadi et al. 2022, pp. 14–20). [🤖]
 
 ## Methodological Critiques
 
@@ -85,6 +91,10 @@ The updated debate leans even more clearly against a strong present-tense rabbit
 - A matched design that links recommendations, clicks, subscriptions, and external referrals for the same users over time would narrow the remaining mechanism dispute. [🤖]
 - Direct before/after comparisons around the 2019 intervention using common pathway measures would clarify how much of the disagreement is really a regime-change story. [🤖]
 - Better non-U.S. and cross-linguistic evidence would test whether the limited-rabbit-hole conclusion is specific to the Anglophone public-affairs literature. [🤖]
+- A matched multilingual audit using the same topics, label construct,
+  profile training, interfaces, and observation units would show whether
+  Albadi et al.’s Arabic result reflects language, topic, period, or
+  design (Albadi et al. 2022, pp. 5–20). [🤖]
 
 ## Cross-References
 
