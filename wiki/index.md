@@ -1,7 +1,7 @@
 ---
 type: index
 status: machine-draft
-last_updated: 2026-04-17
+last_updated: 2026-07-15
 ---
 
 # Atlas Index
@@ -38,6 +38,7 @@ executive synthesis.
 
 ## Source cards
 
+- [[al_zaman_2022]] — Bangladesh-configured *waz* query corpus showing why country, interface language, video language, channel identity, and audience should remain distinct
 - [[mcgrady_2023]] — random-video sampling, denominator problems, and YouTube's long tail
 - [[mcgrady_2025]] — cross-language random sampling showing English is not the platform
 - [[brown_et_al_2022]] — real-user recommendation experiment showing mild echo chambers, few rabbit holes, and a modest conservative nudge

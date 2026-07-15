@@ -11,9 +11,9 @@ project_modules:
   - denominator
   - discovery-completeness
   - activity-tail
-last_refreshed: 2026-04-24
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 0
+  machine_extracted: 71
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -79,6 +79,7 @@ hit (McGrady et al. 2023, p. 15). [🤖]
 | [[akgul_et_al_2022]] | RPS baseline plus subtitle/manual VPN-ad detection | 86.3M RPS-sampled videos; 10.7M videos with at least 800 views for deeper metadata; 243 retained VPN-ad videos | Largest RPS application currently ingested, but the substantive analysis shifts to a high-view English-subtitle-dependent rare-content sample | [🤖] |
 | [[paolillo_et_al_2019]] | Hybrid search/browse/API crawl (not ID-space random sampling) | 76,081,372 videos and 549,383 channels in a connected historical network crawl | Useful contrast case: historically rich, but explicitly a small, popular, highly connected fraction rather than a representative denominator | [🤖] |
 | [[rieder_et_al_2025]] | Search API audit, not RPS | Eleven weekly repeated Data API search queries over six months | Shows that official search-based retrieval has temporal decay, ranking-parameter differences, and query-to-query instability | [🤖] |
+| [[al_zaman_2022]] | Two-keyword topical search, not random sampling | 88,470 reported initial records; 73,120 stated retained videos from 18,927 channels after cleaning | Useful contrast case: combines Latin- and Bangla-script *waz* queries with Bangladesh region and language settings, but has no population inclusion probabilities or recall estimate | [🤖] |
 
 [LIT] The McGrady team is the only group in the atlas corpus currently
 producing ID-space random samples at research scale. Other uses of RPS
@@ -343,6 +344,35 @@ Rieder's critique is that the frame is intrinsically tied to language
 and SEO ranking in a way ID-space methods escape (Rieder et al. 2020,
 § 2.1). [🤖]
 
+### Query-defined topical corpora
+
+[LIT] Al-Zaman 2022 illustrates a separate, common search design: two
+topic terms for *waz*, entered once in Latin script and once in Bangla
+script, with Bangladesh region and English/Bangla language settings.
+The resulting 18,927-channel set is the set of channels contributing a
+retained hit, not a random or enumerated population of Bengali,
+Bangladeshi, Islamic, or *waz*-producing channels (Al-Zaman 2022, pp.
+2–3). [🤖]
+
+[LIT] The article reports 88,470 retrieved records, 273 records with
+missing data, 16,350 duplicate and irrelevant exclusions, and a final
+73,120-video corpus. Those figures do not reconcile arithmetically,
+which demonstrates why topical-search studies should publish auditable
+stage-by-stage flow counts in addition to a final sample size (Al-Zaman
+2022, pp. 2–3). [🤖]
+
+[LIT] Within this design, upload-year percentages and cumulative
+engagement totals have the retained corpus as their denominator. They
+cannot establish the prevalence of *waz* among all Islamic videos or the
+share of Bengali-language YouTube views without an external population
+frame (Al-Zaman 2022, pp. 3–4). [🤖]
+
+[PROJECT] The census should label these corpora as `query-defined` and
+record query strings, scripts, locale settings, retrieval dates, result
+ordering, deduplication, relevance criteria, and cleaning arithmetic.
+Where possible, benchmark query recall against the census rather than
+treating the number of returned records as coverage evidence. [🤖]
+
 ## What the Census Project Does Differently
 
 [PROJECT] For any Paper 1 claim about platform-wide denominators or
@@ -421,5 +451,5 @@ future refresh work:
 - **Related methods:** [[channel_classification]]
 - **Papers that use this method:** [[zhou_et_al_2011]], [[golnari_et_al_2014]], [[mathur_et_al_2018]], [[akgul_et_al_2022]], [[liu_et_al_2015]], [[mcgrady_2023]], [[mcgrady_2025]], [[bartl_2018]]
 - **Related sampling designs (contrast cases):** [[paolillo_et_al_2019]]
-- **Papers that inform the critique:** [[rieder_2020]], [[rieder_et_al_2025]], [[ribeiro_west_2021]], [[violot_et_al_2024]]
+- **Papers that inform the critique:** [[rieder_2020]], [[rieder_et_al_2025]], [[ribeiro_west_2021]], [[violot_et_al_2024]], [[al_zaman_2022]]
 - **Debates:** _(none yet — see "Known Weaknesses" for the representativeness concern that would seed one once we have an independent published critique)_

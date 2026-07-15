@@ -3044,3 +3044,34 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest al_zaman_2022
+**Operation:** ingest-source
+**Branch:** ingest/al_zaman_2022
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/al_zaman_2022.md` and updated the source registry,
+cross-linguistic theme, random-video-sampling method page, and index.
+
+- Assigned `primary_empirical` because the peer-reviewed *Heliyon*
+  article reports original YouTube metadata collection and analysis.
+- Routed the source to `cross-linguistic-variation` and
+  `descriptive-deficit`, with medium census relevance: it is a useful
+  Bengali/Bangladesh case but not a language-community census.
+- Preserved the exact discovery frame: two *waz* queries in Latin and
+  Bangla scripts, Bangladesh region and English/Bangla language
+  settings, and a 2011–2020 upload window.
+- Flagged a material sample-flow inconsistency for human review. The
+  reported 88,470 initial records, 273 missing records, and 16,350
+  duplicate/irrelevant exclusions do not reconcile to the stated final
+  sample of 73,120 videos.
+- Distinguished annual shares of the retained query corpus from annual
+  growth rates, platform prevalence, and Bengali or Bangladesh view
+  share.
+- Did not add a claim-registry entry because the paper illustrates but
+  does not independently establish the atlas's general denominator
+  claim.
+- `tools/lint.sh` completed with no new missing-status or missing-registry
+  finding. The stricter citation validator remains blocked by malformed
+  YAML already present on `origin/main` near the late source-registry
+  batch; this branch does not modify that unrelated damaged region.
