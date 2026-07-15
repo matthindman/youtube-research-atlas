@@ -1736,3 +1736,23 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_creator_categories_should_separate_entity_from_activity_and_income_source
+  text: Creator classification should distinguish channel or creator entity type from specific productive activities and income sources, because one individual can simultaneously undertake differently organized and legally classified work.
+  claim_type: theoretical
+  evidence_strength: single-source
+  temporal_scope: Indonesian tax-law interpretation current to 2021.
+  primary_sources:
+  - saptono_et_al_2021
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The supporting source is a doctrinal interpretation of Indonesian individual income tax, especially platform monetization as proposed business income and contracted endorsements as proposed independent-work income; it is not an empirical prevalence claim or a universal legal taxonomy.
+  themes:
+  - creator-economy
+  census_papers:
+  - methods-companion
+  - paper1-attention-economy
+  appears_in:
+  - wiki/sources/saptono_et_al_2021.md
+  - wiki/themes/creator_economy.md
+  - wiki/methods/channel_classification.md
+  verification: machine_extracted

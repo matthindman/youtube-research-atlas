@@ -3044,3 +3044,47 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest saptono_et_al_2021
+**Operation:** ingest-source
+**Branch:** ingest/saptono_et_al_2021
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/saptono_et_al_2021.md` and updated the source and
+claim registries, creator-economy and cross-linguistic theme pages,
+channel-classification method page, index, and log.
+
+- Verified the archived PDF against SHA256
+  `aa7db3e6a7d74d799b574cf75e18a4ec8bbddbb2ca9a0cef4ef451dba5a56764`.
+- Classified the article as `secondary_analytical`: it is peer-reviewed
+  doctrinal legal scholarship using documents and literature, not an
+  empirical channel, taxpayer, interview, or administrative-data study.
+- Recorded the principal authorities analyzed: Income Tax Law No. 7 of
+  1983 and KUP Law No. 6 of 1983, both described as amended through Law
+  No. 11 of 2020; Government Regulations 23/2018 and 46/2013; Article
+  21/23 and Article 17 routes; and DGTR Per-17/PJ/2015, KLU 73100.
+- Preserved the 2021 legal cutoff, PP-23/2018 IDR 4.8 billion threshold,
+  seven-year window, 0.5% final-tax route, and 50% endorsement norm as
+  the paper reports them, without presenting them as current advice.
+- Captured the authors' proposed activity distinction: continuing
+  platform-ad monetization as business activity and specifically
+  commissioned endorsements as independent work, with both possible
+  for the same individual.
+- Separated independent individuals, creators working for agencies or
+  other parties, and organization-operated channels, while noting that
+  the paper does not provide a universal coding protocol.
+- Marked education, administrative simplification, cooperative
+  compliance, and last-resort sanctions as normative recommendations,
+  not evaluated effects.
+
+Tier and taxonomy notes:
+
+- Routed to `creator-economy` for revenue-source and organizational
+  distinctions and to `cross-linguistic-variation` only as Indonesian
+  jurisdictional context. The article supplies no language, channel,
+  earnings-prevalence, view-share, or attention evidence.
+- The archived PDF was read only; no file under `sources/` was modified.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/saptono_et_al_2021?quick_pull=1

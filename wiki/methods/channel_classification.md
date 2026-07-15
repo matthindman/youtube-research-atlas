@@ -12,9 +12,9 @@ project_modules:
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 27
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -56,6 +56,7 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| saptono_et_al_2021 | Indonesian statutes, regulations, tax guidance, platform terms, and secondary literature | No channel sample; doctrinal analysis of individual creator activities and revenue streams | Separates independent individual, agency work, organization-operated channels, business activity, and independent work in a 2021 legal context | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -109,6 +110,13 @@ universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
+[LIT] Legal categories can clarify dimensions without supplying
+platform labels. Saptono et al. distinguish independent creators,
+creators working for another party, and organization-operated channels,
+then separately distinguish platform monetization from contracted
+endorsement work under Indonesian tax law (Saptono et al. 2021, pp.
+203, 207-211). [🤖]
+
 ## Variants in the Literature
 
 [LIT] The current atlas now contains four direct variants. Simonet is a
@@ -154,6 +162,19 @@ should be paired with [[ideology_estimation]] rather than collapsed into
 a single left-right map. The project's public-affairs taxonomy is wider
 than partisan placement alone. [🤖]
 
+[PROJECT] The Census should not force entity type, employment relation,
+production organization, and revenue source into one variable. A
+single person can operate a channel business and also perform specific
+independent services, while an agency or broadcaster can operate a
+channel through a different structure (Saptono et al. 2021, pp. 203,
+207-211). [🤖]
+
+[PROJECT] Tax classification is not a proxy for institutional attention.
+Saptono et al. analyze legal treatment without sampling channels or
+modeling views, so their categories should inform coding dimensions but
+not determine empirical exposure groups (Saptono et al. 2021, pp.
+202-213). [🤖]
+
 ## Open Methodological Questions
 
 - What current public traces can replace public commenter
@@ -173,4 +194,4 @@ than partisan placement alone. [🤖]
 
 - **Themes:** [[descriptive_deficit]], [[governance_data_access]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[saptono_et_al_2021]]
