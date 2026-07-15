@@ -1736,3 +1736,25 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_creator_economy_visible_creator_identity_differs_from_production_organization
+  text: A personality-led YouTube channel can be produced through companies, multi-person crews, investors, sponsors, and other organizational infrastructure, so visible creator identity and production organization are analytically distinct.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Interviews in 2013-2014 with 19 workers in two Saudi YouTube production companies, plus a one-participant follow-up four years later.
+  primary_sources:
+  - mesbah_almujaibel_2019
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The source is a snowball sample of workers in two unnamed companies, not a representative channel sample; it establishes classification ambiguity and organizational mechanisms, not their prevalence.
+  themes:
+  - creator-economy
+  - cross-linguistic-variation
+  census_papers:
+  - methods-companion
+  - paper1-attention-economy
+  appears_in:
+  - wiki/sources/mesbah_almujaibel_2019.md
+  - wiki/themes/creator_economy.md
+  - wiki/methods/channel_classification.md
+  - wiki/papers/paper1_attention_economy/dossier.md
+  verification: machine_extracted

@@ -6,15 +6,16 @@ status: machine-draft
 temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
+  - mesbah_almujaibel_2019
 split_candidates: []
 verification:
-  machine_extracted: 18
+  machine_extracted: 20
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -68,6 +69,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| Early workers in two Saudi YouTube production companies described colloquial-local positioning, mixed Arabic-English workplaces, organizational production, advertiser dependence, and political constraint. | [[mesbah_almujaibel_2019]] | Snowball interviews with 19 workers; one returning respondent four years later | Limited | First wave 2013-2014; follow-up date not exact | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -102,6 +104,10 @@ beyond the handful currently studied. [🤖]
   sets and observation windows each study actually covers, and cross-
   national language should be used sparingly unless geography is
   directly measured. [🤖]
+- Arabic-region case studies must not be converted into Arabic-language
+  baselines. Mesbah and Almujaibel observe two Saudi production
+  companies and do not code upload language, audience language, or
+  country-wide channels and views (2019, pp. 1, 7-8). [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -117,6 +123,7 @@ beyond the handful currently studied. [🤖]
 
 ## Sources Consulted
 
+- [[mesbah_almujaibel_2019]]
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
