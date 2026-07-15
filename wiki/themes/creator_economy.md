@@ -6,9 +6,10 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
+  - pranoto_2023
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
   - kumar_2019
@@ -89,6 +90,11 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- A creator persona need not map one-to-one to a channel or operator.
+  In Pranoto's Indonesian preacher cases, Koh Steven works through an
+  organization and partner-media channel, Buya Syakur is named on an
+  officially managed channel, and Habib Husein uses several segmented
+  and guest channels (Pranoto 2023, pp. 36–37). [🤖]
 
 ## Main Disagreements
 
@@ -119,6 +125,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| Indonesian religious creator personas can be distributed across organizations, official-media partners, named channels, multiple segments, and guest appearances. | [[pranoto_2023]] | Netnographic interpretation of three named preachers | single-source, purposive cases | Published 2023 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +144,11 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- Identity commodification, network collaboration, and interactive
+  communication are plausible creator strategies, but Pranoto derives
+  them interpretively without a corpus count or attention outcome.
+  They should be treated as mechanisms to operationalize, not as
+  established predictors of success (Pranoto 2023, pp. 41–48). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -169,9 +181,14 @@ BrandConnect, memberships, and shopping integrations. [🤖]
   commerce changes. [🤖]
 - We also need more comparable evidence on non-elite and non-
   Western creator labor markets. [🤖]
+- Institutional-attention comparisons need operator data independent
+  of public persona: account control, organization, production staff,
+  channel ownership, and distribution partnerships should be coded
+  separately. [🤖]
 
 ## Sources Consulted
 
+- [[pranoto_2023]]
 - [[abou_el_komboz_et_al_2023]]
 - [[mathur_et_al_2018]]
 - [[kumar_2019]]

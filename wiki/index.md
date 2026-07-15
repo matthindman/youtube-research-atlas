@@ -1,7 +1,7 @@
 ---
 type: index
 status: machine-draft
-last_updated: 2026-04-17
+last_updated: 2026-07-15
 ---
 
 # Atlas Index
@@ -40,6 +40,7 @@ executive synthesis.
 
 - [[mcgrady_2023]] — random-video sampling, denominator problems, and YouTube's long tail
 - [[mcgrady_2025]] — cross-language random sampling showing English is not the platform
+- [[pranoto_2023]] — three Indonesian preacher cases deriving identity, network, and interaction strategies while separating persona from channel operator
 - [[brown_et_al_2022]] — real-user recommendation experiment showing mild echo chambers, few rabbit holes, and a modest conservative nudge
 - [[chen_et_al_2023]] — subscriptions and external links as key exposure paths to alternative and extremist YouTube
 - [[yu_et_al_2024]] — recommender intervention showing more news exposure and more diverse news diets after post-2022 nudging
