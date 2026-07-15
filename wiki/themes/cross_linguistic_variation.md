@@ -3,18 +3,19 @@ type: theme-synthesis
 canonical_name: cross_linguistic_variation
 title: "Cross-Linguistic and Cross-National Variation on YouTube"
 status: machine-draft
-temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
+temporal_scope: "Evidence spans Indonesian legal context through August 2021, a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
+  - saptono_et_al_2021
 split_candidates: []
 verification:
-  machine_extracted: 18
+  machine_extracted: 21
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -49,6 +50,11 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- Country-specific scholarship can be relevant without measuring a
+  language community. Saptono et al. analyze Indonesian tax law and
+  creator income categories but provide no channel sample, language
+  coding, or attention measure (Saptono et al. 2021, pp. 199, 202-213).
+  [🤖]
 
 ## Main Disagreements
 
@@ -68,6 +74,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| Indonesian creator-law scholarship supplies jurisdictional context but no Indonesian-language or view-share benchmark. | [[saptono_et_al_2021]] | Doctrinal analysis of individual income-tax treatment and creator revenue streams | Contextual only | Law and platform context through August 2021 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -77,6 +84,12 @@ above a subscriber threshold and partially corrected with rank
 weights, whereas the McGrady papers start from random public-video
 sampling. Both are useful, but they answer different questions about
 coverage, representativeness, and multilingual generalization. [🤖]
+
+Saptono et al. do not add a third sampling strategy because they do not
+sample YouTube content at all. Their contribution belongs in the
+institutional context surrounding Indonesian creators, while empirical
+language-community expectations must come from other sources (Saptono
+et al. 2021, pp. 202-213). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -120,6 +133,7 @@ beyond the handful currently studied. [🤖]
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
+- [[saptono_et_al_2021]]
 
 ## Cross-References
 
