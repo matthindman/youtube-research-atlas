@@ -3044,3 +3044,49 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest pranoto_2023
+**Operation:** ingest-source
+**Branch:** ingest/pranoto_2023
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/pranoto_2023.md` and updated the source and claim
+registries, index, cross-linguistic-variation and creator-economy
+themes, and channel-classification method page.
+
+- Read the complete 24-page archived article and verified its SHA-256
+  hash against the manifest. The isolated worktree does not recreate
+  the gitignored `sources/papers` symlink, so the same immutable archive
+  target was read directly without modifying it.
+- Bounded the evidence to Ustadz Steven Indra Wibowo, KH Abdul Syakur
+  Yasin, and Habib Husein Ja'far Al Hadar, selected to contrast a
+  convert/newcomer, a traditional `ulama`, and a millennial preacher
+  with prophetic lineage.
+- Audited the netnographic frame: the paper names main and related
+  channels but reports no channel/video/comment denominator,
+  observation dates, language rule, coding protocol, intercoder
+  process, saturation criterion, or archive.
+- Preserved the channel arrangements: Koh Steven appears through MCI
+  and Vertizone TV rather than a personal channel; Buya Syakur's named
+  channel operates under Wamimma TV as official media; and Habib
+  Husein uses three segmented channels plus guest appearances.
+- Recorded the author's build/maintain/strengthen case positions and
+  the three interpretive strategies—identity commodification, network
+  collaboration, and interactive communication—without treating them
+  as coded prevalence estimates or causal predictors.
+- Explicitly separated religious-authority construction from measured
+  authority: the paper contains no audience trust, recognition,
+  influence, channel views, view shares, recommendation, or revenue
+  outcome.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the article reports original
+  theory-guided netnographic observation of public channel materials.
+- Routed the source to `cross-linguistic-variation` and `creator-
+  economy`, with `channel_classification` used for the unit and operator
+  distinctions rather than as evidence of a validated classifier.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/pranoto_2023?quick_pull=1

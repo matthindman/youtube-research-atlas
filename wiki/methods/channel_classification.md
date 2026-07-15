@@ -7,14 +7,16 @@ method_family: classification
 themes_touched:
   - descriptive-deficit
   - governance-data-access
+  - cross-linguistic-variation
+  - creator-economy
 project_modules:
   - classification-llm
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 28
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -27,18 +29,20 @@ verification:
 [LIT] Channel-classification methods try to discover and sort large
 sets of YouTube channels into meaningful categories without manually
 reviewing every channel one by one. In the current atlas, the method
-appears in four linked forms: Simonet's historical internal
+appears in five linked forms: Simonet's historical internal
 video-to-entity-to-taxonomy pipeline, Rieder's large-scale crawl of
 channel relations and metadata, Boesinger et al.'s embedding-based
 reconstruction of channel similarity from public traces, and Zaitsev
 and Clark's commenter-subscription discovery plus KNN classification
-pipeline (Simonet 2013, pp. 1295-1296; Rieder et al. 2020, § 2.1;
+pipeline, and Pranoto's qualitative mapping of preacher personas onto
+organizations, partner media, and multiple channel presences (Simonet
+2013, pp. 1295-1296; Rieder et al. 2020, § 2.1;
 Boesinger et al. 2024, pp. 2084-2087; Zaitsev and Clark 2025, § III;
-Appendix B-C). [🤖]
+Appendix B-C; Pranoto 2023, pp. 33–37). [🤖]
 
 ## Where It Has Been Used
 
-[LIT] The four sources in this branch cover distinct access regimes and
+[LIT] The five sources on this page cover distinct access regimes and
 classification logics. Simonet shows how YouTube itself operationalized
 taxonomy-based channel discovery in 2013; Rieder shows what late-2019
 crawling could still do when public subscriptions, featured channels,
@@ -46,9 +50,12 @@ and high API quotas were available; Boesinger shows how to replace
 exhaustive manual channel discovery with embeddings from public
 relational traces; and Zaitsev and Clark show how co-subscription
 embeddings can support both channel discovery and supervised political
-classification when a labeled seed set is available (Simonet 2013, pp.
+classification when a labeled seed set is available. Pranoto shows how
+qualitative case tracing can reveal that the person, organization,
+channel, and operator are separate units (Simonet 2013, pp.
 1295-1302; Rieder et al. 2020, § 2.1-§ 2.3; Boesinger et al. 2024, pp.
-2084-2087; Zaitsev and Clark 2025, § III-§ VI). [🤖]
+2084-2087; Zaitsev and Clark 2025, § III-§ VI; Pranoto 2023, pp.
+33–37). [🤖]
 
 | Source | Data | Sample | Key Design Choice | Verified |
 |--------|------|--------|-------------------|----------|
@@ -56,6 +63,7 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| pranoto_2023 | Netnographic notes from main and related channel presences | Three purposively contrasted Indonesian Islamic preachers | Separates public preacher persona from organization, partner-media channel, officially managed named channel, multiple segmented channels, and guest appearances | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -109,18 +117,28 @@ universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
+[LIT] Named-person channels can mislead operator coding. Pranoto's
+cases include a preacher without a personal channel who appears through
+an organization/media partnership, a named channel under an official
+media label, and a preacher spread across several segmented and guest
+channels. The paper does not resolve legal ownership or account control,
+but it establishes why those must be separate fields (Pranoto 2023,
+pp. 36–37). [🤖]
+
 ## Variants in the Literature
 
-[LIT] The current atlas now contains four direct variants. Simonet is a
+[LIT] The current atlas now contains five direct variants. Simonet is a
 historical internal product-classification design; Rieder is a public
 crawl-and-description design that treats discovery itself as a major
 methodological contribution; Boesinger is an embedding-construction
 design that asks which public trace best captures channel similarity;
 and Zaitsev and Clark is a discovery-plus-classification design that
 turns embeddings into a supervised mapping pipeline for a specific
-political universe (Simonet 2013, pp. 1295-1302; Rieder et al. 2020, §
+political universe. Pranoto adds a qualitative unit-mapping variant
+that precedes scalable operator labeling (Simonet 2013, pp. 1295-1302;
+Rieder et al. 2020, §
 2.1-§ 2.3; Boesinger et al. 2024, pp. 2085-2087; Zaitsev and Clark
-2025, § III-§ VI). [🤖]
+2025, § III-§ VI; Pranoto 2023, pp. 33–37). [🤖]
 
 [LIT] Another key variant is the representation layer. Some approaches
 begin from platform metadata and network links; some from off-platform
@@ -165,12 +183,16 @@ than partisan placement alone. [🤖]
 - How should the project benchmark English-linked or Reddit-linked
   classification infrastructure against multilingual and channel-tail
   coverage needs? [🤖]
+- How can the Census distinguish a named public figure from the legal
+  owner, account administrator, production organization, distributor,
+  and collaborating channels without double counting the persona?
+  [🤖]
 - What is the right evaluation design when no platform-wide ground
   truth exists: label accuracy, coverage estimates, or downstream task
   performance? [🤖]
 
 ## Cross-References
 
-- **Themes:** [[descriptive_deficit]], [[governance_data_access]]
+- **Themes:** [[descriptive_deficit]], [[governance_data_access]], [[cross_linguistic_variation]], [[creator_economy]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[pranoto_2023]]

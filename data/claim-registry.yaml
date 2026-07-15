@@ -1736,3 +1736,48 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_cross_linguistic_indonesian_preacher_authority_strategies
+  text: Three purposively contrasted Indonesian Islamic preacher cases suggest that digital religious authority is pursued through identity presentation, collaboration networks, and interactive audience communication while drawing on different prior stocks of religious legitimacy.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: Undated netnographic observation published in 2023 and drawing on channel histories from the late 2010s and early 2020s.
+  primary_sources:
+  - pranoto_2023
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The strategies are the author's interpretive synthesis of three named cases; the channel/video corpus, observation dates, language rule, and coding denominators are not reported. The finding does not establish prevalence, effectiveness, audience recognition, or causal effects on attention or authority.
+  themes:
+  - cross-linguistic-variation
+  - creator-economy
+  census_papers:
+  - paper1-attention-economy
+  - study3-media-system
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/pranoto_2023.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/themes/creator_economy.md
+  verification: machine_extracted
+- id: claim_creator_economy_preacher_persona_channel_operator_separation
+  text: In the three Indonesian preacher cases, the public religious persona, named channel, religious organization, official-media partner, and account operator are not interchangeable units, because one preacher may appear through organizational partnerships, an officially managed named channel, multiple segmented channels, and guest channels.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Indonesian Islamic preacher channel arrangements described in a 2023 publication.
+  primary_sources:
+  - pranoto_2023
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The source does not report legal ownership, staffing, funding, or account-administration data and analyzes only three purposively selected figures. It supports separating variables in a taxonomy, not classifying all Indonesian preacher channels or estimating operator attention differences.
+  themes:
+  - creator-economy
+  - cross-linguistic-variation
+  census_papers:
+  - methods-companion
+  - paper1-attention-economy
+  - study3-media-system
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/pranoto_2023.md
+  - wiki/themes/creator_economy.md
+  - wiki/methods/channel_classification.md
+  verification: machine_extracted
