@@ -1736,3 +1736,25 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_descriptive_deficit_thresholded_channel_frames_change_estimand
+  text: Channel samples selected by minimum subscriber and lifetime-view thresholds describe the composition of already-successful channels rather than platform-wide channel supply or viewer attention.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Undated YouTube Spain channel audit published in 2021, with channel histories grouped through 2020.
+  primary_sources:
+  - pattier_2021
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The supporting study covers 39 private-person art-and-culture educational channels assigned to Spain and selected at 1,000 subscribers and 300,000 lifetime views; it reports unweighted channel shares, not platform attention shares.
+  themes:
+  - descriptive-deficit
+  - cross-linguistic-variation
+  census_papers:
+  - methods-companion
+  - paper1-attention-economy
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/pattier_2021.md
+  - wiki/themes/descriptive_deficit.md
+  - wiki/methods/channel_classification.md
+  verification: machine_extracted
