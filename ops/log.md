@@ -3044,3 +3044,45 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest pattier_2021
+**Operation:** ingest-source
+**Branch:** ingest/pattier_2021
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/pattier_2021.md` and updated the source and claim
+registries, index, descriptive-deficit and cross-linguistic theme
+pages, and channel-classification method page.
+
+- Verified the open-access PDF against SHA256
+  `e4daf99ce2b0a428f3fb050307d6da56901ddf7c25098c1de9dd2e1c910ef992`.
+- Preserved the exact selected universe: 39 private-person art-and-
+  culture educational channels assigned to YouTube Spain, each with at
+  least 1,000 subscribers and 300,000 lifetime views.
+- Audited the 19.1% denominator as all educational channels across
+  fields that exceeded the paper's parameters; the article does not
+  report that denominator's exact channel count.
+- Recorded that the paper gives no metadata audit date, channel-
+  discovery procedure, or operational rules for Spain and private-
+  person assignment.
+- Distinguished channel-count percentages and lifetime-view bands from
+  viewer-attention shares; no view weighting or audience sample is used.
+- Treated creation-date composition as cohort description rather than
+  direct longitudinal evidence of platform decline.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; this peer-reviewed article reports an
+  original channel-level descriptive analysis.
+- Routed to `descriptive-deficit` and `cross-linguistic-variation`.
+  The country-assigned study is relevant to Spanish channel research
+  but is not a Spanish-language or platform-wide benchmark.
+- Used the paper's private-person rule as evidence that creator type
+  needs explicit coding, not as an established institutional taxonomy
+  or an institutional attention-premium estimate.
+- The verified PDF remains in `/tmp`; no archive or `sources/` write
+  was attempted because archive writing is policy-blocked.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/pattier_2021?quick_pull=1

@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "2005-present; particularly acute for the current era"
 themes: [descriptive-deficit]
 census_papers: [paper1-attention-economy, methods-companion]
-last_refreshed: 2026-04-24
-source_count: 19
+last_refreshed: 2026-07-15
+source_count: 20
 key_sources: [mcgrady_2023, zhou_et_al_2011, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 key_sources: [mcgrady_2023, rieder_et_al_2025, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 key_sources: [mcgrady_2023, golnari_et_al_2014, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
@@ -15,7 +15,7 @@ key_sources: [mcgrady_2023, mathur_et_al_2018, munger_2024, munger_et_al_2025, n
 key_sources: [mcgrady_2023, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 split_candidates: []
 verification:
-  machine_extracted: 48
+  machine_extracted: 54
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -126,6 +126,11 @@ generalize to the wider platform (McGrady et al. 2023, p. 4; Munger
   existing descriptive literature remains country-specific, niche-
   specific, and built from top-performing public traces rather than
   platform-wide frames (Reveilhac 2024, pp. 1, 8-9). [🤖]
+- Pattier's census of 39 art-and-culture education channels shows why
+  thresholded success frames require their own denominator language:
+  its 19.1% is a share of education channels across fields that passed
+  minimum subscriber and lifetime-view cutoffs, not a share of Spanish
+  YouTube channels, content, or attention (Pattier 2021, p. 169). [🤖]
 
 ## Main Disagreements
 
@@ -170,6 +175,7 @@ evidence about the field and its platform-level claims as framing
 | English-language YouTube findings should not be assumed to generalize across the platform. | McGrady et al. 2025 | Random samples of English, Spanish, Hindi, and Russian public videos | multi-source | Samples collected 2023-2024; uploads through 2023 | [🤖] |
 | Large public YouTube metadata infrastructure can still be English-centric. | Ribeiro and West 2021 | 136k-channel English-language metadata corpus with explicit weighting caveats | single-source | 2019 collection covering uploads through October 2019 | [🤖] |
 | Descriptive mapping can illuminate a current YouTube subsystem while still remaining too bounded for platform-wide inference. | Reveilhac 2024 | 50-channel French alternative-news map built from top videos and commenter overlap | single-source | 2023 | [🤖] |
+| A topic share inside a threshold-passing channel frame is not a platform supply or attention share. | Pattier 2021 | 39 private-person art-and-culture education channels assigned to YouTube Spain, each above 1,000 subscribers and 300,000 total views | single-source | Undated audit published in 2021; channel histories through 2020 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -214,6 +220,12 @@ evidence about the field and its platform-level claims as framing
   they focus on one national subsystem, one channel genre, and only a
   channel's top-performing videos, as in Reveilhac's French
   alternative-news mapping (Reveilhac 2024, pp. 3-6, 9). [🤖]
+- Cumulative success thresholds change both the sampled population and
+  the apparent time trend. Pattier's selected channels all had at least
+  1,000 subscribers and 300,000 lifetime views, so newer cohorts had
+  less exposure time to enter the sample and channel-count percentages
+  cannot be read as view-weighted attention (Pattier 2021, pp. 169,
+  171, 174-175). [🤖]
 - Format blind spots now matter too. Violot et al. show that Shorts
   became a large and behaviorally distinct part of YouTube by 2021-
   2022, which means descriptive work still centered on regular videos

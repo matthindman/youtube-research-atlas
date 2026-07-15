@@ -12,9 +12,9 @@ project_modules:
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 27
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -56,6 +56,7 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| pattier_2021 | Public channel metadata and manual channel-feature coding | 39 private-person art-and-culture educational channels assigned to YouTube Spain, above 1,000 subscribers and 300,000 lifetime views | Defines a narrow creator/topic/country frame but does not report discovery or adjudication rules | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -109,6 +110,13 @@ universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
+[LIT] Small manually coded frames can make category boundaries visible
+without making them reproducible. Pattier requires an educational
+channel, art-and-culture topic, Spain assignment, and private-person
+creator, yet does not report operational rules for discovering channels
+or adjudicating country, topic, and creator type (Pattier 2021, p. 169).
+[🤖]
+
 ## Variants in the Literature
 
 [LIT] The current atlas now contains four direct variants. Simonet is a
@@ -154,6 +162,18 @@ should be paired with [[ideology_estimation]] rather than collapsed into
 a single left-right map. The project's public-affairs taxonomy is wider
 than partisan placement alone. [🤖]
 
+[PROJECT] Creator organization type should be coded independently from
+topic, language, and geography. A private-person rule is useful only if
+the project also records how teams, branded creators, firms, schools,
+museums, and other institutions are adjudicated. Pattier supplies the
+variable but not a portable coding protocol (Pattier 2021, p. 169). [🤖]
+
+[PROJECT] Threshold-derived creator frames should retain their selection
+flags. Pattier's 39-channel universe describes channels already above
+1,000 subscribers and 300,000 total views, so classification shares in
+that universe cannot estimate all-channel composition or view-weighted
+attention (Pattier 2021, pp. 169-173). [🤖]
+
 ## Open Methodological Questions
 
 - What current public traces can replace public commenter
@@ -173,4 +193,4 @@ than partisan placement alone. [🤖]
 
 - **Themes:** [[descriptive_deficit]], [[governance_data_access]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[pattier_2021]]
