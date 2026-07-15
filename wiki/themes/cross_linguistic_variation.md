@@ -3,15 +3,16 @@ type: theme-synthesis
 canonical_name: cross_linguistic_variation
 title: "Cross-Linguistic and Cross-National Variation on YouTube"
 status: machine-draft
-temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
+temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, 2023-2024 four-language random samples, and a March 2023 Indonesian country-listed elite-channel sample"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
+  - bachmid_yuhertiana_2023
 split_candidates: []
 verification:
   machine_extracted: 18
@@ -49,6 +50,11 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- Country assignment and language are not interchangeable sampling
+  variables. Bachmid and Yuhertiana call 98 Social Blade-listed
+  channels Indonesian but perform no content-language or audience-
+  geography coding and include both individual creators and national
+  television organizations (pp. 552-554). [🤖]
 
 ## Main Disagreements
 
@@ -68,6 +74,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| A provider's Indonesian country list is not an Indonesian-language sample. | [[bachmid_yuhertiana_2023]] | Purposive 98-channel Social Blade set with no language coding and a 6.93-million subscriber floor | Limited | March 2023 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -84,6 +91,12 @@ Current measures include spoken-language detection, upload dates,
 channel and video metadata, subscriber ranks, weighting schemes,
 duration, categories, Shorts prevalence, views, likes, comments, and
 cross-language distributional comparisons. [🤖]
+
+Bachmid and Yuhertiana add channel-country assignment, view counts,
+subscriber counts, and provider-estimated income, but their paper does
+not measure language at all. It is therefore evidence about an
+Indonesian-listed elite channel set, not about the Indonesian-language
+YouTube universe (pp. 552-554). [🤖]
 
 What remains weakly measured are audience-side exposure patterns, the
 full platform distribution of languages, and language communities
@@ -102,6 +115,9 @@ beyond the handful currently studied. [🤖]
   sets and observation windows each study actually covers, and cross-
   national language should be used sparingly unless geography is
   directly measured. [🤖]
+- Country-provider frames should be validated against spoken or written
+  language and organizational type before they are used as language-
+  community benchmarks. [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -114,12 +130,17 @@ beyond the handful currently studied. [🤖]
 - The theme would especially benefit from sources that connect
   language, geography, and politics rather than relying on language
   alone as a proxy. [🤖]
+- Indonesian-language research still lacks a representative denominator
+  and view-share estimate. The new Indonesian source does not fill that
+  hole because its sample is elite, country-listed, and not language-
+  coded (Bachmid and Yuhertiana 2023, pp. 552-554). [🤖]
 
 ## Sources Consulted
 
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
+- [[bachmid_yuhertiana_2023]]
 
 ## Cross-References
 
