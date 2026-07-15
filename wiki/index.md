@@ -79,6 +79,7 @@ executive synthesis.
 - [[faddoul_et_al_2020]] — longitudinal audit showing reduced but persistent conspiracy promotion across the 2019 demotion period
 - [[ribeiro_veselovsky_west_2023]] — model-based explanation for why audit-style amplification and real-user consumption findings can diverge
 - [[huang_yang_2024]] — audit evidence that Up Next recommendations redirect viewers from news toward entertainment
+- [[santini_et_al_2023]] — Brazilian election homepage audit finding a large Jovem Pan first-among-news visibility advantage under anonymous cold-start sessions
 - [[reveilhac_2024]] — French alternative-news mapping showing clustered channel types and overlapping commenter publics
 - [[abou_el_komboz_et_al_2023]] — causal evidence that losing YPP access reduced output, quality, and diversity among small creators
 - [[wu_resnick_2021]] — large-scale comment study showing common but asymmetric cross-partisan discussion on U.S. partisan YouTube
