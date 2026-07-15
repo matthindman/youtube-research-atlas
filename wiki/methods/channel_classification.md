@@ -7,14 +7,16 @@ method_family: classification
 themes_touched:
   - descriptive-deficit
   - governance-data-access
+  - cross-linguistic-variation
+  - creator-economy
 project_modules:
   - classification-llm
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 28
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -26,15 +28,18 @@ verification:
 
 [LIT] Channel-classification methods try to discover and sort large
 sets of YouTube channels into meaningful categories without manually
-reviewing every channel one by one. In the current atlas, the method
-appears in four linked forms: Simonet's historical internal
+reviewing every channel one by one, or by applying explicit manual rules
+to a bounded subsystem. In the current atlas, the method appears in five
+linked forms: Simonet's historical internal
 video-to-entity-to-taxonomy pipeline, Rieder's large-scale crawl of
 channel relations and metadata, Boesinger et al.'s embedding-based
 reconstruction of channel similarity from public traces, and Zaitsev
 and Clark's commenter-subscription discovery plus KNN classification
-pipeline (Simonet 2013, pp. 1295-1296; Rieder et al. 2020, § 2.1;
+pipeline, and Ergen's manually coded operator and content taxonomy for
+a search-discovered Turkish-language religious-channel inventory
+(Simonet 2013, pp. 1295-1296; Rieder et al. 2020, § 2.1;
 Boesinger et al. 2024, pp. 2084-2087; Zaitsev and Clark 2025, § III;
-Appendix B-C). [🤖]
+Appendix B-C; Ergen 2024, pp. 30–33). [🤖]
 
 ## Where It Has Been Used
 
@@ -56,6 +61,7 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| ergen_2024 | YouTube query results, channel pages, channel totals, and third-party monetization checks | 176 active Turkish-language religious channels with at least 50k subscribers | Applies explicit manual operator, production, content, monetization, and metric-tier rules after 139-query/top-30 discovery | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -109,18 +115,29 @@ universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
+[LIT] Manual operator taxonomies can make otherwise implicit judgments
+auditable, but explicit rules do not guarantee construct validity.
+Ergen's "individual" rule combines public ownership identity with
+one-person production, its "community" rule combines corporate form
+with team size, and its traditional-media category can overlap those
+features. It is therefore a useful coding precedent but not a settled
+institutional taxonomy (Ergen 2024, p. 32). [🤖]
+
 ## Variants in the Literature
 
-[LIT] The current atlas now contains four direct variants. Simonet is a
+[LIT] The current atlas now contains five direct variants. Simonet is a
 historical internal product-classification design; Rieder is a public
 crawl-and-description design that treats discovery itself as a major
 methodological contribution; Boesinger is an embedding-construction
 design that asks which public trace best captures channel similarity;
 and Zaitsev and Clark is a discovery-plus-classification design that
 turns embeddings into a supervised mapping pipeline for a specific
-political universe (Simonet 2013, pp. 1295-1302; Rieder et al. 2020, §
+political universe. Ergen supplies the contrasting small-N variant: a
+rule-based manual taxonomy applied after query-led discovery of a
+bounded topical and language subsystem (Simonet 2013, pp. 1295-1302;
+Rieder et al. 2020, §
 2.1-§ 2.3; Boesinger et al. 2024, pp. 2085-2087; Zaitsev and Clark
-2025, § III-§ VI). [🤖]
+2025, § III-§ VI; Ergen 2024, pp. 30–33). [🤖]
 
 [LIT] Another key variant is the representation layer. Some approaches
 begin from platform metadata and network links; some from off-platform
@@ -165,12 +182,16 @@ than partisan placement alone. [🤖]
 - How should the project benchmark English-linked or Reddit-linked
   classification infrastructure against multilingual and channel-tail
   coverage needs? [🤖]
+- Can an operator ontology separate named individuals, informal teams,
+  firms, religious institutions, public bodies, nonprofit groups, and
+  legacy-media extensions while preserving intercoder reliability?
+  [🤖]
 - What is the right evaluation design when no platform-wide ground
   truth exists: label accuracy, coverage estimates, or downstream task
   performance? [🤖]
 
 ## Cross-References
 
-- **Themes:** [[descriptive_deficit]], [[governance_data_access]]
+- **Themes:** [[descriptive_deficit]], [[governance_data_access]], [[cross_linguistic_variation]], [[creator_economy]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[ergen_2024]]
