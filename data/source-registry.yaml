@@ -2139,3 +2139,41 @@ sources:
   notes: Hybrid search/browse/crawl source useful for historical network interpretation and for anchoring later critique of non-systematic crawl frames; not a representative platform-wide sample.
   temporal_scope: Random Prefix Sampling collection conducted July 2013
   notes: RPS-based duplicate-level study; useful as a two-stage precedent because duplicate candidates are generated through title search and then validated by visual comparison and manual review.
+- id: rashid_et_al_2025
+  type: journal_article
+  evidence_tier: primary_empirical
+  title: 'Live and mediated user engagements: A comparative dataset from two Bengali audio-story based youtube channels'
+  authors:
+  - Rashid, Mohammad Harun Or
+  - Jubaer, Md Tanbeer
+  - Chowdhury, Barisha
+  - Islam, Md Minhazul
+  year: 2025
+  venue: Data in Brief 58, 111219
+  doi: 10.1016/j.dib.2024.111219
+  canonical_format: pdf
+  formats_available:
+  - pdf
+  status: ingested
+  date_ingested: 2026-07-15
+  wiki_pages_touched:
+  - wiki/sources/rashid_et_al_2025.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/themes/descriptive_deficit.md
+  - wiki/themes/governance_data_access.md
+  - wiki/index.md
+  tags:
+  - cross-linguistic-variation
+  - descriptive-deficit
+  - governance-data-access
+  themes:
+  - cross-linguistic-variation
+  - descriptive-deficit
+  - governance-data-access
+  census_relevance: medium
+  census_papers:
+  - methods-companion
+  - paper1-attention-economy
+  - study5-cross-language
+  temporal_scope: 'Internally inconsistent: abstract says July 2022-February 2024; detailed data section says January 2023-March 2024'
+  notes: Two-channel Bengali audio-story data release distinguishing standard comments and live chat. Useful for mode-specific schema and language categories, not for Bengali-language platform/view/audience prevalence; article period and several record totals need reconciliation against deposited files.

@@ -1736,3 +1736,63 @@ claims:
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   verification: machine_extracted
+- id: claim_cross_linguistic_bengali_audio_story_corpus_is_two_channel
+  text: A large two-channel Bengali audio-story corpus can support bounded language and participation analysis but cannot estimate Bengali YouTube's channel, upload, view, or audience distributions.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Disputed article window spanning some portion of July 2022-March 2024.
+  primary_sources:
+  - rashid_et_al_2025
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The supporting release covers 230 selected videos from Mirchi Bangla and Mir Afsar Ali, not a probability sample or complete Bengali-language channel frame.
+  themes:
+  - cross-linguistic-variation
+  - descriptive-deficit
+  census_papers:
+  - methods-companion
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/rashid_et_al_2025.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/themes/descriptive_deficit.md
+  verification: machine_extracted
+- id: claim_engagement_live_and_standard_comments_are_distinct_modes
+  text: Live-chat messages and standard YouTube comments are different visible participation modes with different timing, affordances, identifiers, and collection mechanics, so raw differences between them should not be interpreted as causal mode effects or audience differences.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Two Bengali audio-story channels observed during an internally inconsistent 2022-2024/2023-2024 window.
+  primary_sources:
+  - rashid_et_al_2025
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The release links standard comments to video IDs but omits video IDs from live chat, preventing documented video-matched comparison; neither mode samples passive viewers.
+  themes:
+  - descriptive-deficit
+  - governance-data-access
+  census_papers:
+  - methods-companion
+  - paper1-attention-economy
+  appears_in:
+  - wiki/sources/rashid_et_al_2025.md
+  - wiki/themes/descriptive_deficit.md
+  verification: machine_extracted
+- id: claim_governance_released_dataset_denominators_require_reconciliation
+  text: Published YouTube data releases require reconciliation of article prose, figures, and deposited-file row counts before summary denominators can be reused as definitive benchmarks.
+  claim_type: methodological
+  evidence_strength: single-source
+  temporal_scope: Rashid et al. article published online December 2024 with Mendeley Data version 3.
+  primary_sources:
+  - rashid_et_al_2025
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The supporting article reports conflicting observation windows, standard-comment totals, live-message totals, and likes units; this is a reuse and documentation caution, not a general estimate of dataset error rates.
+  themes:
+  - governance-data-access
+  - descriptive-deficit
+  census_papers:
+  - methods-companion
+  appears_in:
+  - wiki/sources/rashid_et_al_2025.md
+  - wiki/themes/governance_data_access.md
+  verification: machine_extracted
