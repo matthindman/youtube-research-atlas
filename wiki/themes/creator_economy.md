@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
@@ -19,9 +19,10 @@ key_sources:
   - newman_et_al_2025
   - youtube_2024
   - akgul_et_al_2022
+  - munaro_et_al_2024
 split_candidates: []
 verification:
-  machine_extracted: 30
+  machine_extracted: 36
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -89,6 +90,11 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- Prominent creator sectors can be topically specialized without being
+  homogeneous. Among 103 award-listed Brazilian influencer channels,
+  Munaro et al. find one topic accounts for more than half of uploads
+  in 52 channels even though the corpus spans 19 grouped content
+  categories (Munaro et al. 2024, pp. 7, 9). [🤖]
 
 ## Main Disagreements
 
@@ -119,6 +125,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| Elite Brazilian influencer categories differ in accumulated per-video engagement, with Family, Entertainment/General, and Culture & Entertainment leading different visible metrics in the selected sample. | [[munaro_et_al_2024]] | Topic modeling and descriptive engagement aggregation over 34,563 videos from 103 award-listed channels | single-source; selected frame and uncontrolled comparisons | Uploads January 2008-October 2020 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +144,11 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- Munaro et al. select channels from an award list ranked partly on
+  popularity and engagement, then compare unadjusted accumulated
+  engagement across content categories. Their results describe an
+  elite influencer sector and cannot establish a content-induced
+  attention premium or population-level category ranking. [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -145,7 +157,10 @@ earnings, uploads, audience-strength proxies, URLs in video
 descriptions, monetization categories, channel topic and
 organizational type, creator sociostructural traits, creator
 typologies, follower counts, and platform programs such as YPP,
-BrandConnect, memberships, and shopping integrations. [🤖]
+BrandConnect, memberships, and shopping integrations. Munaro et al.
+add transcript topics, Portuguese sentiment scores, and raw or
+per-video views, likes, dislikes, and comments, but not subscriber-
+normalized or exposure-normalized engagement. [🤖]
 
 ## What This Means for Our Project
 
@@ -158,6 +173,9 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - For `study3-media-system`, news creators need to be treated as
   part of the wider creator economy rather than as a separate
   institutional universe. [🤖]
+- For cross-language work, prominent-influencer lists should be treated as
+  sector frames whose selection variables may overlap with the outcomes
+  being described, not as substitutes for platform-wide sampling. [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -169,6 +187,10 @@ BrandConnect, memberships, and shopping integrations. [🤖]
   commerce changes. [🤖]
 - We also need more comparable evidence on non-elite and non-
   Western creator labor markets. [🤖]
+- The Brazilian evidence adds a nonanglophone elite-creator benchmark,
+  but it leaves subscriber-adjusted engagement, creator mobility, and
+  representative coverage of smaller Portuguese-language channels
+  unresolved. [🤖]
 
 ## Sources Consulted
 
@@ -182,6 +204,7 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - [[newman_et_al_2025]]
 - [[youtube_2024]]
 - [[akgul_et_al_2022]]
+- [[munaro_et_al_2024]]
 
 ## Cross-References
 

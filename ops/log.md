@@ -3044,3 +3044,44 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest munaro_et_al_2024
+**Operation:** ingest-source
+**Branch:** ingest/munaro_et_al_2024
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/munaro_et_al_2024.md` and updated the source
+registry, index, cross-linguistic variation theme, and creator-economy
+theme.
+
+- Verified the 18-page journal PDF and DOI
+  `10.7819/rbgn.v26i03.4275`; the PDF's SHA-256 is
+  `d3e8be67123524fd4055b96df4c9b4f5d80b31ffd42e7424968bb039593d31a5`.
+- Captured the exact selection frame: 34,563 videos posted from January
+  2008 through October 2020 on 103 channels drawn from the 2019-2020
+  *Premio Influenciadores Digitais* list, which ranks Brazilian
+  influencers partly on popularity and engagement.
+- Distinguished Brazil from language: the NLP pipeline uses a Brazilian
+  Portuguese sentiment lexicon, but the paper reports no video-level
+  language, uploader-location, or viewer-location eligibility test.
+- Made the engagement denominators explicit. Table 2 contains topic
+  totals; Table 3 contains per-video category means, not rates per view,
+  impression, subscriber, or exposed viewer.
+- Recorded that the analysis is descriptive and does not adjust for
+  subscriber counts, channel scale, upload age, or exposure time, so the
+  category comparisons are not causal attention premia.
+- The PDF was read from a verified temporary acquisition. The external
+  paper archive was policy-blocked for this worker, so no archival write
+  was attempted.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; this peer-reviewed article reports
+  original API collection, transcript topic modeling, sentiment
+  analysis, and engagement aggregation.
+- Routed to `cross-linguistic-variation` as a bounded Brazilian
+  Portuguese-sector benchmark and to `creator-economy` for its elite
+  influencer selection and content-engagement comparisons.
+- No claim-registry entry was added because the selected channel frame
+  and uncontrolled descriptive analysis do not support a new
+  platform-level claim on their own.

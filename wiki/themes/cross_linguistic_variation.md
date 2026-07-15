@@ -3,18 +3,19 @@ type: theme-synthesis
 canonical_name: cross_linguistic_variation
 title: "Cross-Linguistic and Cross-National Variation on YouTube"
 status: machine-draft
-temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
+temporal_scope: "Evidence spans Brazilian influencer uploads from 2008-2020, a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
+  - munaro_et_al_2024
 split_candidates: []
 verification:
-  machine_extracted: 18
+  machine_extracted: 22
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -49,6 +50,12 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- A nationally labeled creator frame is not automatically a language
+  frame. Munaro et al.'s Brazilian award-list sample uses Brazilian
+  Portuguese NLP tools, but it does not test every video's language or
+  locate uploaders and viewers; it therefore benchmarks elite Brazilian
+  influencer content without estimating Portuguese-language YouTube.
+  [🤖]
 
 ## Main Disagreements
 
@@ -68,6 +75,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| Award-listed Brazilian influencer channels contain a broad topic mix, but their content and engagement distributions cannot identify Portuguese-language platform shares. | [[munaro_et_al_2024]] | 34,563 captioned videos from 103 channels selected from a 2019-2020 Brazilian influencer award list | Limited for population inference; useful sector benchmark | Uploads January 2008-October 2020 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -78,12 +86,21 @@ weights, whereas the McGrady papers start from random public-video
 sampling. Both are useful, but they answer different questions about
 coverage, representativeness, and multilingual generalization. [🤖]
 
+Munaro et al. introduce a third strategy: selecting prominent creators
+from a national award list and analyzing available captions with a
+Brazilian Portuguese lexicon. That design is strong for describing the
+selected influencer sector but conditions on relevance, popularity,
+and engagement and does not define a Portuguese-language population
+denominator. [🤖]
+
 ## Measures and Variables Used in the Literature
 
 Current measures include spoken-language detection, upload dates,
 channel and video metadata, subscriber ranks, weighting schemes,
 duration, categories, Shorts prevalence, views, likes, comments, and
-cross-language distributional comparisons. [🤖]
+cross-language distributional comparisons. The Brazilian influencer
+study adds transcript-derived topics, sentiment valence, and per-video
+category averages for visible engagement. [🤖]
 
 What remains weakly measured are audience-side exposure patterns, the
 full platform distribution of languages, and language communities
@@ -102,11 +119,16 @@ beyond the handful currently studied. [🤖]
   sets and observation windows each study actually covers, and cross-
   national language should be used sparingly unless geography is
   directly measured. [🤖]
+- The Portuguese benchmark should be recorded as an elite Brazilian
+  influencer-sector expectation, not as an estimate of Portuguese
+  supply, view share, or engagement across YouTube. [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
-- More direct studies of non-English and non-anglophone YouTube are
-  needed, especially beyond English, Spanish, Hindi, and Russian.
+- More direct studies of non-English and nonanglophone YouTube are
+  needed. Brazilian Portuguese now has an elite-influencer benchmark,
+  but still lacks a probability sample of its channel or video
+  population and a view-weighted language-share estimate.
   [🤖]
 - The atlas still lacks strong evidence about how multilingual content
   translates into user-side exposure, recommendation, and search
@@ -120,6 +142,7 @@ beyond the handful currently studied. [🤖]
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
+- [[munaro_et_al_2024]]
 
 ## Cross-References
 
