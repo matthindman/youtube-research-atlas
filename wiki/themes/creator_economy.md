@@ -6,8 +6,8 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
@@ -19,9 +19,10 @@ key_sources:
   - newman_et_al_2025
   - youtube_2024
   - akgul_et_al_2022
+  - hallinan_et_al_2026
 split_candidates: []
 verification:
-  machine_extracted: 30
+  machine_extracted: 37
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -89,6 +90,17 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- Successful review creators across five languages use a shared
+  communicative strategy of forceful evaluation plus qualifications
+  that protect relationships with audiences and brands, suggesting
+  that platform-commercial pressures can standardize creator practice
+  without equalizing creator success (Hallinan et al. 2026, pp. 5-10).
+  [🤖]
+- Creator culture can converge while remaining strongly gendered: more
+  than 90% of sampled makeup reviewers were women and more than 90% of
+  technology reviewers were men, with additional differences in
+  embodied presentation and negative evaluation (Hallinan et al. 2026,
+  pp. 7-9). [🤖]
 
 ## Main Disagreements
 
@@ -99,6 +111,14 @@ adaptation across creator tiers and organizational forms, whereas
 the engagement-economy paper stresses an overarching platform
 logic that increasingly standardizes exchange around commercially
 valuable connections. [🤖]
+
+Hallinan et al. sharpen this tension by separating organizational
+diversity from communicative convergence. Their successful reviewers
+use similar value repertoires and audience-management practices across
+five languages, yet their audience scale and some local emphases differ
+substantially. Standardization at the level of genre practice therefore
+does not imply equal opportunity or identical creator organizations
+(Hallinan et al. 2026, pp. 8-10). [🤖]
 
 There is also a level-of-analysis disagreement about what counts
 as the core inequality problem. Verwiebe explains earnings
@@ -119,6 +139,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| Successful makeup and technology reviewers converge in values and qualification practices across five languages while remaining gender-segregated and unequal in audience scale. | Hallinan et al. 2026 | Balanced content analysis of 200 popular review videos, with one video per selected channel | single-source | Videos published in 2021 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +158,12 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- In the Hallinan design, selecting one top-viewed eligible video per
+  channel and equalizing language-by-genre cells makes practices
+  comparable but conditions inference on relevance-ranked retrieval
+  and successful channels; it cannot estimate how common those
+  practices are in any language community (Hallinan et al. 2026,
+  pp. 3-5, 10). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -146,6 +173,11 @@ descriptions, monetization categories, channel topic and
 organizational type, creator sociostructural traits, creator
 typologies, follower counts, and platform programs such as YPP,
 BrandConnect, memberships, and shopping integrations. [🤖]
+
+The expanded evidence also includes transcript-coded values,
+qualification strategies, inferred presenter gender, production style,
+channel age, subscribers, total channel views, and video-level views,
+likes, and comments (Hallinan et al. 2026, pp. 4-5). [🤖]
 
 ## What This Means for Our Project
 
@@ -182,6 +214,7 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - [[newman_et_al_2025]]
 - [[youtube_2024]]
 - [[akgul_et_al_2022]]
+- [[hallinan_et_al_2026]]
 
 ## Cross-References
 
