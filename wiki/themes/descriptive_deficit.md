@@ -6,16 +6,16 @@ status: machine-draft
 temporal_scope: "2005-present; particularly acute for the current era"
 themes: [descriptive-deficit]
 census_papers: [paper1-attention-economy, methods-companion]
-last_refreshed: 2026-04-24
-source_count: 19
+last_refreshed: 2026-07-15
+source_count: 20
 key_sources: [mcgrady_2023, zhou_et_al_2011, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 key_sources: [mcgrady_2023, rieder_et_al_2025, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 key_sources: [mcgrady_2023, golnari_et_al_2014, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
 key_sources: [mcgrady_2023, mathur_et_al_2018, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
-key_sources: [mcgrady_2023, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025]
+key_sources: [mcgrady_2023, munger_2024, munger_et_al_2025, norton_shapiro_2024, mcgrady_2025, ribeiro_west_2021, reveilhac_2024, zaitsev_clark_2025, violot_et_al_2024, youtube_2024, youtube_shorts_views_2025, goodrow_2017, borghol_et_al_2012, bartl_2018, datareportal_top_social_2025, datareportal_time_2024, nielsen_gauge_2025, socialblade_docs_2025, martinez_pastor_et_al_2022]
 split_candidates: []
 verification:
-  machine_extracted: 48
+  machine_extracted: 53
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -307,6 +307,7 @@ McGrady et al. 2025, p. 5). [🤖]
 
 ## Sources Consulted
 
+- [[martinez_pastor_et_al_2022]]
 - [[mcgrady_2023]]
 - [[munger_2024]]
 - [[munger_et_al_2025]]
@@ -332,6 +333,24 @@ McGrady et al. 2025, p. 5). [🤖]
 - [[akgul_et_al_2022]]
 - [[paolillo_et_al_2019]]
 - [[liu_et_al_2015]]
+
+## Selected Head-Channel Comparisons
+
+Martínez-Pastor et al. illustrate a distinct denominator failure that
+can be obscured by a large video count. Their 5,388 videos come from
+only 15 channels, selected after manually screening globally high-ranked
+channels and retaining five child/toy cases in each of Spain, the UK,
+and the US. The effective sampling frame for country comparison is
+therefore five selected visible winners per country—not 5,388
+independent draws from each national platform (Martínez-Pastor et al.
+2022, pp. 6-8). [🤖]
+
+The study supplies no denominator for all toy channels, child-centered
+channels, channels in the three countries, or views in any of those
+universes. Its country and production-group summaries are useful
+hypotheses about prominent legacy channels, but they cannot estimate
+country composition or view share (Martínez-Pastor et al. 2022, pp.
+6-10). [🤖]
 
 ## Cross-References
 
