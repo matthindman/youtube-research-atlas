@@ -1,7 +1,7 @@
 ---
 type: index
 status: machine-draft
-last_updated: 2026-04-17
+last_updated: 2026-07-15
 ---
 
 # Atlas Index
@@ -128,3 +128,4 @@ executive synthesis.
 - [[youtube_2024]] — YouTube's own impact report describing its claimed U.S. economic footprint, payout scale, and ten-route monetization stack
 - [[ribeiro_jhaver_et_al_2025]] — causal evidence that deplatforming high-profile norm-violating influencers reduces overall online attention toward them
 - [[simonet_2013]] — historical Google-authored system paper documenting YouTube's internal three-step channel-taxonomy pipeline
+- [[dong_et_al_2025]] — Brazilian Portuguese climate-video corpus showing both large-scale persuasion patterns and the estimand consequences of query, language, topic, and missing-data filters

@@ -3044,3 +3044,39 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest dong_et_al_2025
+**Operation:** ingest-source
+**Branch:** ingest/dong_et_al_2025
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/dong_et_al_2025.md` and updated the source
+registry, claim registry, index, cross-linguistic theme, and channel-
+classification method page.
+
+- Confirmed from the PDF's ACM reference block that this is a six-page,
+  peer-reviewed GoodIT '25 proceedings paper with DOI
+  `10.1145/3748699.3749799`, not a preprint.
+- Recorded the complete corpus funnel: 1,236,148 deduplicated keyword-
+  retrieved videos; 458,276 fastText-identified Portuguese videos;
+  244,593 LLM-confirmed climate videos; and 227,159 videos after
+  excluding missing view, like, or comment counts.
+- Preserved the estimand limit: relevance-ranked search and subsequent
+  filters do not estimate coverage of all Brazilian Portuguese videos,
+  channels, or views, and `preferredLocation=Brazil` does not establish
+  uploader or audience country.
+- Added no dossier prose because the existing dossier set does not yet
+  include a study5-cross-language dossier and the source is not
+  materially specific to the current Paper 1 or Paper 2 dossiers.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical` because the source is a peer-reviewed
+  conference paper reporting original API collection, automated
+  classification, clustering, and engagement analysis.
+- Routed it to existing `cross-linguistic-variation` and `descriptive-
+  deficit` themes; no taxonomy addition was necessary.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/dong_et_al_2025?quick_pull=1

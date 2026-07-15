@@ -7,14 +7,15 @@ method_family: classification
 themes_touched:
   - descriptive-deficit
   - governance-data-access
+  - cross-linguistic-variation
 project_modules:
   - classification-llm
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 28
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -56,6 +57,7 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| dong_et_al_2025 | Climate-keyword Search API retrieval, fastText language identification, LLM topical and persuasion labels, and tube2vec-con channel embeddings | 1,236,148 deduplicated videos narrowed to 227,159; final channel count not reported | Separates video retrieval, Portuguese-language filtering, climate-relevance filtering, content labeling, and channel clustering, while leaving channel eligibility and geographic identity incompletely specified | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -78,6 +80,13 @@ the platform do not systematically overturn the inferred structure. That
 assumption is plausible in these papers, but each one also shows how
 trace choice becomes a coverage choice (Rieder et al. 2020, § 2.2;
 Boesinger et al. 2024, p. 2087; Zaitsev and Clark 2025, § VII). [🤖]
+
+[LIT] Dong et al. show a useful multilingual classification stack at
+video and channel levels: fastText filters Portuguese-language videos;
+GPT-4.1-mini filters climate relevance; gpt-4o-mini assigns ten
+persuasion labels; and tube2vec-con representations of channels'
+latest 50 titles and descriptions feed UMAP and KMeans clustering
+(Dong et al. 2025, pp. 3-5). [🤖]
 
 ## Known Weaknesses
 
@@ -108,6 +117,20 @@ heterogeneous content. The method can map ecosystems and channel
 universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
+
+[LIT] Language and geography require separate validation. In Dong et
+al., locally curated Portuguese queries, `preferredLanguage`,
+`preferredLocation=Brazil`, and fastText jointly create the Brazilian
+Portuguese frame, but the paper does not report uploader location,
+viewer location, the text field used for fastText, or the number of
+eligible clustered channels (Dong et al. 2025, pp. 2-3, 5). [🤖]
+
+[LIT] The study also illustrates why classifier validation must match
+the deployment task: the reported 90.6% accuracy comes from 100 random
+videos labeled by two authors for persuasion strategy, while the
+separate climate-relevance classifier and six-cluster channel solution
+do not receive equivalent reported holdout accuracy measures (Dong et
+al. 2025, pp. 3-5). [🤖]
 
 ## Variants in the Literature
 
@@ -154,6 +177,11 @@ should be paired with [[ideology_estimation]] rather than collapsed into
 a single left-right map. The project's public-affairs taxonomy is wider
 than partisan placement alone. [🤖]
 
+[PROJECT] For study5-cross-language, every language-specific result
+should expose a corpus funnel like Dong et al.'s, while keeping query
+retrieval, language identity, topic identity, channel identity, and
+geography as distinct validation targets. [🤖]
+
 ## Open Methodological Questions
 
 - What current public traces can replace public commenter
@@ -171,6 +199,6 @@ than partisan placement alone. [🤖]
 
 ## Cross-References
 
-- **Themes:** [[descriptive_deficit]], [[governance_data_access]]
+- **Themes:** [[descriptive_deficit]], [[governance_data_access]], [[cross_linguistic_variation]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[dong_et_al_2025]]
