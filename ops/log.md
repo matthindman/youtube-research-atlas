@@ -3044,3 +3044,47 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest kaiser_et_al_2021
+**Operation:** ingest-source
+**Branch:** ingest/kaiser_et_al_2021
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/kaiser_et_al_2021.md` and updated the source and
+claim registries, recommendation-radicalization and cross-linguistic
+theme pages, recommendation-audit method page, index, and log.
+
+- Verified the archived PDF against SHA256
+  `676ea96b5cfdd37011b1c566cc446923e9d47522640336190ffc3808e7bbc0d6`.
+- Preserved the exact seed and crawl design: one `Zika` query, 450
+  search results, top 10 anonymous recommendations, and one repeated
+  expansion beyond the first recommendation round.
+- Separated the full video graph (20,509 nodes, 30,583 directed edges),
+  channel graph (10,003 nodes, 19,522 aggregated edges), topic-model
+  corpus (20,499 documents), and indegree-filtered core (988 nodes,
+  2,888 edges).
+- Recorded that the crawl date is not reported; the paper was submitted
+  June 15, 2020, so present-tense recommendation claims are not safe.
+- Audited language scope: a Brazilian server and Portuguese interface
+  do not produce a representative Portuguese-language or Brazilian-user
+  sample, and no language-classification validation is reported.
+- Defined the paper's recommendation long tail as low-indegree nodes in
+  this query-conditioned graph, not the tail of platform views, watch
+  time, channels, or realized user journeys.
+- Preserved the limited validation: one of the 20 most-recommended
+  videos was judged false, examples appear later in the crawl, but the
+  full network was not manually coded and no tail prevalence estimate
+  is available.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the peer-reviewed article reports an
+  original computational recommendation-network and topic-model study.
+- Routed to `recommendation-radicalization`, `cross-linguistic-
+  variation`, and `descriptive-deficit`, with mandatory temporal scope.
+- The PDF already existed in the immutable archive and was read only;
+  no file under `sources/` was modified.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/kaiser_et_al_2021?quick_pull=1

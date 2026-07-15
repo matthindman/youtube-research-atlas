@@ -3,11 +3,11 @@ type: theme-synthesis
 canonical_name: recommendation_radicalization
 title: "Recommendation Algorithms, Exposure, and Radicalization"
 status: machine-draft
-temporal_scope: "Pre-2017 ecosystem formation, 2017-2020 transition and behavioral evidence, and a still-thin 2021-2024 post-2019 intervention literature"
+temporal_scope: "Pre-2017 ecosystem formation, 2017-2020 transition and behavioral evidence including an undated pre-June-2020 Brazil-locale health audit, and a still-thin 2021-2024 post-2019 intervention literature"
 themes: [recommendation-radicalization]
 census_papers: [methods-companion, paper1-attention-economy, study3-media-system]
-last_refreshed: 2026-04-16
-source_count: 21
+last_refreshed: 2026-07-15
+source_count: 22
 key_sources:
   - lewis_2018
   - ledwich_zaitsev_2020
@@ -28,9 +28,10 @@ key_sources:
   - yu_et_al_2024
   - yesilada_lewandowsky_2022
   - ribeiro_jhaver_et_al_2025
+  - kaiser_et_al_2021
 split_candidates: []
 verification:
-  machine_extracted: 33
+  machine_extracted: 37
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -69,6 +70,12 @@ Recommendation-radicalization remains the most publicly salient story about YouT
   [🤖]
 - The strongest post-2022 evidence is still thin but no longer empty. Yu shows recommendation inputs can be nudged toward more diverse news exposure, and Liu partially reaches 2024 while still finding limited short-run downstream effects. [🤖]
 - Audit results and realized-consumption results are not automatically contradictory: Ribeiro, Veselovsky, and West offer a coherent mechanism for why blind-following audits can overstate amplification relative to real-user consumption. [🤖]
+- Kaiser, Rauchfleisch, and Córdova extend the audit evidence beyond
+  U.S. politics: an anonymous Brazilian-locale Zika crawl found
+  misinforming examples adjacent to legitimate health information, but
+  the graph measured recommendation opportunities rather than user
+  trajectories or misinformation exposure rates (Kaiser et al. 2021,
+  pp. 1249-1258). [🤖]
 - The Yesilada and Lewandowsky review is best read as a map of the pre-2022 field rather than as a direct statement about the current recommender. [🤖]
 
 ## Evidence Inventory
@@ -85,11 +92,21 @@ Recommendation-radicalization remains the most publicly salient story about YouT
 - [[filter_bubble_evidence]] carries the dispute over whether ideological sorting, entertainment diversion, and comment-layer hostility should count as central harms even when short-run attitude change is hard to detect. [🤖]
 - Ledwich, Ribeiro, Faddoul, Hussein, and Hosseinmardi make the transition period itself contested: the late-2010s can look like mainstreaming, residual conspiratorial recommendation, search-side misinformation risk, or demand-concentrated radical consumption depending on the interface and unit of analysis. [🤖]
 - Ribeiro, Veselovsky, and West sharpen a methodological disagreement rather than an empirical one: how much weight should the atlas place on audit outputs that do not model user choice? [🤖]
+- Kaiser et al. sharpen the denominator side of that disagreement. Their
+  20,509 nodes and 30,583 edges are a topology grown from one ambiguous
+  query and two recommendation rounds, while their “long tail” is the
+  low-indegree region of that graph—not a tail share of views or a
+  measured path taken by users (Kaiser et al. 2021, pp. 1249-1258). [🤖]
 
 ## Temporal Scope Summary
 
 - The pre-2018 part of the corpus is strongest on ecosystem formation, community intensity, and cross-platform attention asymmetry rather than on direct causal recommendation effects: Lewis and Lee show that the late-2010s political video environment was already structured by guest networks and platform-specific ideological attention patterns. [🤖]
 - The 2018-2020 transition period is now much better populated: Ribeiro bridges pre-2019 commenter migration with a May-July 2019 audit, Faddoul directly spans late 2018 through early 2020, Ledwich audits a 2019 anonymous baseline, Hosseinmardi tracks 2016-2019 real-user behavior, Hussein adds 2020 search/recommendation audit evidence, Brown and Wu add fall-2020 real-user and comment-layer evidence, and Huang turns 2019 Up Next dyads into a news-diversion account. [🤖]
+- Kaiser et al. belongs in this transition-period evidence but cannot be
+  dated precisely: the manuscript was submitted June 15, 2020, while
+  the recommendation crawl date itself is not reported. Its results
+  should therefore not be stated as present-day Brazilian YouTube
+  behavior (Kaiser et al. 2021, pp. 1244, 1258). [🤖]
 - The 2021-2024 literature is the strongest source of present-tense caution: Hosseinmardi, Liu, and Yu are the best evidence that post-2019 recommendation effects are narrower and more contingent than the classic rabbit-hole narrative implies. [🤖]
 - Post-2022 coverage is still thin relative to how often public discussion treats it as settled. Yu is clearly post-2022, Liu only partly reaches 2024, and the corpus still lacks strong contemporary search-side, Shorts-era, or mobile-first evidence. [🤖]
 
@@ -106,6 +123,10 @@ Recommendation-radicalization remains the most publicly salient story about YouT
 - The corpus still lacks strong post-2022 evidence on YouTube search behavior, even though Hussein shows search can be a distinct exposure pathway. [🤖]
 - The corpus still lacks strong non-U.S. and cross-linguistic evidence about recommendation-radicalization dynamics. [🤖]
 - The remaining gap is now less about foundational pre-2022 papers than about connecting exposure opportunities to realized behavior and longer-run outcomes in contemporary settings. [🤖]
+- Non-English recommendation audits also need explicit query,
+  interface-locale, language-classification, and validation protocols;
+  country-configured outputs should not be silently relabeled as a
+  language-community census (Kaiser et al. 2021, pp. 1249-1258). [🤖]
 
 ## Sources Consulted
 
@@ -130,6 +151,7 @@ Recommendation-radicalization remains the most publicly salient story about YouT
 - [[yu_et_al_2024]]
 - [[yesilada_lewandowsky_2022]]
 - [[ribeiro_jhaver_et_al_2025]]
+- [[kaiser_et_al_2021]]
 
 ## Cross-References
 
