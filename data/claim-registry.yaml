@@ -1713,10 +1713,6 @@ claims:
   - wiki/sources/akgul_et_al_2022.md
   - wiki/themes/creator_economy.md
   verification: machine_extracted
-  - wiki/sources/paolillo_et_al_2019.md
-  - wiki/sources/liu_et_al_2015.md
-  - wiki/themes/descriptive_deficit.md
-  verification: machine_extracted
 - id: claim_descriptive_deficit_two_stage_rps_can_estimate_latent_video_properties
   text: Random Prefix Sampling can support two-stage designs for latent video properties when the second stage uses targeted candidate retrieval, automated scoring, and manual validation.
   claim_type: methodological
@@ -1735,4 +1731,24 @@ claims:
   - wiki/sources/liu_et_al_2015.md
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
+  verification: machine_extracted
+- id: claim_cross_linguistic_japanese_university_adoption_masks_unequal_use
+  text: Among larger Japanese four-year universities in early 2021, official YouTube-channel adoption was nearly universal while publishing volume, subscribers, and cumulative views remained sharply unequal across institutions.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: Official university channels observed January 20-31, 2021, with channel openings measured through December 2020.
+  primary_sources:
+  - iseki_2021
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The frame covers 457 universities with at least 1,000 applicants and one central channel per university; it excludes smaller universities and faculty- or department-level channels and is not a platform-wide estimate of Japanese YouTube.
+  themes:
+  - cross-linguistic-variation
+  census_papers:
+  - paper1-attention-economy
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/iseki_2021.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/methods/channel_classification.md
   verification: machine_extracted

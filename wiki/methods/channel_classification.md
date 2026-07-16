@@ -12,7 +12,7 @@ project_modules:
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
   machine_extracted: 23
   human_checked: 0
@@ -27,18 +27,22 @@ verification:
 [LIT] Channel-classification methods try to discover and sort large
 sets of YouTube channels into meaningful categories without manually
 reviewing every channel one by one. In the current atlas, the method
-appears in four linked forms: Simonet's historical internal
+appears in five linked forms: Simonet's historical internal
 video-to-entity-to-taxonomy pipeline, Rieder's large-scale crawl of
 channel relations and metadata, Boesinger et al.'s embedding-based
 reconstruction of channel similarity from public traces, and Zaitsev
 and Clark's commenter-subscription discovery plus KNN classification
-pipeline (Simonet 2013, pp. 1295-1296; Rieder et al. 2020, § 2.1;
+pipeline. Iseki contributes a smaller, frame-driven variant that first
+defines a population of Japanese universities, manually identifies one
+official central channel per institution, and then derives content
+types from playlist and video titles (Iseki 2021, pp. 2, 6; Simonet
+2013, pp. 1295-1296; Rieder et al. 2020, § 2.1;
 Boesinger et al. 2024, pp. 2084-2087; Zaitsev and Clark 2025, § III;
 Appendix B-C). [🤖]
 
 ## Where It Has Been Used
 
-[LIT] The four sources in this branch cover distinct access regimes and
+[LIT] The five sources in this branch cover distinct access regimes and
 classification logics. Simonet shows how YouTube itself operationalized
 taxonomy-based channel discovery in 2013; Rieder shows what late-2019
 crawling could still do when public subscriptions, featured channels,
@@ -46,12 +50,16 @@ and high API quotas were available; Boesinger shows how to replace
 exhaustive manual channel discovery with embeddings from public
 relational traces; and Zaitsev and Clark show how co-subscription
 embeddings can support both channel discovery and supervised political
-classification when a labeled seed set is available (Simonet 2013, pp.
+classification when a labeled seed set is available. Iseki shows the
+opposite scale strategy: a clearly bounded institutional frame can
+support manual channel identification and inductive content typing
+without claiming platform-wide coverage (Iseki 2021, pp. 2, 6; Simonet 2013, pp.
 1295-1302; Rieder et al. 2020, § 2.1-§ 2.3; Boesinger et al. 2024, pp.
 2084-2087; Zaitsev and Clark 2025, § III-§ VI). [🤖]
 
 | Source | Data | Sample | Key Design Choice | Verified |
 |--------|------|--------|-------------------|----------|
+| iseki_2021 | Public channel metadata, homepage playlists, and video titles | 457 larger Japanese four-year universities; content typing on the 30 largest video inventories | Defines an institutional frame, chooses one whole-university channel per institution, and separates adoption measurement from exploratory content typing | [🤖] |
 | simonet_2013 | Video/channel metadata, Freebase entities and properties, search logs, co-watch sessions, and uploader history | Whole YouTube corpus of the period, deployed in 8 languages | Starts from a platform-internal semantic-entity layer and uses a three-step pipeline tuned for discovery-product precision and coverage | [🤖] |
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
@@ -109,9 +117,19 @@ universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
+[LIT] Frame-driven manual classification introduces a different scope
+condition. Iseki excludes smaller universities and faculty- or
+department-level channels, and its content taxonomy draws on titles and
+playlists from the 30 channels with the largest inventories. That makes
+the study transparent about its institutional estimand but limits any
+inference to all Japanese channels or all videos within the observed
+universities (Iseki 2021, pp. 2, 6). [🤖]
+
 ## Variants in the Literature
 
-[LIT] The current atlas now contains four direct variants. Simonet is a
+[LIT] The current atlas now contains five direct variants. Iseki is a
+bounded-frame, manual-identification, and inductive-typing design;
+Simonet is a
 historical internal product-classification design; Rieder is a public
 crawl-and-description design that treats discovery itself as a major
 methodological contribution; Boesinger is an embedding-construction
@@ -168,9 +186,13 @@ than partisan placement alone. [🤖]
 - What is the right evaluation design when no platform-wide ground
   truth exists: label accuracy, coverage estimates, or downstream task
   performance? [🤖]
+- When organizations operate multiple channels, should classification
+  select one central account, enumerate every organizational account,
+  or model a hierarchy linking institutions, subunits, and channels?
+  [🤖]
 
 ## Cross-References
 
 - **Themes:** [[descriptive_deficit]], [[governance_data_access]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[iseki_2021]], [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]

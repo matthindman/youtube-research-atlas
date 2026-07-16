@@ -3044,3 +3044,48 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest iseki_2021
+**Operation:** ingest-source
+**Branch:** ingest/iseki_2021
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/iseki_2021.md` and updated the source registry,
+claim registry, index, cross-linguistic theme, and channel-
+classification method page.
+
+- Downloaded the official Japanese Society of Corporate Communication
+  Studies PDF to the external YouTube paper archive as `Iseki-2021-
+  youtube-japanese-universities.pdf`; verified 9 pages, a complete
+  visual render, and SHA-256
+  `193f91c0d1639d7ddb7252c63967f2382f684bb6dc16b7d56a2248f7b337f1f5`.
+- Recorded the bounded frame: 457 Japanese four-year universities with
+  at least 1,000 applicants, one official central channel selected per
+  institution, observed January 20-31, 2021.
+- Preserved the distinction between near-universal institutional
+  adoption and unequal utilization: 94% of the frame had channels, but
+  video inventories, subscribers, and cumulative views were strongly
+  bottom-heavy.
+- Treated the four-purpose, 14-type content taxonomy as exploratory
+  because it was induced from homepage playlists and titles for the 30
+  channels with the largest video inventories.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the research note reports original
+  channel identification, metadata collection, and qualitative coding.
+- Routed the source to `cross-linguistic-variation` as a country-sector
+  study and to `channel_classification` as a bounded-frame manual
+  classification design. It does not estimate Japanese-language
+  YouTube or the Japanese platform population.
+
+Baseline repair note:
+
+- The fresh `origin/main` baseline contained malformed merge fragments
+  in both YAML registries. This ingest made the same narrow repair used
+  by the other July 2026 ingest branches: restored the `liu_et_al_2015`
+  source block and removed four orphaned claim-registry list items.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/iseki_2021?quick_pull=1
