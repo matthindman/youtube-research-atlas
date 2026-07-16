@@ -3,12 +3,13 @@ type: theme-synthesis
 canonical_name: creator_economy
 title: "The Creator Economy: Inequality, Labor, and Monetization"
 status: machine-draft
-temporal_scope: "Post-Partner-Program era; particularly post-2018"
+temporal_scope: "Post-Partner-Program era; particularly post-2018, including a 2020-2022 South Korean influencer ethnography"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
+  - lee_abidin_2022
   - abou_el_komboz_et_al_2023
   - mathur_et_al_2018
   - kumar_2019
@@ -21,7 +22,7 @@ key_sources:
   - akgul_et_al_2022
 split_candidates: []
 verification:
-  machine_extracted: 30
+  machine_extracted: 37
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -89,6 +90,11 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- Creator opportunity is also institutionally and culturally allocated.
+  Lee and Abidin show that South Korea's oegugin influencer niche linked
+  government commissioning, mainstream-media pathways, racialized
+  visibility, audience sanction, and creator labor rather than operating
+  as a metric-only market (2022, pp. 545-555). [🤖]
 
 ## Main Disagreements
 
@@ -107,6 +113,12 @@ regional market, while Newman highlights creator-type and gender
 composition in a news-adjacent creator sector rather than direct
 income outcomes. [🤖]
 
+Lee and Abidin add a qualitative disagreement about what counts as
+economic success. Government campaigns and oegugin branding could open
+income and media-career pathways, yet the same arrangements could
+underpay creators, appropriate content, trigger copyright or spam
+problems, and reward racialized conformity (2022, pp. 548-555). [🤖]
+
 ## Evidence Inventory
 
 | Claim | Source | Evidence | Strength | Period | Verified |
@@ -119,6 +131,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| South Korea's oegugin influencer economy distributed opportunities and sanctions through nation-branding demand, racialized visibility, government and industry power, and audience-led governance. | [[lee_abidin_2022]] | Policy and industry mapping, longitudinal observation, content analysis, and 18 creator interviews | single-source | 2020-2022 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +150,10 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- Lee and Abidin's purposive ethnography identifies mechanisms and actor
+  relationships rather than prevalence. It should complement, not be
+  pooled with, channel-level earnings or attention distributions (2022,
+  pp. 545-546). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -146,6 +163,11 @@ descriptions, monetization categories, channel topic and
 organizational type, creator sociostructural traits, creator
 typologies, follower counts, and platform programs such as YPP,
 BrandConnect, memberships, and shopping integrations. [🤖]
+
+The Korean ethnographic evidence adds government campaign participation,
+unpaid and in-kind compensation, copyright conflict, creator-reported
+visibility shocks, mainstream-media crossover, race, nationality, and
+online harassment (Lee and Abidin 2022, pp. 545-555). [🤖]
 
 ## What This Means for Our Project
 
@@ -158,6 +180,10 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - For `study3-media-system`, news creators need to be treated as
   part of the wider creator economy rather than as a separate
   institutional universe. [🤖]
+- Cross-national creator-economy work must treat institutional clients
+  and racialized cultural legibility as possible allocation mechanisms,
+  not merely controls around platform metrics (Lee and Abidin 2022, pp.
+  548-555). [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -182,6 +208,7 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - [[newman_et_al_2025]]
 - [[youtube_2024]]
 - [[akgul_et_al_2022]]
+- [[lee_abidin_2022]]
 
 ## Cross-References
 

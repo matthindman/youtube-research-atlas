@@ -3,18 +3,19 @@ type: theme-synthesis
 canonical_name: cross_linguistic_variation
 title: "Cross-Linguistic and Cross-National Variation on YouTube"
 status: machine-draft
-temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
+temporal_scope: "Evidence spans a 2019 English-language metadata snapshot, a 2020-2022 South Korean foreign-influencer ethnography, a late-2022 random public-video sample, and 2023-2024 four-language random samples"
 themes: [cross-linguistic-variation]
 census_papers: [methods-companion, paper1-attention-economy, study5-cross-language]
-last_refreshed: 2026-04-16
-source_count: 3
+last_refreshed: 2026-07-15
+source_count: 4
 key_sources:
+  - lee_abidin_2022
   - mcgrady_2023
   - mcgrady_2025
   - ribeiro_west_2021
 split_candidates: []
 verification:
-  machine_extracted: 18
+  machine_extracted: 23
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -49,6 +50,10 @@ generalization itself an empirical question. [🤖]
 - The current atlas evidence remains thin and language-centered rather
   than country-centered, so cross-national claims should be made more
   cautiously than cross-language ones. [🤖]
+- Country-specific qualitative evidence reveals dimensions that language
+  metadata cannot: in South Korea's oegugin ecology, nationality, race,
+  institutional sponsorship, audience, and genre jointly shaped creator
+  visibility and governance (Lee and Abidin 2022, pp. 545-555). [🤖]
 
 ## Main Disagreements
 
@@ -61,6 +66,12 @@ not whether cross-linguistic variation exists, but how much of
 YouTube's global variation remains invisible because the current
 corpus covers only a few languages and only public-video traces. [🤖]
 
+Lee and Abidin observe a nationally situated, transnational influencer
+ecology rather than a language distribution. Their 18 interviews and
+selected cases show within-country racial and institutional variation,
+so this evidence complements but cannot be pooled with random-video
+language estimates (2022, pp. 545-555). [🤖]
+
 ## Evidence Inventory
 
 | Claim | Source | Evidence | Strength | Period | Verified |
@@ -68,6 +79,7 @@ corpus covers only a few languages and only public-video traces. [🤖]
 | Large public YouTube datasets can still be structurally English-centric. | [[ribeiro_west_2021]] | 136k-channel English-language metadata corpus with explicit weighting caveats | Moderate | 2019 collection covering uploads through October 2019 | [🤖] |
 | Public YouTube contains more linguistic diversity than English-first research frames typically assume. | [[mcgrady_2023]] | Random Prefix Sampling of public videos | Moderate | Sampled in late 2022; uploads 2005-2022 | [🤖] |
 | Cross-language YouTube patterns differ enough that English findings cannot be safely generalized across the platform. | [[mcgrady_2025]] | Random samples of English, Spanish, Hindi, and Russian public videos | Moderate | Samples collected 2023-2024; uploads through 2023 | [🤖] |
+| A South Korean foreign-influencer ecology was structured by racialized visibility, nation branding, institutional clients, and mixed domestic and international audiences. | [[lee_abidin_2022]] | Multi-method ethnography with 18 creator interviews and selected controversies | Single-source | 2020-2022 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -77,6 +89,11 @@ above a subscriber threshold and partially corrected with rank
 weights, whereas the McGrady papers start from random public-video
 sampling. Both are useful, but they answer different questions about
 coverage, representativeness, and multilingual generalization. [🤖]
+
+The Korean ethnography adds interviews, policy and industry mapping, and
+critical observation. It is strongest for mechanisms and meanings, not
+for prevalence or the platform-wide composition of Korean-language or
+South Korean YouTube (Lee and Abidin 2022, pp. 545-546). [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -102,6 +119,10 @@ beyond the handful currently studied. [🤖]
   sets and observation windows each study actually covers, and cross-
   national language should be used sparingly unless geography is
   directly measured. [🤖]
+- Cross-national creator research should not treat language or country as
+  sufficient descriptors when racial presentation, citizenship, client
+  institutions, and intended audience can structure opportunity inside
+  the same ecology (Lee and Abidin 2022, pp. 545-555). [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -120,6 +141,7 @@ beyond the handful currently studied. [🤖]
 - [[mcgrady_2023]]
 - [[mcgrady_2025]]
 - [[ribeiro_west_2021]]
+- [[lee_abidin_2022]]
 
 ## Cross-References
 

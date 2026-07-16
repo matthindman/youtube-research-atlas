@@ -1713,10 +1713,6 @@ claims:
   - wiki/sources/akgul_et_al_2022.md
   - wiki/themes/creator_economy.md
   verification: machine_extracted
-  - wiki/sources/paolillo_et_al_2019.md
-  - wiki/sources/liu_et_al_2015.md
-  - wiki/themes/descriptive_deficit.md
-  verification: machine_extracted
 - id: claim_descriptive_deficit_two_stage_rps_can_estimate_latent_video_properties
   text: Random Prefix Sampling can support two-stage designs for latent video properties when the second stage uses targeted candidate retrieval, automated scoring, and manual validation.
   claim_type: methodological
@@ -1735,4 +1731,28 @@ claims:
   - wiki/sources/liu_et_al_2015.md
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
+  verification: machine_extracted
+- id: claim_creator_economy_korean_oegugin_ecology_racialized_visibility_governance
+  text: South Korea's 2020-2022 oegugin YouTube ecology distributed influencer opportunities and sanctions through an interaction of nation-branding demand, racialized visibility, government and industry power, platform dynamics, and audience-led informal governance.
+  claim_type: empirical-interpretive
+  evidence_strength: single-source
+  temporal_scope: Longitudinal observation centered on 2020-2021 controversies, with follow-up through May 2022.
+  primary_sources:
+  - lee_abidin_2022
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The support is a multi-method ethnography with 18 interviews and selected cases in South Korea; it identifies mechanisms but does not estimate their prevalence, and creator reports of deranking or suppression do not independently identify YouTube's causal ranking mechanism.
+  themes:
+  - creator-economy
+  - governance-data-access
+  - cross-linguistic-variation
+  census_papers:
+  - paper1-attention-economy
+  - paper2-mobility
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/lee_abidin_2022.md
+  - wiki/themes/creator_economy.md
+  - wiki/themes/governance_data_access.md
+  - wiki/themes/cross_linguistic_variation.md
   verification: machine_extracted

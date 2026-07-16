@@ -3044,3 +3044,38 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest lee_abidin_2022
+**Operation:** ingest-source
+**Branch:** ingest/lee_abidin_2022
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/lee_abidin_2022.md` and updated the source and
+claim registries, creator-economy, governance, and cross-linguistic
+themes, index, and log.
+
+- Recovered Curtin's migrated open-access record through its public
+  Figshare metadata, verified the repository MD5, and appended the exact
+  17-page publisher PDF to the external source archive without changing
+  any existing file.
+- Recorded SHA-256
+  `87ea4f10899fa29614048a5d426ff5ad141d058d94ba43125169326040415193`.
+- Captured the multi-method design: policy and industry mapping,
+  longitudinal observation and content analysis, and interviews with 18
+  foreign-national YouTubers across racial and national backgrounds.
+- Preserved the interaction among opportunity and constraint: government
+  campaigns and oegugin branding could create media and income pathways
+  while also producing underpayment, content-control conflict, racialized
+  visibility, audience harassment, and creator-reported platform harms.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the article reports original ethnographic,
+  interview, documentary, and content-analysis evidence.
+- Routed the source to `creator-economy`, `governance-data-access`, and
+  `cross-linguistic-variation`; the qualitative cases identify mechanisms
+  but are not treated as prevalence or causal ranking estimates.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/lee_abidin_2022?quick_pull=1
