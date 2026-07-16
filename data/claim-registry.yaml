@@ -26,13 +26,16 @@ claims:
   text: English-centric or user-experienced views of YouTube are not representative of the platform's broader linguistic composition.
   claim_type: methodological
   evidence_strength: multi-source
-  temporal_scope: Late-2022 through 2024 random-sample evidence; precise language shares remain uncertain.
+  temporal_scope: Historical multilingual crawl evidence through 2019, an English-centered 2019 infrastructure dataset, and late-2022 through 2024 random-sample evidence; precise language shares remain uncertain.
   primary_sources:
   - mcgrady_2023
   supporting_sources:
   - mcgrady_2025
+  - ribeiro_west_2021
+  - rieder_2020
+  - paolillo_et_al_2019
   conflicting_sources: []
-  scope_conditions: Current support is directional because the paper flags meaningful language-detection error.
+  scope_conditions: Random-sample support is directional because language detection remains imperfect; the large crawl and infrastructure sources demonstrate multilingual subsystems or English-centered coverage but are not representative language-share estimates.
   themes:
   - descriptive-deficit
   - cross-linguistic-variation
@@ -43,6 +46,7 @@ claims:
   - wiki/sources/mcgrady_2023.md
   - wiki/sources/mcgrady_2025.md
   - wiki/themes/descriptive_deficit.md
+  - wiki/themes/cross_linguistic_variation.md
   verification: machine_extracted
 - id: claim_descriptive_deficit_quantitative_description_priority
   text: Rigorous quantitative description of what YouTube is should be treated as a core research task, not as a secondary afterthought to causal studies.
@@ -337,13 +341,16 @@ claims:
 - id: claim_cross_linguistic_youtube_not_one_platform
   text: Different linguistic communities use YouTube differently enough that English-language findings should not be assumed to generalize across the platform.
   claim_type: empirical-descriptive
-  evidence_strength: single-source
-  temporal_scope: Cross-language random samples describing uploads through 2023.
+  evidence_strength: multi-source
+  temporal_scope: Cross-language random samples describing uploads through 2023, supplemented by bounded country-head, genre, and creator-labor studies published through 2026.
   primary_sources:
   - mcgrady_2025
-  supporting_sources: []
+  supporting_sources:
+  - sung_2020
+  - hallinan_et_al_2026
+  - bidav_mehta_2024
   conflicting_sources: []
-  scope_conditions: Current evidence comes from English, Spanish, Hindi, and Russian random samples rather than all languages on the platform.
+  scope_conditions: Comparable random evidence covers English, Spanish, Hindi, and Russian. Supporting studies of Korean, Japanese, and Turkish creator systems are country-, genre-, or interview-bounded and establish local differentiation without supplying platform denominators.
   themes:
   - descriptive-deficit
   - cross-linguistic-variation
@@ -353,6 +360,7 @@ claims:
   appears_in:
   - wiki/sources/mcgrady_2025.md
   - wiki/themes/descriptive_deficit.md
+  - wiki/themes/cross_linguistic_variation.md
   verification: machine_extracted
 - id: claim_creator_economy_extreme_inequality
   text: YouTube's creator economy is extremely unequal, with a tiny fraction of channels capturing a disproportionate share of views and revenue opportunity.

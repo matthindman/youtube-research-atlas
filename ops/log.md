@@ -3044,3 +3044,23 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — refresh cross_linguistic_variation
+**Operation:** refresh-theme
+**Branch:** refresh/cross_linguistic_variation
+**By:** Codex (GPT-5)
+
+Rebuilt `wiki/themes/cross_linguistic_variation.md` after the
+51-source multilingual ingest campaign. The refreshed page consults
+44 accessible sources, separates five evidence classes, inventories
+all supporting studies, records disagreements and scope conditions,
+and keeps every new synthesis claim at `[🤖]` / `machine-draft`.
+
+Updated two existing claim-registry entries to reflect multi-source
+support and route them to the refreshed theme. No blocked paper is
+used as full-text evidence. Nine inaccessible sources are identified
+only as acquisition holes.
+
+Dependency note: 39 supporting source cards are in draft ingest PRs.
+This refresh must be reviewed and merged after those source PRs; broken
+wiki-link warnings to those pending cards are expected on this branch.
