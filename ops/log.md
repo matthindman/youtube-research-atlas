@@ -3044,3 +3044,23 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — Paper 1 multilingual expectations memo
+**Operation:** build-paper-dossier
+**Branch:** dossier/paper1-attention-economy-multilingual
+**By:** Codex (GPT-5)
+
+Added a supplemental Paper 1 memo after the 51-source multilingual
+ingest campaign. The memo freezes eight pre-result hypotheses,
+separates four evidence classes, records language-specific scope
+conditions, and defines confirmation, contradiction, attention
+reversal, boundary correction, novelty, and taxonomy correction.
+
+The memo uses only the 42 completed ingests as literature evidence.
+Nine inaccessible papers are listed solely in the acquisition queue;
+claims that the earlier draft derived from those papers were removed.
+All material remains `[LIT]` or `[PROJECT]`, `machine-draft`, and
+`[🤖]`; no manuscript-ready `[DRAFT]` prose was produced.
+
+Dependency note: the supporting source cards are spread across draft
+ingest PRs. Merge and reconcile those cards before this dossier PR.
