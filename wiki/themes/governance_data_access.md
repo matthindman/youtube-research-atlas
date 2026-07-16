@@ -6,10 +6,11 @@ status: machine-draft
 temporal_scope: "Particularly attentive to the post-DSA, post-API-restriction era"
 themes: [governance-data-access]
 census_papers: [methods-companion]
-last_refreshed: 2026-04-24
-source_count: 11
+last_refreshed: 2026-07-15
+source_count: 12
 key_sources:
   - norton_shapiro_2024
+  - lee_abidin_2024
   - rieder_et_al_2025
   - kumar_2019
   - hallinan_et_al_2025
@@ -70,6 +71,12 @@ pathway. [🤖]
   Adpocalypse case shows that advertiser-safety and YPP rules can act
   as indirect content governance by tying classification decisions to
   creator revenue and likely visibility. [🤖]
+- Advertising-disclosure governance operates through both formal rules
+  and informal audience sanctions. In Lee and Abidin's Korean case,
+  followers used call-outs and subscription withdrawal to punish
+  perceived deception, but these sanctions also became misogynistic
+  networked harassment, while advertisers drew comparatively little
+  public criticism (Lee and Abidin 2024, pp. 13-18). [🤖]
 - Those creator-facing tactics provide visibility, solidarity, and
   agenda setting more reliably than guaranteed influence over policy.
   [🤖]
@@ -110,6 +117,11 @@ pathway. [🤖]
 - The post-October-2025 DSA access route is a clear regime change, but
   the current source set contains announcement-level policy facts rather
   than implementation evidence. [🤖]
+- The Korean disclosure case exposes a normative tension inside user-
+  generated accountability: public call-outs may enforce transparency
+  while also becoming disproportionate, gendered punishment. Formal
+  disclosure compliance and creator welfare therefore cannot be treated
+  as the same governance outcome (Lee and Abidin 2024, pp. 13-18). [🤖]
 
 ## Temporal Scope Summary
 
@@ -142,6 +154,7 @@ pathway. [🤖]
 | Governance and ownership changes can alter information quality, but the direct outcome evidence here is comparative rather than YouTube-specific. | [[ozturan_et_al_2025]] | Twitter panel plus global Decahose interrupted time-series analysis | Moderate | January 2022-April 2023 | [🤖] |
 | The DSA creates a post-October-2025 qualified-researcher route to request previously unavailable VLOP/VLOSE data, subject to DSC review. | [[european_commission_2025]] | Official policy announcement | Moderate | Post-October 2025 | [🤖] |
 | YouTube Search API results can decay and vary even with fixed query parameters. | [[rieder_et_al_2025]] | Six-month audit of eleven YouTube Data API search queries plus a European Parliament election case study | Moderate | 2024 search behavior, published 2025 | [🤖] |
+| Audience call-outs can enforce influencer disclosure norms while escalating into gendered harassment and leaving commercial intermediaries less publicly exposed. | [[lee_abidin_2024]] | Longitudinal cross-platform digital ethnography of two Korean influencer cases | Moderate | 2019-2021, centered on August-September 2020 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -163,6 +176,13 @@ Temporal mismatch is part of the theme rather than a nuisance. The
 strongest current sources describe different governance regimes, so the
 atlas should not collapse them into a single present-tense claim about
 what YouTube governance "is." [🤖]
+
+Lee and Abidin add another observation level: a culturally situated
+ethnography of how formal advertising rules, creator-follower moral
+economies, news amplification, and harassment interact. That design is
+strong for tracing governance mechanisms and weak for estimating how
+often each response occurs across Korean YouTube (pp. 6-8, 13-18).
+[🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -215,6 +235,7 @@ what YouTube governance "is." [🤖]
 
 ## Sources Consulted
 
+- [[lee_abidin_2024]]
 - [[norton_shapiro_2024]]
 - [[kumar_2019]]
 - [[hallinan_et_al_2025]]

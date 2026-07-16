@@ -1713,10 +1713,6 @@ claims:
   - wiki/sources/akgul_et_al_2022.md
   - wiki/themes/creator_economy.md
   verification: machine_extracted
-  - wiki/sources/paolillo_et_al_2019.md
-  - wiki/sources/liu_et_al_2015.md
-  - wiki/themes/descriptive_deficit.md
-  verification: machine_extracted
 - id: claim_descriptive_deficit_two_stage_rps_can_estimate_latent_video_properties
   text: Random Prefix Sampling can support two-stage designs for latent video properties when the second stage uses targeted candidate retrieval, automated scoring, and manual validation.
   claim_type: methodological
@@ -1735,4 +1731,28 @@ claims:
   - wiki/sources/liu_et_al_2015.md
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
+  verification: machine_extracted
+- id: claim_creator_economy_korean_disclosure_callouts_mix_accountability_and_gendered_harassment
+  text: In the 2020 South Korean backdoor-advertising scandal, influencer call-outs and subscription withdrawal operated as consumer accountability practices, but they also escalated into misogynistic harassment that concentrated punishment on prominent female creators.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: Longitudinal observation from June 2019 with intensive observation of the August-September 2020 scandal and follow-up through 2021.
+  primary_sources:
+  - lee_abidin_2024
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: Based on qualitative digital ethnography of two prominent female influencer cases and their cross-platform circulation; it identifies mechanisms and meanings rather than population prevalence across Korean creators or commenters.
+  themes:
+  - creator-economy
+  - governance-data-access
+  - cross-linguistic-variation
+  census_papers:
+  - paper1-attention-economy
+  - paper2-mobility
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/lee_abidin_2024.md
+  - wiki/themes/creator_economy.md
+  - wiki/themes/governance_data_access.md
+  - wiki/themes/cross_linguistic_variation.md
   verification: machine_extracted
