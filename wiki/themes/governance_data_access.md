@@ -3,12 +3,13 @@ type: theme-synthesis
 canonical_name: governance_data_access
 title: "Platform Governance and Researcher Data Access"
 status: machine-draft
-temporal_scope: "Particularly attentive to the post-DSA, post-API-restriction era"
+temporal_scope: "Spans 2019-2025 access regimes and creator-governance cases, including a 2020-2022 South Korean influencer ethnography"
 themes: [governance-data-access]
 census_papers: [methods-companion]
-last_refreshed: 2026-04-24
-source_count: 11
+last_refreshed: 2026-07-15
+source_count: 12
 key_sources:
+  - lee_abidin_2022
   - norton_shapiro_2024
   - rieder_et_al_2025
   - kumar_2019
@@ -22,7 +23,7 @@ key_sources:
   - ribeiro_jhaver_et_al_2025
 split_candidates: []
 verification:
-  machine_extracted: 43
+  machine_extracted: 49
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -30,7 +31,7 @@ verification:
 
 # Platform Governance and Researcher Data Access
 
-> Temporal scoping is load-bearing here. The seven-source corpus spans a
+> Temporal scoping is load-bearing here. The twelve-source corpus spans a
 > restrictive early-2020s access environment, a 2019-2023 creator
 > accountability wave, comparative evidence about pre-2022 and
 > post-2022 platform response, and a formal DSA access regime that only
@@ -89,6 +90,11 @@ pathway. [🤖]
 - As of October 29, 2025, the DSA creates a formal qualified-researcher
   access route for VLOP/VLOSE data, but the current corpus does not yet
   show how well that mechanism works in practice. [🤖]
+- Governance is not only platform policy. In South Korea's oegugin
+  influencer ecology, government clients, MCNs, audiences, creators, and
+  platform systems jointly shaped labor rights, content reuse, visibility,
+  informal peer policing, and exposure to racialized harassment (Lee and
+  Abidin 2022, pp. 545-555). [🤖]
 
 ## Main Disagreements
 
@@ -110,6 +116,11 @@ pathway. [🤖]
 - The post-October-2025 DSA access route is a clear regime change, but
   the current source set contains announcement-level policy facts rather
   than implementation evidence. [🤖]
+- Lee and Abidin show another governance tension: programs intended to
+  promote and professionalize influencers could simultaneously deny
+  creators adequate compensation, copyright control, and meaningful
+  input, while audience enforcement could punish creators who challenged
+  nationalist or racial norms (2022, pp. 548-555). [🤖]
 
 ## Temporal Scope Summary
 
@@ -122,6 +133,10 @@ pathway. [🤖]
   the later 2019-2023 period. [🤖]
 - `2022-2023`: Ozturan et al. provide a comparative governance-shift
   case from Twitter/X following the October 27, 2022 takeover. [🤖]
+- `2020-2022`: Lee and Abidin trace formal and informal governance in a
+  South Korean foreign-influencer ecology across government campaigns,
+  MCNs, creator self-regulation, platform experiences, and audience
+  harassment (pp. 545-555). [🤖]
 - `Late 2019-early 2020`: Rieder documents a pre-Shorts, pre-DSA, and
   comparatively more permissive YouTube research-access regime whose
   combination of public profile signals and generous API quotas later
@@ -142,6 +157,7 @@ pathway. [🤖]
 | Governance and ownership changes can alter information quality, but the direct outcome evidence here is comparative rather than YouTube-specific. | [[ozturan_et_al_2025]] | Twitter panel plus global Decahose interrupted time-series analysis | Moderate | January 2022-April 2023 | [🤖] |
 | The DSA creates a post-October-2025 qualified-researcher route to request previously unavailable VLOP/VLOSE data, subject to DSC review. | [[european_commission_2025]] | Official policy announcement | Moderate | Post-October 2025 | [🤖] |
 | YouTube Search API results can decay and vary even with fixed query parameters. | [[rieder_et_al_2025]] | Six-month audit of eleven YouTube Data API search queries plus a European Parliament election case study | Moderate | 2024 search behavior, published 2025 | [🤖] |
+| South Korean oegugin creators were governed through overlapping state, industry, platform, peer, and audience mechanisms, with uneven labor and racial consequences. | [[lee_abidin_2022]] | Multi-method ethnography with policy and industry mapping, observation, content analysis, and 18 interviews | single-source | 2020-2022 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -164,6 +180,12 @@ strongest current sources describe different governance regimes, so the
 atlas should not collapse them into a single present-tense claim about
 what YouTube governance "is." [🤖]
 
+Lee and Abidin's creator accounts of deranking, spam classification, and
+suppression document experienced consequences but do not independently
+identify YouTube's ranking mechanism. This is a useful boundary between
+governance testimony and causal platform auditing (2022, pp. 549-551,
+555). [🤖]
+
 ## Measures and Variables Used in the Literature
 
 - The field-audit side uses platform shares, geography coverage, method
@@ -180,6 +202,10 @@ what YouTube governance "is." [🤖]
 - The DSA-policy side uses legal eligibility, systemic-risk relevance,
   Digital Services Coordinator review, and platform compliance
   obligations. [🤖]
+- The influencer-ecology side adds campaign participation, compensation,
+  copyright control, creator voice, racialized visibility, harassment,
+  doxing, coordinated reporting, and content withdrawal (Lee and Abidin
+  2022, pp. 545-555). [🤖]
 
 ## What This Means for Our Project
 
@@ -198,6 +224,11 @@ what YouTube governance "is." [🤖]
 - For the methods companion, the key lesson is that governance is not
   just a substantive theme about platforms. It is also part of the
   reason the field still struggles to study YouTube credibly. [🤖]
+- The project should distinguish platform governance from multi-actor
+  ecosystem governance: states and firms can be clients and regulators,
+  audiences can impose informal sanctions, and creators can self-police
+  even without a formal platform decision (Lee and Abidin 2022, pp.
+  548-555). [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -226,6 +257,7 @@ what YouTube governance "is." [🤖]
 - [[rieder_2020]]
 - [[rieder_et_al_2025]]
 - [[ribeiro_jhaver_et_al_2025]]
+- [[lee_abidin_2022]]
 
 ## Cross-References
 
