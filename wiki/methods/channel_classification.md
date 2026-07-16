@@ -12,9 +12,9 @@ project_modules:
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 26
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -56,6 +56,7 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| sung_2020 | Noxinfluencer rankings plus public channel metadata | Top 250 subscriber-ranked channels in South Korea and Japan on December 26, 2019 | Manually separates private, business, and other operators before comparing platform categories and channel age | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -109,6 +110,12 @@ universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
+[LIT] Rank-list classification poses a separate coverage problem. Sung's
+operator labels make a Korean-Japanese comparison possible, but the top-
+250 subscriber frame omits the channel tail and the paper does not report
+intercoder reliability for judgments about individual versus agency-
+operated channels (Sung 2020, pp. 169-170). [🤖]
+
 ## Variants in the Literature
 
 [LIT] The current atlas now contains four direct variants. Simonet is a
@@ -143,6 +150,11 @@ stack rather than as a single model choice: discovery universe,
 available traces, representation, classifier, and coverage diagnostics
 all need to be documented separately. [🤖]
 
+[PROJECT] Sung's comparison makes operator provenance an explicit layer
+of that stack: creator-presenting channels may still be agency-produced,
+so organization type should not be inferred from on-camera format alone
+(Sung 2020, pp. 169-170). [🤖]
+
 [PROJECT] The project can borrow from embeddings and co-subscription
 logic, but it should be explicit that current access conditions are not
 the same as the 2019-2020 environment documented by Rieder and Zaitsev.
@@ -171,6 +183,6 @@ than partisan placement alone. [🤖]
 
 ## Cross-References
 
-- **Themes:** [[descriptive_deficit]], [[governance_data_access]]
+- **Themes:** [[descriptive_deficit]], [[governance_data_access]], [[cross_linguistic_variation]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[sung_2020]]
