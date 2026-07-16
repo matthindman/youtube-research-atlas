@@ -3044,3 +3044,37 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest kim_min_2021
+**Operation:** ingest-source
+**Branch:** ingest/kim_min_2021
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/kim_min_2021.md` and updated the source registry,
+claim registry, news and cross-linguistic themes, channel-classification
+method, index, and log.
+
+- Verified the official KCI PDF as Changsook Kim and Young Min's 37-page
+  2021 article, DOI `10.22876/bnc.2021.22.2.004`, and appended it to the
+  external archive without changing any existing file.
+- Recorded SHA-256
+  `77ccf8fba5ef97fd6380613713316aa5c56c5fa3c62d0a6e401597e654fd2851`.
+- Captured the sample of 2,613 election videos from nine broadcaster and
+  eleven political-influencer channels during April 2-14, 2020, along
+  with its reliability-tested manual coding design.
+- Preserved both sides of the empirical comparison: influencer videos
+  were much more partisan, opinion-led, and single-viewpoint, while also
+  using longer formats and more citizen, expert, and existing-news
+  sources than broadcaster videos.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the paper reports original manual content
+  analysis with Krippendorff-alpha reliability checks.
+- Routed the source to `news-ecosystem` and `cross-linguistic-variation`,
+  and linked it to `channel_classification` as a stratified video-coding
+  design rather than as an exposure or recommendation study.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/kim_min_2021?quick_pull=1
