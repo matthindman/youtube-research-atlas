@@ -6,9 +6,9 @@ title: "Paper 1: YouTube's Attention Economy (working title)"
 status: machine-draft
 authors: ["Hindman, M.", "Waggoner, P.", "Tucker, J."]
 stage: scoping
-last_refreshed: 2026-04-15
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 0
+  machine_extracted: 1
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -55,9 +55,18 @@ Full paragraph assembly lives in [lit_review_assembly.md](lit_review_assembly.md
 
 - Which denominator framing anchors the contribution claim?
 - How does Paper 1 partition labor with the methods companion?
+- Nine multilingual campaign sources remain access-blocked and must not be
+  treated as full-text evidence. [🤖]
+
+## [PROJECT] Supplemental Multilingual Expectations
+
+See [language_subcommunities_supplemental_memo.md](language_subcommunities_supplemental_memo.md)
+for frozen hypotheses, evidence classes, language-specific scope conditions,
+decision rules, and the acquisition and human-review queue.
 
 ## Next Wiki Pages to Refresh
 
 - wiki/themes/descriptive_deficit.md
 - wiki/themes/creator_economy.md
 - wiki/themes/news_ecosystem.md
+- wiki/themes/cross_linguistic_variation.md
