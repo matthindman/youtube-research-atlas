@@ -6,10 +6,11 @@ status: machine-draft
 temporal_scope: "Post-Partner-Program era; particularly post-2018"
 themes: [creator-economy]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-24
-source_count: 10
+last_refreshed: 2026-07-15
+source_count: 11
 key_sources:
   - abou_el_komboz_et_al_2023
+  - lee_abidin_2024
   - mathur_et_al_2018
   - kumar_2019
   - rieder_et_al_2023
@@ -89,6 +90,12 @@ development. [🤖]
   YouTube sample, while also finding that 55 of those videos did not
   have disclosures the authors treated as at least somewhat guideline-
   compliant (Akgul et al. 2022, pp. 5, 11-12). [🤖]
+- Disclosure is also a relational and cultural problem, not only a
+  detection problem. In Lee and Abidin's Korean case, followers treated
+  hidden sponsorship as a breach of authenticity and intimacy; public
+  accountability then mixed with class resentment and misogynistic
+  harassment directed at female creators (Lee and Abidin 2024, pp.
+  9-18). [🤖]
 
 ## Main Disagreements
 
@@ -107,6 +114,13 @@ regional market, while Newman highlights creator-type and gender
 composition in a news-adjacent creator sector rather than direct
 income outcomes. [🤖]
 
+Lee and Abidin complicate a purely rule-compliance account of
+sponsorship. Formal disclosure guidance matters, but their qualitative
+case shows that followers also judge whether a creator's accumulated
+persona makes sponsorship feel deceptive, and that sanctions can become
+gendered well beyond the underlying advertising violation (pp. 2-4,
+9-18). [🤖]
+
 ## Evidence Inventory
 
 | Claim | Source | Evidence | Strength | Period | Verified |
@@ -119,6 +133,7 @@ income outcomes. [🤖]
 | Commentary-driven creator niches, especially in news, are personality-led and strongly male-skewed. | Newman et al. 2025 | Audience survey plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | Low production costs, recommendation-driven audience matching, and niche community formation help political creators scale devoted publics on YouTube. | Munger and Phillips 2022 | Affordance framework plus descriptive analysis of right-wing political channels | single-source | 2008-2018 with 2020 update | [🤖] |
 | Influencer VPN sponsorships can reach large audiences while leaving a substantial minority of sponsorships incompletely disclosed. | Akgul et al. 2022 | RPS-based YouTube sample, subtitle search, and manual coding of VPN-ad videos | single-source | Ads posted late 2016-mid 2020; data collected 2020-2021 | [🤖] |
+| In a major Korean disclosure scandal, consumer call-outs enforced authenticity norms but also escalated into gendered networked harassment. | Lee and Abidin 2024 | Longitudinal digital ethnography of two prominent influencer cases and cross-platform scandal circulation | single-source | 2019-2021, centered on August-September 2020 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -137,6 +152,10 @@ income outcomes. [🤖]
 - Some sources are best for direct empirical measurement, whereas
   others are stronger for conceptualizing platform strategy or
   creator-sector structure. [🤖]
+- The Korean ethnography follows meaning and circulation across
+  YouTube, AfreecaTV, Instagram, forums, and news; it identifies
+  mechanisms that large metadata studies cannot, but does not estimate
+  their frequency in the creator population. [🤖]
 
 ## Measures and Variables Used in the Literature
 
@@ -145,7 +164,11 @@ earnings, uploads, audience-strength proxies, URLs in video
 descriptions, monetization categories, channel topic and
 organizational type, creator sociostructural traits, creator
 typologies, follower counts, and platform programs such as YPP,
-BrandConnect, memberships, and shopping integrations. [🤖]
+BrandConnect, memberships, and shopping integrations. Qualitative
+creator-economy measures also include disclosure vernaculars, perceived
+authenticity, unsubscribing and content deletion, creator exit and
+return, gendered harassment, and cross-platform scandal circulation.
+[🤖]
 
 ## What This Means for Our Project
 
@@ -155,6 +178,10 @@ BrandConnect, memberships, and shopping integrations. [🤖]
 - For `paper2-mobility`, threshold crossing and precarity likely
   depend on movement between monetization modes as much as on raw
   audience growth. [🤖]
+- Creator exits and recoveries after scandal should be separated from
+  ordinary attention mobility: Lee and Abidin's paired cases show that
+  gendered persona, perceived intentionality, and disclosed economic
+  circumstances can produce divergent reputational trajectories. [🤖]
 - For `study3-media-system`, news creators need to be treated as
   part of the wider creator economy rather than as a separate
   institutional universe. [🤖]
@@ -169,10 +196,15 @@ BrandConnect, memberships, and shopping integrations. [🤖]
   commerce changes. [🤖]
 - We also need more comparable evidence on non-elite and non-
   Western creator labor markets. [🤖]
+- We need comparative work that separates legitimate disclosure
+  accountability from harassment and tests whether advertisers,
+  agencies, and creators bear sanctions differently across countries
+  and genders. [🤖]
 
 ## Sources Consulted
 
 - [[abou_el_komboz_et_al_2023]]
+- [[lee_abidin_2024]]
 - [[mathur_et_al_2018]]
 - [[kumar_2019]]
 - [[rieder_et_al_2023]]

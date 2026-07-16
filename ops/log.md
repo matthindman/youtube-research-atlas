@@ -3044,3 +3044,48 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest lee_abidin_2024
+**Operation:** ingest-source
+**Branch:** ingest/lee_abidin_2024
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/lee_abidin_2024.md` and updated the source and
+claim registries, index, and the creator-economy, governance-data-access,
+and cross-linguistic-variation themes.
+
+- Appended the author-hosted, typeset PDF to the external YouTube paper
+  archive as `Lee-Abidin-2024-backdoor-advertising-south-korea.pdf`;
+  verified 21 pages, a complete visual render, and SHA-256
+  `11b80d228fe4166c71b50cda421ad2cbd79cd8ab3178dfd4a891e8934f59e86b`.
+- Recorded the longitudinal digital-ethnography design: Korean
+  influencer-industry observation from June 2019, intensive observation
+  of Han Haeyoun and tzuyang during August-September 2020, and follow-up
+  through 2021.
+- Preserved the authors' analytic distinction between disclosure
+  accountability and the misogynistic harassment that grew around the
+  scandal; the source does not estimate either behavior's prevalence.
+- Captured the translation and research-ethics protocol, including
+  bilingual translation, ethical paraphrasing, withheld thread names,
+  and anonymized user handles.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the article reports original
+  longitudinal observation, cross-platform corpus work, and selective
+  interview evidence.
+- Routed the source to `creator-economy`, `governance-data-access`, and
+  `cross-linguistic-variation`. Its strongest project value is the
+  culturally situated mechanism linking sponsorship opacity,
+  authenticity, creator labor, audience sanctions, and gendered harm.
+
+Baseline repair note:
+
+- The fresh `origin/main` baseline contained malformed merge fragments
+  in both YAML registries. This ingest made the same narrow repair used
+  by the other July 2026 ingest branches: restored the `liu_et_al_2015`
+  source block and removed four orphaned claim-registry list items.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/lee_abidin_2024?quick_pull=1
