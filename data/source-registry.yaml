@@ -2065,77 +2065,51 @@ sources:
   status: ingested
   date_ingested: 2026-04-24
   wiki_pages_touched:
-  - wiki/sources/zhou_et_al_2011.md
-  - wiki/methods/random_video_sampling.md
-  - wiki/themes/descriptive_deficit.md
-  - wiki/index.md
-  tags:
-  - descriptive-deficit
-  themes:
-  - wiki/sources/rieder_et_al_2025.md
-  - wiki/methods/random_video_sampling.md
-  - wiki/themes/descriptive_deficit.md
-  - wiki/themes/governance_data_access.md
-  - wiki/index.md
-  tags:
-  - governance-data-access
-  - descriptive-deficit
-  themes:
-  - governance-data-access
-  - descriptive-deficit
-  census_relevance: high
-  census_papers:
-  - methods-companion
-  - paper1-attention-economy
-  temporal_scope: Live YouTube API sampling through May 12, 2011, with view-count and traffic estimates for April 5-18, 2011
-  notes: Foundational Random Prefix Sampling paper. Strongest current value is formal; it defines the RPS estimator, variance, confidence interval, and sample-size logic, while its 2011 platform-size estimate is historical.
-  temporal_scope: Weekly YouTube Data API v3 searches over six months starting April 2024, with publication windows beginning October 15, 2023
-  notes: Critical audit of official YouTube Data API search. Keep distinct from `rieder_2020` and `rieder_et_al_2023`; this paper is strongest on search retrievability, temporal decay, ranking-parameter effects, query inconsistency, and DSA researcher-access implications.
-  - wiki/sources/golnari_et_al_2014.md
-  - wiki/methods/random_video_sampling.md
-  - wiki/themes/descriptive_deficit.md
-  - wiki/index.md
-  tags:
-  - descriptive-deficit
-  themes:
-  - descriptive-deficit
-  census_relevance: medium
-  census_papers:
-  - methods-companion
-  - paper1-attention-economy
-  temporal_scope: Random Prefix Sampling crawl from June 30-July 25, 2013 estimating YouTube uploads and uploaders from June 15, 2005 through June 2013
-  notes: Extends Random Prefix Sampling from stock-size estimation to daily upload-flow, uploader-count, category, and uploader-activeness estimators; strongest as historical pre-Shorts method evidence rather than a current upload baseline.
-  - wiki/sources/mathur_et_al_2018.md
-  - wiki/methods/random_video_sampling.md
-  - wiki/themes/descriptive_deficit.md
-  - wiki/themes/creator_economy.md
-  - wiki/sources/akgul_et_al_2022.md
-  - wiki/themes/descriptive_deficit.md
-  - wiki/themes/creator_economy.md
-  - wiki/sources/paolillo_et_al_2019.md
   - wiki/sources/liu_et_al_2015.md
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
   - wiki/index.md
   tags:
   - descriptive-deficit
-  - creator-economy
-  themes:
-  - descriptive-deficit
-  - creator-economy
-  census_relevance: medium
-  census_papers:
-  - methods-companion
-  temporal_scope: YouTube and Pinterest content collected August-September 2017; MTurk disclosure experiments conducted March 2018
-  notes: Useful two-stage precedent: broad prefix-sampled YouTube baseline followed by targeted affiliate URL/disclosure detection. Substantively relevant to creator monetization because affiliate links are one off-platform revenue route.
-  temporal_scope: Random Prefix Sampling scrape conducted August 2020-March 2021; VPN ad videos analyzed from late 2016-mid 2020
-  notes: Very large RPS application, but the substantive VPN-ad analysis is conditioned on at least 800 views and English subtitle availability, so it should be cited as a lower-bound rare-content study rather than a uniform all-video prevalence estimate.
   themes:
   - descriptive-deficit
   census_relevance: low
   census_papers:
   - methods-companion
-  temporal_scope: YouTube videos and channel relations covering May 2005-December 2016; search/browse/crawl collection repeated July 2015-March 2017
-  notes: Hybrid search/browse/crawl source useful for historical network interpretation and for anchoring later critique of non-systematic crawl frames; not a representative platform-wide sample.
   temporal_scope: Random Prefix Sampling collection conducted July 2013
   notes: RPS-based duplicate-level study; useful as a two-stage precedent because duplicate candidates are generated through title search and then validated by visual comparison and manual review.
+- id: kim_min_2021
+  type: journal_article
+  evidence_tier: primary_empirical
+  title: 'The 2020 parliamentary election and YouTube journalism: An analysis of the fairness and quality of election videos on the YouTube channels of major broadcasters and political influencers'
+  authors:
+  - Kim, Changsook
+  - Min, Young
+  year: 2021
+  venue: 'Broadcasting & Communication 22(2): 130-166'
+  doi: 10.22876/bnc.2021.22.2.004
+  canonical_format: pdf
+  formats_available:
+  - pdf
+  status: ingested
+  date_ingested: 2026-07-15
+  wiki_pages_touched:
+  - wiki/sources/kim_min_2021.md
+  - wiki/themes/news_ecosystem.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/methods/channel_classification.md
+  - wiki/index.md
+  tags:
+  - news-ecosystem
+  - cross-linguistic-variation
+  - channel-classification
+  themes:
+  - news-ecosystem
+  - cross-linguistic-variation
+  census_relevance: high
+  census_papers:
+  - paper1-attention-economy
+  - study3-media-system
+  - study5-cross-language
+  temporal_scope: Election-related videos posted April 2-14, 2020 by nine South Korean broadcaster channels and eleven political-influencer channels
+  notes: Reliability-tested Korean election content analysis of 2,613 videos. The broadcaster-influencer contrasts concern selected prominent channels during one campaign and measure supplied content, not recommendations, audiences, viewing, persuasion, or polarization.

@@ -1713,10 +1713,6 @@ claims:
   - wiki/sources/akgul_et_al_2022.md
   - wiki/themes/creator_economy.md
   verification: machine_extracted
-  - wiki/sources/paolillo_et_al_2019.md
-  - wiki/sources/liu_et_al_2015.md
-  - wiki/themes/descriptive_deficit.md
-  verification: machine_extracted
 - id: claim_descriptive_deficit_two_stage_rps_can_estimate_latent_video_properties
   text: Random Prefix Sampling can support two-stage designs for latent video properties when the second stage uses targeted candidate retrieval, automated scoring, and manual validation.
   claim_type: methodological
@@ -1735,4 +1731,27 @@ claims:
   - wiki/sources/liu_et_al_2015.md
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
+  verification: machine_extracted
+- id: claim_news_ecosystem_korean_election_influencer_channels_single_viewpoint
+  text: During South Korea's 2020 parliamentary campaign, sampled political-influencer channels were overwhelmingly single-viewpoint and more opinion-led and partisan than sampled broadcaster channels, while also using longer formats and more noninstitutional sources.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: Election-related videos posted April 2-14, 2020.
+  primary_sources:
+  - kim_min_2021
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The evidence covers 2,613 videos from nine broadcaster and eleven prominent influencer channels during one South Korean election campaign; it describes supplied content, not recommendation exposure, audience choice, persuasion, or polarization, and the influencer sample is conservative-heavy.
+  themes:
+  - news-ecosystem
+  - cross-linguistic-variation
+  census_papers:
+  - paper1-attention-economy
+  - study3-media-system
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/kim_min_2021.md
+  - wiki/themes/news_ecosystem.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/methods/channel_classification.md
   verification: machine_extracted

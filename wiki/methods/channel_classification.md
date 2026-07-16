@@ -12,9 +12,9 @@ project_modules:
   - discovery-completeness
   - api-compliance
   - public-affairs
-last_refreshed: 2026-04-16
+last_refreshed: 2026-07-15
 verification:
-  machine_extracted: 23
+  machine_extracted: 26
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -56,6 +56,7 @@ classification when a labeled seed set is available (Simonet 2013, pp.
 | rieder_2020 | `channels` / `playlistItems` / `videos` endpoints plus public featured-channel and subscription links | 36.3M channels discovered; 4.4M above 1k subscribers | Uses a breadth-first crawl organized around YouTube's creator tiers and treats platform-native categories as an object of analysis rather than as ground truth | [🤖] |
 | boesinger_et_al_2024 | Reddit YouTube links, Data API metadata, recent-video text, and InnerTube recommendations | 7.5M raw channels shared on Reddit; 44k released large English-language channels | Compares social-sharing, content, and recommendation embeddings instead of assuming one public trace is sufficient | [🤖] |
 | zaitsev_clark_2025 | Public commenter subscriptions, Data API video/comment queries, labeled political-channel sets, and Social Blade traffic | 12.6M discovered channels; 7,224 final socio-political channels | Treats subscriptions as sentences for `chan2vec`, then separates high-recall discovery from high-precision final classification | [🤖] |
+| kim_min_2021 | Downloaded election videos with manual format, fairness, quality, and sourcing labels | 2,613 videos from nine South Korean broadcaster and eleven prominent political-influencer channels | Defines channel strata before applying reliability-tested video-level content coding | [🤖] |
 
 ## Strengths and Assumptions
 
@@ -109,6 +110,13 @@ universes well while still missing within-channel variation that later
 video-level estimators or manual coding may need to recover (Zaitsev and
 Clark 2025, § VII; Rieder et al. 2020, § 4). [🤖]
 
+[LIT] Kim and Min demonstrate the value and cost of pairing channel
+strata with video-level coding. Their broadcaster-versus-influencer
+comparison recovers format and quality variation that a channel label
+alone would hide, but the prominent-channel selection and unequal
+political composition limit ecosystem coverage (2021, pp. 140-145,
+160). [🤖]
+
 ## Variants in the Literature
 
 [LIT] The current atlas now contains four direct variants. Simonet is a
@@ -143,6 +151,12 @@ stack rather than as a single model choice: discovery universe,
 available traces, representation, classifier, and coverage diagnostics
 all need to be documented separately. [🤖]
 
+[PROJECT] For public-affairs channels, the project should validate
+channel-level institutional labels against sampled video-level variation.
+Kim and Min show that format, tone, factuality, and source transparency
+are related to channel strata but still require direct content coding
+(2021, pp. 142-155). [🤖]
+
 [PROJECT] The project can borrow from embeddings and co-subscription
 logic, but it should be explicit that current access conditions are not
 the same as the 2019-2020 environment documented by Rieder and Zaitsev.
@@ -171,6 +185,6 @@ than partisan placement alone. [🤖]
 
 ## Cross-References
 
-- **Themes:** [[descriptive_deficit]], [[governance_data_access]]
+- **Themes:** [[descriptive_deficit]], [[governance_data_access]], [[news_ecosystem]], [[cross_linguistic_variation]]
 - **Related methods:** [[ideology_estimation]]
-- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]]
+- **Papers that use this method:** [[simonet_2013]], [[rieder_2020]], [[boesinger_et_al_2024]], [[zaitsev_clark_2025]], [[kim_min_2021]]

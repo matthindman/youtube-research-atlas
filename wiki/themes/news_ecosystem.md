@@ -3,12 +3,13 @@ type: theme-synthesis
 canonical_name: news_ecosystem
 title: "YouTube and the News Ecosystem"
 status: machine-draft
-temporal_scope: "2019 recommendation benchmarks, 2020 partisan-discussion evidence, a 2023 French alternative-news map, and 2024-2025 cross-national creator and audience surveys"
+temporal_scope: "2019 recommendation benchmarks, April-August 2020 election and partisan-discussion evidence, a 2023 French alternative-news map, and 2024-2025 cross-national creator and audience surveys"
 themes: [news-ecosystem]
 census_papers: [paper1-attention-economy]
-last_refreshed: 2026-04-16
-source_count: 6
+last_refreshed: 2026-07-15
+source_count: 7
 key_sources:
+  - kim_min_2021
   - lee_et_al_2022
   - huang_yang_2024
   - wu_resnick_2021
@@ -17,7 +18,7 @@ key_sources:
   - reuters_dnr_2025
 split_candidates: []
 verification:
-  machine_extracted: 29
+  machine_extracted: 36
   human_checked: 0
   publication_ready: 0
   needs_citation: 0
@@ -25,11 +26,17 @@ verification:
 
 # YouTube and the News Ecosystem
 
-> Temporal scoping is mandatory here. The current five-source corpus now supports a real synthesis, but it still mixes a 2019 recommendation benchmark, a 2020 partisan discussion study, a 2023 France case, and 2024-2025 survey snapshots rather than a unified current-platform census.
+> Temporal scoping is mandatory here. The current seven-source corpus supports a real synthesis, but it still mixes a 2019 recommendation benchmark, two different 2020 political-content and discussion studies, a 2023 France case, and 2024-2025 survey snapshots rather than a unified current-platform census.
 
 ## Why This Theme Matters
 
 The news ecosystem on YouTube is no longer well described as a choice between institutional journalism and "creators." The fuller source set now shows a more layered picture: creator-led commentary matters, alternative-news subsystems can form their own clustered publics, recommendations can pull users away from news toward entertainment, and visible cross-partisan discussion can coexist with hostility and asymmetry. [🤖]
+
+Kim and Min add supply-side evidence from South Korea: institutional and
+influencer election channels differed sharply in format, factuality,
+partisanship, and viewpoint diversity, but influencer channels also used
+longer formats and more noninstitutional sources (2021, pp. 140-160).
+[🤖]
 
 ## Current Consensus
 
@@ -39,6 +46,11 @@ The news ecosystem on YouTube is no longer well described as a choice between in
 - Political YouTube is not a pure comment-layer echo chamber: Wu and Resnick find substantial cross-partisan discussion on U.S. partisan channels, although it is asymmetric, somewhat down-ranked in visible comment slots, and often uncivil in replies. [🤖]
 - News and public-affairs attention can be organized through hybrid alternative-media ecologies rather than a simple legacy-versus-creator split. Reveilhac's French case shows overlapping channel clusters that mediate between politics, entertainment, and re-information. [🤖]
 - Cross-platform comparison matters too. Lee et al. show that controversial political YouTube attention and Twitter attention do not line up ideologically: left-leaning videos often lead on YouTube views and engagement while right-leaning videos lead on Twitter diffusion and attention persistence. [🤖]
+- Institutional and influencer channels should not be collapsed into one
+  news-supply category. In one South Korean election sample, influencer
+  videos were overwhelmingly single-viewpoint and more opinion-led and
+  partisan, while broadcasters supplied more factual and multi-viewpoint
+  content (Kim and Min 2021, pp. 145-156). [🤖]
 - The evidence base is better than the old two-report scaffold, but it remains uneven across countries, methods, and platform layers. The strongest global evidence is still survey-based, while the strongest structural evidence remains country- or interface-specific. [🤖]
 
 ## Main Disagreements
@@ -46,6 +58,11 @@ The news ecosystem on YouTube is no longer well described as a choice between in
 - The current evidence base does not support a simple story that creators have displaced institutional journalism everywhere. Reuters shows that traditional brands still retain stronger positions in some markets and remain important for verification, while Newman emphasizes substantial cross-country variation in how central creators are. [🤖]
 - There is also a category disagreement. Newman uses a creator typology, Reuters separates news creators from personalities while acknowledging overlap, and Reveilhac maps clusters that combine politics, entertainment, opposition, and business strategies in hybrid ways. [🤖]
 - The mechanism disagreement is now clearer: Huang emphasizes recommendation structure, Wu emphasizes interaction structure, and Reuters/Newman emphasize audience-side attention. Those are related but not interchangeable ways of describing the YouTube news system. [🤖]
+- Kim and Min also reveal a normative tradeoff rather than a simple
+  legacy-good/creator-bad split. Their influencer channels scored worse
+  on several professional-journalism measures but offered longer context,
+  more varied formats, and more citizen and expert sourcing (2021, pp.
+  155-160). [🤖]
 
 ## Evidence Inventory
 
@@ -56,6 +73,7 @@ The news ecosystem on YouTube is no longer well described as a choice between in
 | French alternative news on YouTube forms five channel clusters with overlapping active publics. | Reveilhac 2024 | 50-channel, 500-video case study with manual coding and commenter-overlap network | single-source | 2023 | [🤖] |
 | Commentary-led creators are central to YouTube's contemporary news-creator layer across 24 countries. | Newman et al. 2025 | Open-text survey responses plus creator typology across 24 countries | single-source | 2024-2025 | [🤖] |
 | YouTube remains a high-reach global news platform and a major video distribution channel for commentary and podcasts. | Reuters Institute 2025 | 48-market survey data plus trend comparisons and country cases | single-source | 2025 with 2020/2021 trend context | [🤖] |
+| In a South Korean election sample, political-influencer videos were more partisan, opinion-led, and single-viewpoint than broadcaster videos, with offsetting differences in length, format, and noninstitutional sourcing. | [[kim_min_2021]] | Manual content analysis of 2,613 videos from nine broadcaster and eleven influencer channels | single-source | April 2-14, 2020 | [🤖] |
 
 ## Methodological Reasons for Disagreement
 
@@ -63,17 +81,30 @@ The news ecosystem on YouTube is no longer well described as a choice between in
 - Huang and Wu are both structurally informative, but one is an incognito interface audit and the other is a commenter-population study. Neither is a direct measure of total viewing. [🤖]
 - Reveilhac is the richest supply-side map in the theme, but it is a French case study of alternative news rather than a cross-national or platform-wide census. [🤖]
 - Newman and Reuters are much broader geographically, but both rely on survey recall and category coding rather than direct observation of channel catalogs or recommendation paths. [🤖]
-- All five sources face boundary problems around journalism, commentary, personality, alternative media, and politics. The disagreement is partly substantive and partly classificatory. [🤖]
+- All seven sources face boundary problems around journalism, commentary, personality, alternative media, and politics. The disagreement is partly substantive and partly classificatory. [🤖]
+- Kim and Min observe supplied videos from selected prominent channels,
+  not recommendations or realized consumption. Their reliability-tested
+  coding therefore complements, but cannot substitute for, the audience,
+  interaction, and interface measures elsewhere in the theme (2021, pp.
+  140-145, 160). [🤖]
 
 ## Measures and Variables Used in the Literature
 
 The current evidence base uses category-transition probabilities, Markov-chain steady-state shares, commenter overlap, user-leaning predictions, top-comment visibility, toxicity scores, manual channel and video coding, channel-cluster analysis, open-text creator mentions, creator categories, follower counts, platform-specific news use, misinformation concern, and verification practices. [🤖]
+
+Kim and Min additionally code presentation format, target and order of
+coverage, tone, viewpoint diversity, fact-versus-opinion orientation,
+factuality devices, and source transparency (2021, pp. 142-145). [🤖]
 
 ## What This Means for Our Project
 
 - For `paper1-attention-economy`, news and public-affairs attention on YouTube cannot be modeled as legacy journalism alone. Creator-led commentary, alternative clusters, and recommendation-driven entertainment drift are part of the same ecosystem. [🤖]
 - For `study3-media-system`, the theme now offers a better bridge between global survey orientation and subsystem mapping, but it still needs more country cases and more direct exposure measures. [🤖]
 - For the methods companion, the theme reinforces that recommendation structure, channel supply, audience overlap, and self-reported attention should be treated as complementary rather than interchangeable measures. [🤖]
+- For `study3-media-system`, the Korean evidence supplies a concrete
+  institutional-versus-influencer comparison while warning that
+  professional quality criteria and participatory affordances can point
+  in different directions (Kim and Min 2021, pp. 155-160). [🤖]
 
 ## Open Holes / Next Sources to Acquire
 
@@ -90,9 +121,10 @@ The current evidence base uses category-transition probabilities, Markov-chain s
 - [[reveilhac_2024]]
 - [[newman_et_al_2025]]
 - [[reuters_dnr_2025]]
+- [[kim_min_2021]]
 
 ## Cross-References
 
-- **Methods:** [[recommendation_audit]], [[ideology_estimation]]
+- **Methods:** [[recommendation_audit]], [[ideology_estimation]], [[channel_classification]]
 - **Debates:** [[filter_bubble_evidence]]
 - **Papers:** [[methods_companion_dossier]], [[paper1_attention_economy_dossier]]
