@@ -3065,3 +3065,31 @@ from the dossier and wiki index.
   corpus and require human citation review before manuscript use.
 - Both memos remain `machine-draft`; no source card, claim marker, or
   page status was promoted.
+
+## 2026-07-16 — Paper 1 literature-expectations master charts
+**Operation:** build-paper-dossier
+**Branch:** dossier/paper1-attention-economy
+**By:** Codex (GPT-5)
+
+Added two canonical comparison charts to the existing Paper 1 support
+memos.
+
+- The platform chart separates channel and video concentration,
+  coverage, English view share, supply-attention divergence, taxonomy,
+  Shorts, incumbency, institutional form, and all eight project topic
+  families plus documented subtopics.
+- The language chart ranks the most relevant studies for Indonesian,
+  Spanish, Hindi, Arabic, Russian, Korean, Portuguese, Turkish,
+  Japanese, and Bengali and separates language-wide evidence from
+  country-, channel-head-, query-, and niche-bounded evidence.
+- Every quantitative benchmark now states its unit, denominator, and
+  weighting. In particular, the Rieder and Bärtl concentration figures,
+  TubeCensus video-stock estimate, English video-language estimate, and
+  Turkish Top-100 view shares are not represented as platform-wide view
+  denominators.
+- The charts define in advance whether a Census result counts as direct
+  confirmation, an attention reversal, a boundary correction, a
+  taxonomy or format correction, an unexpected result, or a previously
+  unknown benchmark.
+- Both memos remain `machine-draft`; no claim or page status was
+  promoted.

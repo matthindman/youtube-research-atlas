@@ -116,8 +116,8 @@ executive synthesis.
 
 - [[methods_companion_dossier]] — methods companion paper
 - [[paper1_attention_economy_dossier]] — Paper 1 (attention economy)
-  - [[paper1_holistic_project_and_literature_expectations_memo]] — holistic project review, dominant literature findings, and frozen hypotheses
-  - [[paper1_language_subcommunities_supplemental_memo]] — language-specific priors for ten YouTube subcommunities
+  - [[paper1_holistic_project_and_literature_expectations_memo]] — canonical platform-wide and topic/subtopic expectation chart, holistic review, and frozen hypotheses
+  - [[paper1_language_subcommunities_supplemental_memo]] — canonical language expectation chart and direct-versus-bounded priors for ten YouTube subcommunities
 - [[paper2_mobility_dossier]] — Paper 2 (mobility)
 
 ## Registries

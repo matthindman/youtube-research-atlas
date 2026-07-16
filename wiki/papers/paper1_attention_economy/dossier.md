@@ -6,7 +6,7 @@ title: "Paper 1: YouTube's Attention Economy (working title)"
 status: machine-draft
 authors: ["Hindman, M.", "Waggoner, P.", "Tucker, J."]
 stage: scoping
-last_refreshed: 2026-04-15
+last_refreshed: 2026-07-16
 verification:
   machine_extracted: 0
   human_checked: 0
@@ -22,8 +22,8 @@ verification:
 
 ## [PROJECT] Supplemental Research Memos
 
-- [Holistic Project Review and Literature Expectations](holistic_project_and_literature_expectations_memo.md) — freezes the overarching literature expectations and testable hypotheses for the view-weighted census.
-- [Language Subcommunities Supplemental Memo](language_subcommunities_supplemental_memo.md) — records direct and indirect priors for ten major language communities.
+- [Holistic Project Review and Literature Expectations](holistic_project_and_literature_expectations_memo.md) — contains the canonical platform-wide and topic/subtopic master chart, with exact denominators and result labels.
+- [Language Subcommunities Supplemental Memo](language_subcommunities_supplemental_memo.md) — contains the canonical language master chart and direct-versus-bounded evidence classes for ten major language communities.
 
 ## [PROJECT] Core Contribution Claim
 
