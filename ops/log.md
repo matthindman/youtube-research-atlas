@@ -3044,3 +3044,36 @@ Prefilled compare URL:
 Prefilled compare URL:
 
 - https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/liu_et_al_2015?quick_pull=1
+
+## 2026-07-15 — ingest sung_2020
+**Operation:** ingest-source
+**Branch:** ingest/sung_2020
+**By:** Codex (GPT-5)
+
+Created `wiki/sources/sung_2020.md` and updated the source registry,
+claim registry, cross-linguistic theme, channel-classification method,
+index, and log.
+
+- Verified the official KCI PDF as Yun-A Sung's eight-page 2020 article,
+  DOI `10.15207/JKCS.2020.11.2.167`, and appended it to the external
+  source archive without changing any existing file.
+- Recorded SHA-256
+  `299b6a5c047c61f1f682754db54c28e7363020a695768bc1eaf4d1b893aad604`.
+- Scoped the evidence to Noxinfluencer's top 250 subscriber-ranked
+  Korean and Japanese channels on December 26, 2019 rather than either
+  national platform population.
+- Preserved the distinction between observed operator/category
+  differences and the paper's interpretive explanation involving
+  Niconico Douga and Korean corporate entertainment marketing.
+
+Tier and taxonomy notes:
+
+- Assigned `primary_empirical`; the article reports original channel
+  classification, contingency analysis, and registration-age comparison.
+- Routed the source to `cross-linguistic-variation` and linked it to
+  `channel_classification` without treating country as a proxy for
+  language or a subscriber-ranked head as a platform census.
+
+Prefilled compare URL:
+
+- https://github.com/matthindman/youtube-research-atlas/compare/main...ingest/sung_2020?quick_pull=1

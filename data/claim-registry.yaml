@@ -1713,10 +1713,6 @@ claims:
   - wiki/sources/akgul_et_al_2022.md
   - wiki/themes/creator_economy.md
   verification: machine_extracted
-  - wiki/sources/paolillo_et_al_2019.md
-  - wiki/sources/liu_et_al_2015.md
-  - wiki/themes/descriptive_deficit.md
-  verification: machine_extracted
 - id: claim_descriptive_deficit_two_stage_rps_can_estimate_latent_video_properties
   text: Random Prefix Sampling can support two-stage designs for latent video properties when the second stage uses targeted candidate retrieval, automated scoring, and manual validation.
   claim_type: methodological
@@ -1735,4 +1731,24 @@ claims:
   - wiki/sources/liu_et_al_2015.md
   - wiki/themes/descriptive_deficit.md
   - wiki/methods/random_video_sampling.md
+  verification: machine_extracted
+- id: claim_cross_linguistic_korean_japanese_channel_heads_differ_by_operator
+  text: In a December 2019 subscriber-ranked comparison, South Korea's top-channel set contained substantially more business-operated channels while Japan's contained substantially more individually operated channels.
+  claim_type: empirical-descriptive
+  evidence_strength: single-source
+  temporal_scope: Top 250 country-ranked channels observed December 26, 2019.
+  primary_sources:
+  - sung_2020
+  supporting_sources: []
+  conflicting_sources: []
+  scope_conditions: The evidence comes from Noxinfluencer's subscriber-ranked top 250 channels in each country at one pre-Shorts snapshot; it does not estimate the channel tail, language communities, audiences, or a causal effect of national media history.
+  themes:
+  - cross-linguistic-variation
+  census_papers:
+  - paper1-attention-economy
+  - study5-cross-language
+  appears_in:
+  - wiki/sources/sung_2020.md
+  - wiki/themes/cross_linguistic_variation.md
+  - wiki/methods/channel_classification.md
   verification: machine_extracted
